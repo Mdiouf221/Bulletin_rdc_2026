@@ -141,7 +141,7 @@ Ces fichiers sont les tableaux ESS (format OIT) utilisés pour la production du 
 
 | Fichier | Chemin | Institution | Type | Description | Période | Converti | Statut |
 |---|---|---|---|---|---|---|---|
-| _(à déposer)_ | `06_sources/institutions/` | — | — | — | — | — | — |
+| `MINEDUC_Annuaire_statistique_2023-2024.pdf` | `06_sources/institutions/` | Ministère de l’Éducation nationale et Nouvelle Citoyenneté, DIGE | Annuaire statistique | Effectifs inscrits dans le primaire public (tableau 29, p. 57) ; distincts des projections de bénéficiaires de la gratuité | Année scolaire 2023–2024 | Oui | Source primaire |
 
 ---
 
@@ -149,6 +149,8 @@ Ces fichiers sont les tableaux ESS (format OIT) utilisés pour la production du 
 
 | Fichier | Chemin | Source | Type | Description | Lien d'origine | Période | Converti | Statut |
 |---|---|---|---|---|---|---|---|---|
+| `WFP_RDC_rapport_annuel_2019.pdf` | `06_sources/officielles_web/` | PAM | Rapport annuel RDC | Alimentation scolaire : récit p. 3, réalisations sur site p. 29 | https://executiveboard.wfp.org/document_download/WFP-0000113901 | 2019 | Oui | Archivé et vérifié |
+| `WFP_RDC_rapport_annuel_2020.pdf` | `06_sources/officielles_web/` | PAM | Rapport annuel RDC | Alimentation scolaire : récit p. 3, réalisations sur site et rations à emporter p. 35 | https://executiveboard.wfp.org/document_download/WFP-0000125414 | 2020 | Oui | Archivé et vérifié |
 | `RDC_Code_travail_2002.pdf` | `06_sources/officielles_web/` | RDC, Journal officiel | Loi n° 015/2002 | Version initiale : soins, incapacité, maternité, décès et congés ; lire avec la loi modificative | https://annuairetravail.gouv.cd/admin/pdf_storage/code-du-travail-2002_694dd6b8c1741.pdf | 2002 | Oui | Actif (archive) |
 | `RDC_Modification_code_travail_2016.pdf` | `06_sources/officielles_web/` | RDC, Journal officiel | Loi n° 16/010 | Modifications du Code, notamment art. 7, 62 et 129 | https://annuairetravail.gouv.cd/admin/pdf_storage/loi-n-16-010-du-juillet-2016-modifiant-et-compl-tant-la-loi-n-015-2002-portant-code-de-travail_6957fa9c4a5b2.pdf | 2016 | Oui | Actif (archive) |
 | `RDC_Regime_general_securite_sociale_2016.pdf` | `06_sources/officielles_web/` | RDC, Journal officiel | Loi n° 16/009 | Familles et maternité, risques professionnels et pensions ; distinguer financement et service | https://annuairetravail.gouv.cd/admin/pdf_storage/loi-sur-la-cnss_694bfeb47b1cd.pdf | 2016 (recueil 2019) | Oui | Actif (archive) |
@@ -159,6 +161,7 @@ Ces fichiers sont les tableaux ESS (format OIT) utilisés pour la production du 
 | `INS_RDC_ECVM_pauvrete_inegalites_2024.txt` | `06_sources/officielles_web/` | INS-RDC | Publication/statistiques nationales | Niveau de pauvreté et inégalités (ECVM 2024 et tableau de bord INS) | https://ins.gouv.cd/statistiques/pauvrete | 2024 | Oui | **Disponible** |
 | `OIT_ILOSTAT_RDC_emploi_secteur_chomage_2021_2024.txt` | `06_sources/officielles_web/` | OIT, ILOSTAT | Base de données travail | Emploi agricole (total et sexe) et chômage BIT (15+) pour la RDC | https://ilostat.ilo.org/data/ | 2021–2024 (informalité : 2020) | Oui | **Disponible** |
 | `OIT_ILOSTAT_RDC_ODD131_couverture_2022.txt` | `06_sources/officielles_web/` | OIT, ILOSTAT | Extraction API | Valeur publiée par l'OIT de l'indicateur ODD 1.3.1 pour la RDC (5,2 % en 2022) et détail par contingence — utilisée pour la comparaison avec le calcul du bulletin (section 4.9) | https://rplumber.ilo.org/data/indicator/?id=SDG_0131_SEX_SOC_RT_A&ref_area=COD&format=.csv | 2022 (consulté 2026-09-03) | Oui | **Disponible** |
+| `ONU_OIT_ODD131_comparaison_2026.json` | `06_sources/officielles_web/` | OIT via ONU | Extraction API, série SI_COV_BENFTS | Dernières observations pour le tableau 5.3 (Angola, Mozambique, Afrique subsaharienne, monde) | https://unstats.un.org/SDGAPI/v1/sdg/Series/Data?seriesCode=SI_COV_BENFTS&areaCode=24&areaCode=508&areaCode=202&areaCode=1&pageSize=500 | 2022–2023 (consulté le 20 novembre 2026) | Oui | **Disponible** |
 | `OIT_ILOSTAT_RDC_salaries_secteur_public_2020.json` | `06_sources/officielles_web/` | OIT, ILOSTAT | Extraction API | Nombre de salariés du secteur public en RDC ; une seule observation disponible pour 2019–2025 | https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_SEX_STE_INS_NB&ref_area=COD&timefrom=2019&timeto=2025&sex=SEX_T&classif1=STE_AGGREGATE_EES&classif2=INS_SECTOR_PUB&format=json | 2020 | Oui (`_texte/` : métadonnées) | **Disponible** |
 | `FAO_RDC_agriculture_emploi.txt` | `06_sources/officielles_web/` | FAO | Base de données / profil pays | Part de l'agriculture dans l'emploi (~68 %), sécurité alimentaire RDC | https://www.fao.org/faostat/ | 2022–2023 | Oui | **Disponible** |
 | `BIT_World_Social_Protection_Report_2020-22.txt` | `06_sources/officielles_web/` | BIT / OIT | Rapport mondial | Définition de la protection sociale, indicateurs mondiaux de couverture, cadre ODD 1.3.1 | https://www.ilo.org/wcmsp5/groups/public/---dgreports/---dcomm/---publ/documents/publication/wcms_817572.pdf | 2021 (rapport 2020–22) | Oui | **Disponible** |

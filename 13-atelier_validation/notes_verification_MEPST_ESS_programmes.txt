@@ -3,6 +3,15 @@ ESS et programmes de gratuité scolaire
 
 Date de vérification : 2026-11-08
 
+Mise à jour du 2026-12-10 — Les constats ci-dessous décrivent les ESS avant
+harmonisation. Dans le classeur de travail 2019, « Inventaire des régimes » ! AA6
+et « Régime 1 » ! L5 passent de 16 668 703 à 15 105 337 (premier bulletin,
+tableau 10, note 22 : projection du ministère de l’EPST). Le classeur reçu
+est conservé sous « ESS MEPST 2019 - original avant harmonisation.xlsm »
+dans ce dossier. Les trois classeurs de 2020 à 2022 concordaient déjà.
+L’annuaire MINEDUC 2023–2024 porte sur les inscrits d’une autre période et ne
+remplace aucune de ces valeurs. Pas de réimport en base à cette étape.
+
 1. Identification
 
 Le MEPST est le Ministère de l'Enseignement primaire, secondaire et

@@ -82,6 +82,7 @@ Ce fichier peut être mis à jour régulièrement par l’utilisateur ou par un 
 - [x] Rafraîchir les tableaux et données depuis les bases SQL et le tableau de bord (2026-09-03)
 - [x] Générer un classeur XLSX stable pour les graphiques de l’annexe B (données + métadonnées questionnaire + graphiques Excel) (2026-09-03)
 - [ ] Réviser les textes d'accompagnement et contextuels à partir des séries actualisées
+- [x] Revoir les notes de lecture et les notes Word ; séparer les limites publiées des vérifications à transmettre aux institutions (19 novembre 2026).
 
 ## Phase 6 — Assemblage et export
 

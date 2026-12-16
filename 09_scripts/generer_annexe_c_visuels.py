@@ -77,6 +77,7 @@ from visualiser_regimes import (  # noqa: E402
     load_all,
 )
 from integrer_dashboard_bulletin import (  # noqa: E402
+    format_pct as fmt_pct,
     DENOM_DB_PATH,
     METRIC_BY_INDICATOR,
     SETTINGS_PATH,
@@ -114,10 +115,10 @@ ODD_METHODOLOGY_SPECS = {
         "formula": "Population couverte par au moins une prestation ou cotisant activement ÷ population totale × 100.",
     },
     "ind_22_enfants": {
-        "definition": "Proportion de la population âgée de 0 à 17 ans bénéficiant d'au moins une prestation en espèces de protection sociale destinée aux enfants ou aux familles.",
-        "numerator": "Nombre de bénéficiaires âgés de 0 à 17 ans recevant au moins une prestation en espèces pour enfants ou famille, hors indemnités journalières de maladie ou de maternité.",
+        "definition": "Part des enfants de 0 à 17 ans qui bénéficient d’au moins une prestation de protection sociale destinée aux enfants ou aux familles. En RDC, le calcul inclut des prestations en espèces et une prestation en nature : les repas scolaires du PAM.",
+        "numerator": "Le calcul national additionne les enfants bénéficiaires des allocations familiales, les bénéficiaires de rentes d’orphelin et les élèves bénéficiaires des repas scolaires du PAM (prestation en nature). Les données agrégées ne permettent pas d’éliminer les doubles comptes entre prestations.",
         "denominator": "Population totale âgée de 0 à 17 ans.",
-        "formula": "Bénéficiaires âgés de 0 à 17 ans ÷ population totale âgée de 0 à 17 ans × 100.",
+        "formula": "Somme des effectifs retenus ÷ population totale âgée de 0 à 17 ans × 100.",
     },
     "ind_23_maternite": {
         "definition": "Proportion de femmes ayant accouché qui reçoivent une prestation en espèces de maternité.",
@@ -173,11 +174,6 @@ def fmt_int(value: float | None) -> str:
         return "[N/D]"
     return f"{value:,.0f}".replace(",", " ")
 
-
-def fmt_pct(value: float | None) -> str:
-    if value is None:
-        return "[N/D]"
-    return f"{value:.1f}".replace(".", ",")
 
 
 def _write_image_with_retry(fig, out_path: Path, *, width: int, height: int, scale: int,
@@ -458,28 +454,48 @@ def build_charts_markdown(ratio_file: str | None, numerator_file: str | None) ->
     )
 
 
-def _strip_trailing_year(meta: str, year: int) -> str:
-    """Retire un suffixe « (YYYY) » terminal correspondant à l'année en cours, afin de
-    pouvoir comparer et regrouper le texte de source indépendamment de l'année."""
-    return re.sub(rf"\s*\({year}\)\s*$", "", meta).strip()
+def _published_source(construction: dict) -> str:
+    """Ne pas publier le champ de suivi libre (saisie, cellules, codes de base)."""
+    meta = construction.get("meta") or ""
+    if (construction.get("params") or {}).get("method") == "extrapolation_tcam_ins":
+        if construction.get("indicatorKey") == "ind_23_maternite":
+            return "extrapolation du bulletin à partir des naissances estimées en 2019–2024 (population INS et taux de natalité de DonnéesMondiales.com)"
+        return "extrapolation du bulletin à partir de la série INS 2019–2024"
+    if (construction.get("params") or {}).get("method") == "handicap_population_extrapolee":
+        return "3 % de la population totale extrapolée par le bulletin à partir de la série INS 2019–2024"
+    if "DonnéesMondiales.com" in meta and "INS/RDC" in meta:
+        return "estimation à partir de la population INS/RDC et du taux de natalité de DonnéesMondiales.com (source secondaire)"
+    if meta.startswith("Estimation BIT/OMS"):
+        rate = (construction.get("params") or {}).get("prevalencePercent")
+        pop = "INS/RDC" if "INS/RDC" in meta else "ONU, WPP 2024" if "ONU WPP 2024" in meta else None
+        if pop and rate is not None:
+            return f"estimation BIT/OMS, {rate} % de la population ({pop})"
+    if meta.startswith("src-unwpp-2024jul-rev "):
+        return "ONU, Perspectives de la population mondiale, révision 2024"
+    if "INS/RDC, canevas de collecte 2026" in meta:
+        source = "INS/RDC, canevas de collecte 2026"
+        if "proportion INS approximative" in meta:
+            return source + " (part estimée des 0–17 ans)"
+        if "moins population 65 ans" in meta:
+            return source + " (approximation : population active de 15 ans et plus moins les 65 ans et plus)"
+        if "naissances vivantes" in meta:
+            return source + " (naissances vivantes déclarées)"
+        if "population active" in meta:
+            return source + " (population active estimée)"
+        return source
+    return "source non précisée"
 
 
 def build_denominator_footnote(indicator_key: str, years: list[int], denom_constructions: dict) -> str:
     if indicator_key == "ind_28_vulnerables":
         return (
-            "Dénominateur : population totale moins les cotisants actifs dédupliqués, "
-            "TRESOR inclus, et les bénéficiaires de pensions de vieillesse."
+            "La population vulnérable est estimée à partir des séries des tableaux C.1, C.7 et C.9."
         )
-    """Factorise, par plage d'années consécutives partageant la même source, le détail
-    de construction du dénominateur — au lieu de répéter la même source une fois par
-    année (ex. « 2019 : Base OIT (2019) ; 2020 : Base OIT (2020)… »), produit
-    « 2019–2024 : Base OIT ; 2026 : Saisie manuelle (valeur manquante). »"""
     meta_by_year: dict[int, str] = {}
     for year in years:
         construction = denom_constructions.get(f"{indicator_key}::{year}") or {}
-        meta = (construction.get("meta") or "").strip()
-        if meta:
-            meta_by_year[year] = _strip_trailing_year(meta, year)
+        if construction.get("value") is not None:
+            meta_by_year[year] = _published_source(construction)
 
     ordered_years = sorted(meta_by_year.keys())
     parts: list[str] = []
@@ -501,10 +517,7 @@ def build_denominator_footnote(indicator_key: str, years: list[int], denom_const
         i = j + 1
 
     if not parts:
-        return (
-            "Construction du dénominateur détaillée dans le tableau de bord (onglet "
-            "« Indicateurs », panneau « Construction des dénominateurs »)."
-        )
+        return ""
     return "Sources du dénominateur — " + " ; ".join(parts) + "."
 
 
@@ -572,23 +585,15 @@ def build_indicator_section(
     numerator_notes = []
     if indicator_key == "ind_22_enfants":
         numerator_notes.append(
-            "Pour les allocations familiales de la CNSS, le nombre d'enfants bénéficiaires est estimé "
-            "en multipliant par 3,17 le nombre de titulaires de prestations familiales communiqué par "
-            "la CNSS. Ce facteur correspond au nombre moyen d'enfants de moins de 20 ans par foyer en "
-            "RDC en 2013, d'après UN HH Size and Composition 2019. Il s'agit donc d'une estimation et "
-            "non d'un décompte administratif direct d'enfants."
+            "Allocations familiales CNSS : estimation de 3,17 enfants par titulaire, "
+            "non un décompte individuel (ONU, Household Size and Composition, 2019 ; "
+            "moyenne des moins de 20 ans par foyer en RDC en 2013). Voir le tableau 4.6."
         )
     if indicator_key == "ind_28_vulnerables":
         numerator_notes.append(
-            "Le numérateur additionne les enfants bénéficiaires de prestations familiales, "
-            "dont les allocations familiales CNSS déjà estimées à partir de 3,17 enfants "
-            "par titulaire, et les enfants servis par les repas scolaires PAM (2021-2025). "
-            "Faute d'identifiant individuel commun, cette somme ne déduplique pas un éventuel "
-            "recoupement entre les deux interventions. En 2024, la valeur PAM retenue est "
-            "272 000 enfants, avec réserve : le tableau détaillé du rapport indique 194 636 "
-            "enfants servis sur site. Le dénominateur est la population totale, moins les "
-            "cotisants actifs dédupliqués, TRESOR inclus, et les bénéficiaires de pensions "
-            "de vieillesse."
+            "Un enfant peut être compté au titre des prestations familiales et des repas scolaires. "
+            "Voir le tableau C.2 pour les allocations familiales et le tableau 4.8 pour le changement "
+            "de périmètre des repas scolaires en 2025."
         )
     if indicator_key == "ind_29_cotisants":
         numerator_notes.append(

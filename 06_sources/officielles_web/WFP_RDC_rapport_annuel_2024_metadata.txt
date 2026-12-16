@@ -3,5 +3,5 @@ Identifiant WFP : WFP-0000165346.
 Nature : rapport annuel institutionnel ; source primaire.
 Indicateur retenu : 272 000 enfants, valeur narrative retenue à la demande du responsable du bulletin.
 Usage : ESS PAM 2024 et indicateur d'assistance sociale des personnes vulnérables.
-Réserve majeure : le tableau détaillé du même rapport donne 194 636 enfants servis sur site. L'écart n'est pas résolu et doit être signalé. L'activité couvrait six provinces.
+Rapprochement vérifié : p. 104, activité 04, A.1.3, réalisations (« Actual »), élèves du primaire : 194 636 sur site + 77 335 pour les rations à emporter = 271 971, soit les 272 000 de la p. 16 après arrondi au millier. Le récit couvre six provinces. Le tableau distingue les modalités, mais ne documente pas le dédoublonnage individuel.
 Citation recommandée : PAM (2025), Annual Country Report 2024 — Democratic Republic of the Congo, WFP-0000165346.

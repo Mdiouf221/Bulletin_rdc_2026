@@ -46,14 +46,14 @@ TARGETS = (
     (
         BASE_DIR / "03_chapitres" / "chapitre_5" / "00_plan_chapitre_5.md",
         {
-            "Population totale (%)": "global_131",
-            "Population 0–17 ans (%)": "ind_22_enfants",
-            "Femmes ayant accouché — allocation de maternité CNSS (%)": "ind_23_maternite",
-            "Personnes âgées — pension vieillesse (%)": "ind_27_vieillesse",
-            "Actifs — cotisants à un régime contributif (%)": "ind_29_cotisants",
-            "Personnes handicapées — invalidité (%)": "ind_24_handicap",
-            "Force de travail — AT/MP (%)": "ind_25_atmp",
-            "Personnes vulnérables — assistance sociale (%)": "ind_28_vulnerables",
+            "Population totale": "global_131",
+            "Enfants ou ménages avec enfants": "ind_22_enfants",
+            "Maternité": "ind_23_maternite",
+            "Handicap grave": "ind_24_handicap",
+            "Accidents du travail": "ind_25_atmp",
+            "Vieillesse": "ind_27_vieillesse",
+            "Personnes vulnérables": "ind_28_vulnerables",
+            "Cotisants au régime de retraite": "ind_29_cotisants",
         },
     ),
 )
@@ -231,27 +231,8 @@ def compute_numerator(
     questionnaire_data: dict | None = None,
 ) -> float | None:
     if indicator_key == "ind_28_vulnerables":
-        children = _compute_numerator_for_indicator(
-            "ind_22_enfants",
-            year,
-            regime_rows,
-            prestation_rows,
-            odd_nodes,
-            decisions,
-            questionnaire_data,
-        )
-        assistance = _compute_numerator_for_indicator(
-            "ind_28_vulnerables",
-            year,
-            regime_rows,
-            prestation_rows,
-            odd_nodes,
-            decisions,
-            questionnaire_data,
-        )
-        if children is None and assistance is None:
-            return None
-        return (children or 0.0) + (assistance or 0.0)
+        items = compute_numerator_breakdown(indicator_key, year, regime_rows, prestation_rows, odd_nodes, decisions)
+        return sum(item["value"] for item in items) if items else None
 
     return _compute_numerator_for_indicator(
         indicator_key,
@@ -371,7 +352,8 @@ def compute_numerator_breakdown(
             odd_nodes,
             decisions,
         )
-        return children + assistance
+        child_ids = {item["id"] for item in children}
+        return children + [item for item in assistance if item["id"] not in child_ids]
 
     return _compute_numerator_breakdown_for_indicator(
         indicator_key,
@@ -564,12 +546,15 @@ def get_denominator_value(
 def format_pct(value: float | None) -> str:
     if value is None or not math.isfinite(value):
         return "[N/D]"
+    if 0 < value < 0.05:
+        return "< 0,05"
     return f"{value:.1f}".replace(".", ",")
 
 
 def replace_table_row(markdown_text: str, row_label: str, values: list[str], target_path: Path) -> str:
     escaped = re.escape(row_label)
-    row_pattern = re.compile(rf"^\| {escaped} \|.*$", re.MULTILINE)
+    # Les définitions du tableau 5.1 portent les mêmes libellés, mais pas les colonnes annuelles.
+    row_pattern = re.compile(rf"^\| {escaped} \|(?:[^|\n]*\|){{{len(values)}}}$", re.MULTILINE)
     replacement = f"| {row_label} | " + " | ".join(values) + " |"
     if not row_pattern.search(markdown_text):
         raise ValueError(f"Ligne introuvable dans {target_path} : {row_label}")
@@ -579,7 +564,7 @@ def replace_table_row(markdown_text: str, row_label: str, values: list[str], tar
 def parse_table_years(markdown_text: str) -> list[int]:
     years: list[int] = []
     for line in markdown_text.splitlines():
-        if not line.startswith("| Sous-indicateur ODD 1.3.1 |"):
+        if not line.startswith(("| Sous-indicateur ODD 1.3.1 |", "| Indicateur |", "| Mesure nationale (%) |")):
             continue
         candidate_years = [int(token) for token in re.findall(r"\b(19\d{2}|20\d{2}|21\d{2})\b", line)]
         if len(candidate_years) >= 2:
@@ -674,7 +659,9 @@ def main() -> int:
 
             chapter_text = chapter_text.replace(
                 "Les estimations [EST.] seront calculées par le script `generer_figures_ch4.py` depuis la base.",
-                "Les valeurs du tableau sont générées automatiquement depuis le dashboard via le script `integrer_dashboard_bulletin.py`.",
+                ("Sources : ESS annuelles des institutions et populations de référence (voir les tableaux C.1 à C.9)."
+                 if target_path.parent.name == "chapitre_5" else
+                 "Les valeurs du tableau sont générées automatiquement depuis le dashboard via le script `integrer_dashboard_bulletin.py`."),
             )
             target_path.write_text(chapter_text, encoding="utf-8-sig")
             updated_targets.append(target_path)

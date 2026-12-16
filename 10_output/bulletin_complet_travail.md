@@ -348,9 +348,7 @@ révisé (données partiellement renseignées  données pauvreté/Gini à actual
 
 ### Une croissance soutenue sur fond de fragilité économique <span class="valid-badge nv" title="Non validé — processus de validation non déclenché">non validé</span>
 
-La République Démocratique du Congo a enregistré des taux de croissance économique élevés au cours des dernières années : <a href="/files/06_sources/officielles_web/FMI_WEO_RDC_croissance_pib_pib_habitant_2024.txt" title="Source : FMI — World Economic Outlook (WEO), RDC, croissance du PIB réel, édition consultée en 2026" class="source-ref nv">+6,4 % en 2021</a>, <a href="/files/06_sources/officielles_web/FMI_WEO_RDC_croissance_pib_pib_habitant_2024.txt" title="Source : FMI — World Economic Outlook (WEO), RDC, croissance du PIB réel, édition consultée en 2026" class="source-ref nv">+9,3 % en 2022</a>, <a href="/files/06_sources/officielles_web/FMI_WEO_RDC_croissance_pib_pib_habitant_2024.txt" title="Source : FMI — World Economic Outlook (WEO), RDC, croissance du PIB réel, édition consultée en 2026" class="source-ref nv">+8,5 % en 2023</a> et <a href="/files/06_sources/officielles_web/FMI_WEO_RDC_croissance_pib_pib_habitant_2024.txt" title="Source : FMI — World Economic Outlook (WEO), RDC, croissance du PIB réel, édition consultée en 2026" class="source-ref nv">+6,1 % en 2024</a> *(FMI, WEO/DataMapper, édition consultée en 2026)*. Cette dynamique est notamment portée par le secteur minier, qui concentre d'importants gisements de cuivre, cobalt, or, diamants et coltan. Le <a href="/files/06_sources/officielles_web/FMI_WEO_RDC_croissance_pib_pib_habitant_2024.txt" title="Source : FMI — WEO/DataMapper, indicateurs macroéconomiques RDC, édition consultée en 2026" class="source-ref nv">niveau du PIB par habitant demeure faible</a> à l'échelle du continent. Selon l'<a href="/files/06_sources/officielles_web/INS_RDC_ECVM_pauvrete_inegalites_2024.txt" title="Source : INS-RDC — Enquête sur les conditions de vie des ménages (ECVM) 2024" class="source-ref nv">Institut national de la statistique (INS-RDC, ECVM 2024)</a>, la pauvreté monétaire reste élevée : <span class="val" data-val-id="s2-p1-d1" data-val-status="à valider" data-val-file="02_introduction_generale/0_2_contexte_economique_emploi.md">67,9 %</span> de la population vit sous le seuil national de pauvreté, soit près de sept personnes sur dix. Les inégalités de niveau de vie demeurent également marquées, avec un indice de Gini estimé à <span class="val" data-val-id="s2-p1-d2" data-val-status="à valider" data-val-file="02_introduction_generale/0_2_contexte_economique_emploi.md">0,381</span> en 2024 *(INS-RDC, ECVM 2024)*<sup>1</sup>. Ces éléments confirment la persistance d'une vulnérabilité économique structurelle.
-
-<sup>1</sup> *Une estimation antérieure de la Banque mondiale (WDI) situait l'indice de Gini de la RDC à 0,447 en 2020 ; cet écart reflète à la fois l'actualisation méthodologique de l'ECVM 2024 et l'évolution de la période de référence. La valeur INS-RDC 2024, transmise directement par l'institution (canevas de collecte 2026), est retenue ici comme référence prioritaire.*
+La République Démocratique du Congo a enregistré des taux de croissance économique élevés au cours des dernières années : <a href="/files/06_sources/officielles_web/FMI_WEO_RDC_croissance_pib_pib_habitant_2024.txt" title="FMI, WEO/DataMapper, croissance du PIB réel de la RDC (édition consultée en 2026)." class="source-ref nv">+6,4 % en 2021, +9,3 % en 2022, +8,5 % en 2023 et +6,1 % en 2024</a>. Cette dynamique est notamment portée par le secteur minier, qui concentre d'importants gisements de cuivre, cobalt, or, diamants et coltan. Le <a href="/files/06_sources/officielles_web/FMI_WEO_RDC_croissance_pib_pib_habitant_2024.txt" title="Source : FMI — WEO/DataMapper, indicateurs macroéconomiques RDC, édition consultée en 2026" class="source-ref nv">niveau du PIB par habitant demeure faible</a> à l'échelle du continent. Selon l'<a href="/files/06_sources/officielles_web/INS_RDC_ECVM_pauvrete_inegalites_2024.txt" title="Source : INS-RDC — Enquête sur les conditions de vie des ménages (ECVM) 2024" class="source-ref nv">Institut national de la statistique (INS-RDC, ECVM 2024)</a>, la pauvreté monétaire reste élevée : <span class="val" data-val-id="s2-p1-d1" data-val-status="à valider" data-val-file="02_introduction_generale/0_2_contexte_economique_emploi.md">67,9 %</span> de la population vit sous le seuil national de pauvreté, soit près de sept personnes sur dix. Les inégalités de niveau de vie demeurent également marquées, avec un indice de Gini estimé à <span class="val" data-val-id="s2-p1-d2" data-val-status="à valider" data-val-file="02_introduction_generale/0_2_contexte_economique_emploi.md">0,381</span> en 2024<span class="footnote">Cette estimation de l’INS n’est pas directement comparable à celle de la Banque mondiale pour 2020 (0,447 ; WDI).</span>. Ces éléments confirment la persistance d'une vulnérabilité économique structurelle.
 
 <p class="fig-caption"><strong>Figure 1.3</strong> — Évolution du taux de croissance annuel du PIB réel en RDC (2000–2024, en %)</p>
 
@@ -547,11 +545,11 @@ Les socles constituent un niveau élémentaire de protection à partir duquel le
 En RDC, les engagements relatifs à ces instruments sont de nature différente :
 
 - La <a href="/files/06_sources/normes_oit/_texte/C102 - Convention sur la securite sociale normes minimales (No. 102), 1952_metadata.txt" title="Source : OIT — Convention no 102 ; fiche de référence sur la ratification de la RDC" class="source-ref source-ref-text nv" data-val-id="s11-p3-c1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_1/1_1_definitions_approches.md">Convention no 102 a été ratifiée par la RDC le 3 avril 1987</a>, avec acceptation des parties V (vieillesse), VII (accidents du travail et maladies professionnelles), IX (invalidité) et X (survivants).
-- La <a href="/files/06_sources/normes_oit/_texte/R202 - Recommandation sur les socles de protection sociale (No. 202), 2012 - Brochure_metadata.txt" title="Source : OIT — Recommandation no 202 ; statut de recommandation non soumise à ratification" class="source-ref source-ref-text nv" data-val-id="s11-p3-c2" data-val-status="à valider" data-val-file="03_chapitres/chapitre_1/1_1_definitions_approches.md">Recommandation no 202, adoptée en 2012, n'est pas soumise à ratification</a>. La fiche de référence enregistrée pour la <a href="/files/06_sources/officielles_web/RDC_SNPS_2016.txt" title="Source : Gouvernement de la RDC (2016) — SNPS ; fiche de référence, document intégral non disponible dans le dossier" class="source-ref source-ref-text nv" data-val-id="s11-p3-c3" data-val-status="à valider" data-val-file="03_chapitres/chapitre_1/1_1_definitions_approches.md">Stratégie nationale de la protection sociale de 2016</a> indique que cette recommandation est mobilisée dans le cadre de référence national et associée à l'axe relatif au socle de protection sociale.
+- La <a href="/files/06_sources/normes_oit/_texte/R202 - Recommandation sur les socles de protection sociale (No. 202), 2012 - Brochure_metadata.txt" title="Source : OIT — Recommandation no 202 ; statut de recommandation non soumise à ratification" class="source-ref source-ref-text nv" data-val-id="s11-p3-c2" data-val-status="à valider" data-val-file="03_chapitres/chapitre_1/1_1_definitions_approches.md">Recommandation no 202, adoptée en 2012, n'est pas soumise à ratification</a>. La fiche de référence enregistrée pour la <a href="/files/06_sources/officielles_web/RDC_SNPS_2016.txt" title="Gouvernement de la RDC, Stratégie nationale de la protection sociale (2016), fiche de référence." class="source-ref source-ref-text nv" data-val-id="s11-p3-c3" data-val-status="à valider" data-val-file="03_chapitres/chapitre_1/1_1_definitions_approches.md">Stratégie nationale de la protection sociale de 2016</a> indique que cette recommandation est mobilisée dans le cadre de référence national et associée à l'axe relatif au socle de protection sociale.
 
 Les documents stratégiques nationaux consultés présentent deux niveaux de cadrage :
 
-- La <a href="/files/06_sources/officielles_web/RDC_SNPS_2016.txt" title="Source : Gouvernement de la RDC (2016) — SNPS ; fiche de référence, document intégral non disponible dans le dossier" class="source-ref source-ref-text nv" data-val-id="s11-p4-c1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_1/1_1_definitions_approches.md">Stratégie nationale de la protection sociale de 2016</a> fixe une vision à l'horizon 2030 et articule l'action autour de trois axes : l'accès aux services sociaux de base et à une sécurité élémentaire de revenu pour les personnes vulnérables ; le renforcement et l'extension des systèmes d'assurance sociale ; et le renforcement du cadre institutionnel, des capacités et du financement de la protection sociale.
+- La <a href="/files/06_sources/officielles_web/RDC_SNPS_2016.txt" title="Gouvernement de la RDC, Stratégie nationale de la protection sociale (2016), fiche de référence." class="source-ref source-ref-text nv" data-val-id="s11-p4-c1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_1/1_1_definitions_approches.md">Stratégie nationale de la protection sociale de 2016</a> fixe une vision à l'horizon 2030 et articule l'action autour de trois axes : l'accès aux services sociaux de base et à une sécurité élémentaire de revenu pour les personnes vulnérables ; le renforcement et l'extension des systèmes d'assurance sociale ; et le renforcement du cadre institutionnel, des capacités et du financement de la protection sociale.
 - La <a href="/files/06_sources/officielles_web/MINAS_SNPS-NC_RDC_2025-2029.pdf" title="Source : MINAS — Stratégie nationale de protection sociale non contributive 2025–2029" class="source-ref source-ref-text nv" data-val-id="s11-p4-c2" data-val-status="à valider" data-val-file="03_chapitres/chapitre_1/1_1_definitions_approches.md">Stratégie nationale de protection sociale non contributive couvrant la période 2025–2029</a> porte spécifiquement sur le volet non contributif et retient quatre axes : le développement des filets sociaux ; l'inclusion économique et le renforcement des capacités productives ; la protection sociale adaptative aux chocs ; et le renforcement des capacités institutionnelles et du système national de protection sociale non contributive. Le <a href="/files/06_sources/officielles_web/MINAS_validation_SNPS-NC_RDC_2025.html" title="Source : MINAS (21 mai 2025) — annonce sur la validation technique de la SNPS-NC" class="source-ref source-ref-text nv" data-val-id="s11-p4-c3" data-val-status="à valider" data-val-file="03_chapitres/chapitre_1/1_1_definitions_approches.md">MINAS rapporte une validation technique en mai 2025 et précise que le document devait ensuite être soumis au Conseil des ministres en vue de son adoption officielle</a>. Les sources consultées ne permettent pas de confirmer cette adoption formelle ou sa mise en œuvre, ni d'établir si la SNPS-NC a remplacé la SNPS de 2016 comme cadre général en vigueur.
 
 Une troisième acception, plus large, est mobilisée dans les stratégies nationales de développement social. Elle englobe les programmes d'assistance sociale ciblés sur les populations vulnérables, les politiques d'accès aux services sociaux de base et les dispositifs de réponse aux crises. Cette conception rejoint les engagements internationaux formalisés dans les Objectifs de développement durable, notamment l'indicateur ODD 1.3.1, qui mesure la proportion de la population couverte par des socles ou des systèmes de protection sociale.
@@ -862,14 +860,14 @@ Les programmes d’assistance versent de l’argent ou fournissent une aide en n
 
 | Programme | Type d'intervention | Population cible | Bailleur principal | Organisme de mise en œuvre | Périmètre | Statut au 31.12.2025 |
 |---|---|---|---|---|:---:|:---:|
-| <a href="/files/06_sources/officielles_web/PAM_RDC_programmes_transferts_2026.txt" title="PAM — Transferts de ressources sans conditions ; chiffres historiques 2021–2022 à confirmer" class="source-ref source-ref-text nv" data-val-id="s32-t4-pam1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">PAM — Transferts de ressources sans conditions</a><br><small><em>Activité continue depuis les années 2000 ; situation au 31.12.2025 à confirmer</em></small> <a href="/files/06_sources/officielles_web/PAM_RDC_page_officielle_2026.txt" title="PAM RDC — page officielle archivée ; description des activités, sans série historique 2021–2022" class="source-ref source-ref-text nv" data-val-id="s32-t4-pam1-src" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md"><sup>[1]</sup></a> | Transferts monétaires et alimentaires inconditionnels | Ménages en insécurité alimentaire, personnes déplacées à l’intérieur du pays et populations des zones de conflit | Donateurs internationaux (UE, USAID, RU…) | PAM | Est de la RDC (périmètre national à confirmer) | À confirmer |
+| <a href="/files/06_sources/officielles_web/PAM_RDC_programmes_transferts_2026.txt" title="PAM — Transferts de ressources sans conditions ; effectifs provisoires pour 2021–2022" class="source-ref source-ref-text nv" data-val-id="s32-t4-pam1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">PAM — Transferts de ressources sans conditions</a><br><small><em>Activité continue depuis les années 2000 ; situation au 31.12.2025 à confirmer</em></small> <a href="/files/06_sources/officielles_web/PAM_RDC_page_officielle_2026.txt" title="PAM RDC — page officielle archivée ; description des activités, sans série historique 2021–2022" class="source-ref source-ref-text nv" data-val-id="s32-t4-pam1-src" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md"><sup>[1]</sup></a> | Transferts monétaires et alimentaires inconditionnels | Ménages en insécurité alimentaire, personnes déplacées à l’intérieur du pays et populations des zones de conflit | Donateurs internationaux (UE, USAID, RU…) | PAM | Est de la RDC (périmètre national à confirmer) | À confirmer |
 | <a href="/files/06_sources/officielles_web/PAM_RDC_programmes_transferts_2026.txt" title="PAM + MEPST — Programme national de cantines scolaires — phase pilote initiée en 2023 pour consolider la gratuité de l'enseignement primaire" class="source-ref source-ref-text nv" data-val-id="s32-t4-cantine" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">PAM — Cantines scolaires</a><br><small><em>Phase pilote engagée en 2023 et toujours en cours en 2025 ; données non consolidées</em></small> <a href="/files/06_sources/officielles_web/PAM_RDC_programmes_transferts_2026.txt" title="PAM RDC — cantines scolaires : phase pilote, écoles publiques, objectif nutritionnel et scolarisation" class="source-ref source-ref-text nv" data-val-id="s32-t4-cantine-src" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md"><sup>[1]</sup></a> | Transferts en nature (repas nutritifs en milieu scolaire) | Enfants scolarisés dans les écoles publiques | PAM et donateurs | PAM et MEPST | Phase pilote (périmètre à préciser) | Actif (pilote) |
 | <a href="/files/06_sources/officielles_web/WFP_RDC_rapport_annuel_2025.pdf" title="PAM — rapport annuel RDC 2025 ; données détaillées au tableau 3.5" class="source-ref source-ref-text nv" data-val-id="s32-t4-cantine-2025" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">PAM — Cantines scolaires</a><br><small><em>Activités du PAM en RDC : tableau 3.5</em></small> <a href="/files/06_sources/officielles_web/WFP_RDC_rapport_annuel_2025.pdf" title="PAM — rapport annuel RDC 2025, alimentation scolaire" class="source-ref source-ref-text nv" data-val-id="s32-t4-cantine-2025-src" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md"><sup>[2]</sup></a> | Transferts en nature (repas chauds) | Enfants vulnérables scolarisés | PAM et partenaires publics et provinciaux | PAM | Sud-Kivu, Tanganyika, Kasaï-Oriental, Kasaï-Central et Lomami | Actif en 2025 |
-| <a href="/files/06_sources/officielles_web/UNICEF_RDC_transferts_monetaires_2021-2022.txt" title="UNICEF — Cash + Nutrition au Tanganyika — 226 648 enfants bénéficiaires en 2021 ; périmètre ultérieur à confirmer" class="source-ref source-ref-text nv" data-val-id="s32-t4-unicef1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">UNICEF — Cash + Nutrition</a><br><small><em>Données disponibles depuis 2021 ; situation au 31.12.2025 à confirmer</em></small> <a href="/files/06_sources/officielles_web/UNICEF_RDC_transferts_monetaires_2021-2022.txt" title="Source : Premier bulletin (2023) citant données UNICEF 2021 — province de Tanganyika" class="source-ref source-ref-text nv" data-val-id="s32-t4-unicef1-src" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md"><sup>[2]</sup></a> | Transferts monétaires et soutien nutritionnel | Enfants malnutris ; ménages vulnérables (urgence humanitaire) | UNICEF et donateurs institutionnels | UNICEF et partenaires | Tanganyika (périmètre hors province à confirmer) | À confirmer |
+| <a href="/files/06_sources/officielles_web/UNICEF_RDC_transferts_monetaires_2021-2022.txt" title="UNICEF — Cash + Nutrition au Tanganyika — 226 648 enfants bénéficiaires en 2021" class="source-ref source-ref-text nv" data-val-id="s32-t4-unicef1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">UNICEF — Cash + Nutrition</a><br><small><em>Données disponibles depuis 2021 ; situation au 31.12.2025 à confirmer</em></small> <a href="/files/06_sources/officielles_web/UNICEF_RDC_transferts_monetaires_2021-2022.txt" title="Source : Premier bulletin (2023) citant données UNICEF 2021 — province de Tanganyika" class="source-ref source-ref-text nv" data-val-id="s32-t4-unicef1-src" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md"><sup>[2]</sup></a> | Transferts monétaires et soutien nutritionnel | Enfants malnutris ; ménages vulnérables (urgence humanitaire) | UNICEF et donateurs institutionnels | UNICEF et partenaires | Tanganyika (périmètre hors province à confirmer) | À confirmer |
 | <a href="/files/06_sources/officielles_web/Banque_mondiale_STEP_RDC_2023.txt" title="Banque mondiale — projet STEP : 530 000 bénéficiaires directs de transferts ou THIMO entre 2014 et 2022" class="source-ref source-ref-text nv" data-val-id="s32-t4-step" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">Banque mondiale — projet STEP</a><br><small><em>Période des résultats : de février 2014 à décembre 2022</em></small> <a href="/files/06_sources/officielles_web/Banque_mondiale_STEP_RDC_2023.txt" title="Source : Banque mondiale — résultats du projet STEP" class="source-ref source-ref-text nv" data-val-id="s32-t4-step-src" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md"><sup>[3]</sup></a> | Transferts monétaires sans conditions et THIMO | Ménages vulnérables et travailleurs temporaires | Banque mondiale / IDA et fonds fiduciaires | Fonds Social de la RDC | Six provinces et Kinshasa | Clôturé |
 | <a href="/files/06_sources/officielles_web/UNICEF_Nsele_transferts_RDC.txt" title="UNICEF, PAM et FAO — transferts monétaires à Nsele : environ 23 000 ménages puis 16 000 ménages vulnérables" class="source-ref source-ref-text nv" data-val-id="s32-t4-nsele" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">UNICEF/PAM/FAO — transferts monétaires à Nsele</a><br><small><em>Phase initiale de 3 mois, puis phase de protection sociale de 6 mois</em></small> <a href="/files/06_sources/officielles_web/UNICEF_Nsele_transferts_RDC.txt" title="Source : Nations Unies en RDC — évaluation de l'intervention à Nsele" class="source-ref source-ref-text nv" data-val-id="s32-t4-nsele-src" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md"><sup>[4]</sup></a> | Transferts monétaires et accompagnement | Ménages vulnérables | UNICEF, PAM et FAO | UNICEF, PAM et FAO | Commune de Nsele, Kinshasa | Clôturé / ponctuel |
 
-*Les programmes actifs en 2025 se distinguent des deux initiatives antérieures, désormais closes. Les effectifs se rapportent à des périodes différentes et ne forment pas une série homogène. Pour les programmes à financement intermittent, l’aide peut s’interrompre entre deux cycles de financement.*
+*Lecture : les effectifs portent sur des périodes différentes ; ils ne constituent pas une série annuelle.*
 
 <div class="table-sources"><small>Sources : <a href="/files/06_sources/bulletins_rdc/_texte/Bulletin Statistique RDC- premiere édition.txt" title="Premier bulletin statistique de la protection sociale en RDC (2023) — ch. 2.3 : cartographie des programmes non contributifs" class="source-ref source-ref-text nv" data-val-id="s32-t4-src-bul" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">Premier bulletin RDC (2023), ch. 2.3</a> · <a href="/files/06_sources/officielles_web/PAM_RDC_programmes_transferts_2026.txt" title="PAM — site officiel wfp.org (consulté juin 2026)" class="source-ref source-ref-text nv" data-val-id="s32-t4-src-pam" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">PAM (wfp.org, 2026)</a> · <a href="/files/06_sources/officielles_web/UNICEF_RDC_transferts_monetaires_2021-2022.txt" title="UNICEF RDC — transferts monétaires humanitaires (2021-2022, actif intermittent)" class="source-ref source-ref-text nv" data-val-id="s32-t4-src-uni" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">UNICEF RDC (2021–2025)</a> · <a href="/files/06_sources/officielles_web/Banque_mondiale_STEP_RDC_2023.txt" title="Banque mondiale — projet STEP, résultats 2014–2022" class="source-ref source-ref-text nv" data-val-id="s32-t4-src-step" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">Banque mondiale (STEP, 2023)</a> · <a href="/files/06_sources/officielles_web/UNICEF_Nsele_transferts_RDC.txt" title="Nations Unies en RDC — intervention de transferts monétaires à Nsele" class="source-ref source-ref-text nv" data-val-id="s32-t4-src-nsele" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">UNICEF/PAM/FAO (Nsele)</a> · <a href="/files/06_sources/normes_oit/_texte/R202 - Recommandation sur les socles de protection sociale (No. 202), 2012 - Brochure.txt" title="OIT — Recommandation no 202 sur les socles de protection sociale (2012)" class="source-ref source-ref-text nv" data-val-id="s32-t4-src-r202" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">R202 (OIT, 2012)</a><br><em>La liste n’est pas exhaustive.</em></small></div>
 
@@ -989,10 +987,10 @@ La gratuité des services publics, les soins préventifs, la formation professio
 | <a href="/files/06_sources/officielles_web/RDC_programmes_non_contributifs_gouvernementaux.txt" title="Gratuité de l'enseignement primaire — Instruction n°001/MINEPSP/CABMIN/2019 — suppression des frais de scolarité dans les écoles primaires publiques. Série chronologique détaillée au tableau 3.7." class="source-ref source-ref-text nv" data-val-id="s32-t5-educ" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">Gratuité de l'enseignement primaire public</a><br><small><em>Depuis la rentrée de septembre 2019 (effectifs : tableau 3.7)</em></small> | Suppression des frais de scolarité pour faciliter l’accès à l’école des enfants de ménages pauvres | Enfants en âge scolaire (écoles primaires publiques) | MEPST | National | Actif |
 | <a href="/files/06_sources/officielles_web/RDC_programmes_non_contributifs_gouvernementaux.txt" title="Gratuité de la maternité — arrêté ministériel MSPHPS — soins d'accouchement gratuits dans les formations sanitaires publiques. Opérationnalité variable selon les zones et la disponibilité des intrants." class="source-ref source-ref-text nv" data-val-id="s32-t5-matern" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">Gratuité de l'accouchement en formations sanitaires publiques</a><br><small><em>Cadre légal antérieur à 2019 — dispositif distinct du FSS Kobota Ofele</em></small> | Suppression des frais d’accouchement pour réduire les risques financiers liés à la maternité et contribuer à prévenir les décès maternels | Femmes enceintes (formations sanitaires publiques) | MSPHPS | National (application variable) | Partiellement opérationnel |
 | <a href="/files/06_sources/bulletins_rdc/_texte/Bulletin Statistique RDC- premiere édition.txt" title="Premier bulletin (2023), tableau 11 — interventions du MSPHPS : vaccination, kits médicaux, moustiquaires, dépistage VIH/TB. Données de couverture non consolidées." class="source-ref source-ref-text nv" data-val-id="s32-t5-prev" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">Soins préventifs et vaccination (programmes MSPHPS)</a><br><small><em>En continu : vaccination, distribution de moustiquaires et de kits médicaux, dépistage du VIH et de la tuberculose</em></small> | Prévention des maladies chez les personnes sans assurance maladie | Enfants de moins de 5 ans, personnes vivant avec le VIH, personnes vulnérables | MSPHPS et partenaires (OMS, UNICEF, GAVI) | National | Actif (données non consolidées) |
-| <a href="/files/06_sources/officielles_web/RDC_programmes_non_contributifs_gouvernementaux.txt" title="THIMO — composante travaux publics du projet STEP (Fonds Social RDC / Banque mondiale) — 150 000 personnes ciblées dans les provinces de l'Est. Projet STEP clôturé en juin 2025. Éventuels programmes HIMO successeurs non documentés à la date de rédaction." class="source-ref source-ref-text nv" data-val-id="s32-t5-himo" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">Programmes de travaux à Haute Intensité de Main d'Œuvre (HIMO / THIMO)</a><br><small><em>Principal dispositif documenté : travaux publics du projet STEP, clôturé en juin 2025</em></small> | Emplois temporaires rémunérés pour les ménages vulnérables dans les zones touchées par un conflit ou qui en sortent | Communautés vulnérables accueillant des personnes déplacées | Fonds Social de la RDC et bailleurs (BM / IDA) | Est de la RDC | STEP clôturé en juin 2025 ; aucune donnée sur les programmes ultérieurs |
+| <a href="/files/06_sources/officielles_web/RDC_programmes_non_contributifs_gouvernementaux.txt" title="THIMO — composante travaux publics du projet STEP (Fonds Social RDC / Banque mondiale) — 150 000 personnes ciblées dans les provinces de l'Est. Projet clos en juin 2025." class="source-ref source-ref-text nv" data-val-id="s32-t5-himo" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">Programmes de travaux à Haute Intensité de Main d'Œuvre (HIMO / THIMO)</a><br><small><em>Principal dispositif documenté : travaux publics du projet STEP, clôturé en juin 2025</em></small> | Emplois temporaires rémunérés pour les ménages vulnérables dans les zones touchées par un conflit ou qui en sortent | Communautés vulnérables accueillant des personnes déplacées | Fonds Social de la RDC et bailleurs (BM / IDA) | Est de la RDC | STEP clôturé en juin 2025 ; aucune donnée sur les programmes ultérieurs |
 | <a href="/files/06_sources/bulletins_rdc/_texte/Bulletin Statistique RDC- premiere édition.txt" title="Premier bulletin (2023), tableau 12 — MINAS : Centres de promotion sociale (812 540 bénéficiaires en 2022), Centres d'apprentissage professionnel pour PHV (214 152 bénéficiaires en 2022)." class="source-ref source-ref-text nv" data-val-id="s32-t5-minas" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">Centres de promotion sociale et d'apprentissage professionnel (MINAS)</a><br><small><em>Activité continue ; cadre légal : décret n° 05/176 du 24 novembre 2005 (PNPS)</em></small> | Formation professionnelle et aide à l’insertion sociale et professionnelle | Jeunes de 9–24 ans ; personnes vivant avec un handicap ; groupes vulnérables | MINAS | National | Actif |
 
-*Les dispositifs de niveau 3 sont exclus de l’indicateur de couverture ODD 1.3.1. Leurs effectifs sont indicatifs et ne sont pas comparables aux mesures de couverture effective du chapitre 4.*
+*Lecture : ces effectifs ne mesurent pas la couverture effective et n’entrent pas dans le calcul de l’ODD 1.3.1.*
 
 <div class="table-sources"><small>Sources : <a href="/files/06_sources/bulletins_rdc/_texte/Bulletin Statistique RDC- premiere édition.txt" title="Premier bulletin statistique de la protection sociale en RDC (2023) — tableaux 10, 11, 12 : gratuité éducation, interventions MSPHPS et MINAS" class="source-ref source-ref-text nv" data-val-id="s32-t5-src-bul" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">Premier bulletin RDC (2023), tableaux 10–12</a> · <a href="/files/06_sources/officielles_web/RDC_programmes_non_contributifs_gouvernementaux.txt" title="Programmes gouvernementaux non contributifs RDC — MEPST, gratuité enseignement (2019–2025) ; MSPHPS gratuité maternité ; Fonds Social RDC STEP/THIMO" class="source-ref source-ref-text nv" data-val-id="s32-t5-src-gouv" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">Programmes gouvernementaux RDC (compilation, juin 2026)</a> · <a href="/files/06_sources/officielles_web/RDC_SNPS_2016.txt" title="Gouvernement RDC — Stratégie nationale de la protection sociale (SNPS), 2016" class="source-ref source-ref-text nv" data-val-id="s32-t5-src-snps" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">SNPS (Gouvernement RDC, 2016)</a> · <a href="/files/04_annexes/annexe_A_notes_methodologiques.md" title="Annexe A.1 — Classification niveau 3 : dispositifs mentionnés à titre contextuel" class="source-ref source-ref-text nv" data-val-id="s32-t5-src-ann" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">Annexe A.1 du présent bulletin (cadre méthodologique, Niveau 3)</a></small></div>
 <!-- MANUEL_EDIT:FIN -->
@@ -1007,7 +1005,7 @@ Depuis la rentrée 2019, les ménages ne paient plus de frais de scolarité dans
 
 
 
-<p class="table-caption"><strong>Tableau 3.7</strong> — Nombre estimé d’élèves bénéficiant de la gratuité de l’enseignement primaire public, 2019–2022</p>
+<p class="table-caption"><strong>Tableau 3.7</strong> — Nombre estimé d’élèves bénéficiant de la gratuité de l’enseignement primaire public, 2019–2024</p>
 
 | Année | Nombre estimé d’élèves | Source |
 |---|---:|---|
@@ -1015,8 +1013,10 @@ Depuis la rentrée 2019, les ménages ne paient plus de frais de scolarité dans
 | 2020 | <span class="val" data-val-id="s32-p1-t1-d2" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">16 668 703 élèves</span> | <a href="/files/06_sources/bulletins_rdc/_texte/Bulletin Statistique RDC- premiere édition.txt" title="Premier bulletin statistique de la protection sociale en RDC (2023) — estimation des bénéficiaires de la gratuité de l'éducation primaire publique" class="source-ref source-ref-text nv" data-val-id="s32-p1-t1-c2" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">Premier bulletin RDC (2023)</a> |
 | 2021 | <span class="val" data-val-id="s32-p1-t1-d3" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">17 941 415 élèves</span> | <a href="/files/06_sources/bulletins_rdc/_texte/Bulletin Statistique RDC- premiere édition.txt" title="Premier bulletin statistique de la protection sociale en RDC (2023) — estimation des bénéficiaires de la gratuité de l'éducation primaire publique" class="source-ref source-ref-text nv" data-val-id="s32-p1-t1-c3" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">Premier bulletin RDC (2023)</a> |
 | 2022 | <span class="val" data-val-id="s32-p1-t1-d4" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">18 386 994 élèves</span> | <a href="/files/06_sources/bulletins_rdc/_texte/Bulletin Statistique RDC- premiere édition.txt" title="Premier bulletin statistique de la protection sociale en RDC (2023) — estimation des bénéficiaires de la gratuité de l'éducation primaire publique" class="source-ref source-ref-text nv" data-val-id="s32-p1-t1-c4" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">Premier bulletin RDC (2023)</a> |
+| 2023 | N/D | Aucune estimation distincte disponible |
+| 2024 (année scolaire 2023–2024) | <span class="val" data-val-id="s32-p37-d1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">19 704 829 inscrits dans le primaire public</span> | <a href="/files/06_sources/institutions/MINEDUC_Annuaire_statistique_2023-2024.pdf#page=57" class="source-ref" data-val-id="s32-p37-c1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md">Annuaire MINEDUC, tableau 29, p. 57</a> |
 
-Après 2022, les effectifs restent indisponibles (N/D) dans l’attente de données comparables du ministère compétent.
+*Sources : 2019–2022, estimations du ministère de l’EPST reprises dans le premier bulletin (tableau 10, note 22) ; 2024, élèves inscrits dans le primaire public en 2023–2024, d’après l’annuaire du MINEDUC (tableau 29, p. 57).*
 
 
 
@@ -1026,7 +1026,7 @@ Après 2022, les effectifs restent indisponibles (N/D) dans l’attente de donn�
 
 Les effectifs de Nsele, de STEP et des cantines scolaires ne s’additionnent pas : le premier compte des ménages, le deuxième cumule les bénéficiaires directs sur la durée du projet et le troisième compte les enfants servis au cours d’une année. Une même personne ou un même ménage peut aussi recevoir plusieurs aides.
 
-Pour l’ODD 1.3.1, le calcul national et le sous-indicateur relatif aux personnes vulnérables incluent avec réserve les enfants ayant reçu un repas scolaire du PAM et du MEPST. Les données ne permettent pas de repérer individuellement ceux qui bénéficient aussi d’allocations familiales. L’effectif total des interventions du PAM est exclu du calcul, car il regroupe plusieurs formes d’aide.
+Le bulletin retient les enfants servis dans les écoles appuyées par le PAM pour la couverture globale (C.1), celle des 0–17 ans (C.2, 2019–2025) et l’assistance aux personnes vulnérables (C.8). Cette prestation en nature ne représente pas l’ensemble des cantines de la RDC. Les sources ne permettent pas d’identifier les élèves qui reçoivent aussi une prestation familiale. Le total des bénéficiaires de toutes les interventions du PAM n’entre pas dans ces calculs.
 
 <!-- FIN FICHIER -->
 
@@ -1274,9 +1274,9 @@ Le tableau compare les minima mensuels déclarés par les régimes au seuil de p
 | SMIG — salaire minimum (CDF/mois) | <span class="val" data-val-id="s42-t2-d14" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.2_vieillesse.md">183 950</span> | <span class="val" data-val-id="s42-t2-d15" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.2_vieillesse.md">183 950</span> | <span class="val" data-val-id="s42-t2-d16" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.2_vieillesse.md">183 950</span> | <span class="val" data-val-id="s42-t2-d17" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.2_vieillesse.md">183 950</span> | <span class="val" data-val-id="s42-t2-d18" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.2_vieillesse.md">183 950</span> | <span class="val" data-val-id="s42-t2-d19" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.2_vieillesse.md">183 950</span> | [N/D] |
 | Seuil de pauvreté (CDF/personne/mois) | <span class="val" data-val-id="s42-adequ-seuil2019" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.2_vieillesse.md">72 420</span> | <span class="val" data-val-id="s42-adequ-seuil2020" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.2_vieillesse.md">72 420</span> | <span class="val" data-val-id="s42-adequ-seuil2021" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.2_vieillesse.md">72 420</span> | <span class="val" data-val-id="s42-adequ-seuil2022" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.2_vieillesse.md">72 420</span> | <span class="val" data-val-id="s42-adequ-seuil2023" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.2_vieillesse.md">72 420</span> | <span class="val" data-val-id="s42-adequ-seuil2024" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.2_vieillesse.md">172 774</span> | [N/D] |
 
-*Sources : pensions : ESS CNSS, CNSSAP et SESOPA, rubrique « montant mensuel minimum payé » (colonne Q). Pour le transfèrement en 2022, la colonne R indique une moyenne de 190 906 CDF après arrondi, distincte du minimum. En 2023–2024, le caractère individuel des montants en Q n’est confirmé pour aucun des deux dispositifs CNSSAP ; en 2025, le minimum du transfèrement n’est pas renseigné. Une moyenne ne remplace pas un minimum manquant.*
+*Sources : ESS CNSS, CNSSAP et SESOPA, rubrique « montant mensuel minimum payé ». Pour le transfèrement en 2022, les 190 906 CDF représentent une moyenne arrondie, non un minimum. Le minimum individuel n’est confirmé pour aucun des deux dispositifs CNSSAP en 2023–2024 ; celui du transfèrement manque en 2025.*
 
-*Repères de comparaison : dans le <a href="/files/06_donnees/INS/Canevas_donnees_INS_Bulletin_PS_RDC.xlsx" title="Canevas INS, feuille Canevas de saisie, lignes 18–19" class="source-ref" data-val-id="s42-p13-d1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.2_vieillesse.md">canevas INS, le SMIG de 7 075 CDF par jour est converti sur 26 jours, soit 183 950 CDF par mois</a>. C’est un repère réglementaire reconduit, non une observation annuelle des salaires payés. Pour la pauvreté, la référence provisoire de 2 414 CDF par jour, multipliée par 30, est reconduite de 2019 à 2023. En 2024, le seuil mensuel provient du seuil annuel de l’ECVM (2 073 282 CDF divisés par 12, puis arrondis), et non du montant journalier multiplié par 30. Les deux périodes ne sont pas directement comparables.*
+*Repères : le <a href="/files/06_donnees/INS/Canevas_donnees_INS_Bulletin_PS_RDC.xlsx" title="Canevas INS, feuille Canevas de saisie, lignes 18–19" class="source-ref" data-val-id="s42-p13-d1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.2_vieillesse.md">canevas INS retient un SMIG de 7 075 CDF par jour sur 26 jours, soit 183 950 CDF par mois</a>. Ce barème reconduit ne mesure pas les salaires versés. Le seuil de pauvreté repose sur une référence provisoire reconduite en 2019–2023 (2 414 CDF par jour sur 30 jours). En 2024, il correspond au douzième du seuil annuel de l’ECVM (2 073 282 CDF), arrondi au franc. Les deux périodes ne sont pas directement comparables.*
 
 La baisse du minimum payé déclaré par la CNSS entre 2022 et 2023 n’établit pas une baisse du minimum légal. En 2024, le minimum déclaré reste au niveau de 2023 : <span class="val" data-val-id="s42-tendance-montant" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.2_vieillesse.md">230 000 CDF, soit environ 1,33 fois le seuil mensuel de pauvreté par personne en 2024</span>. Ce repère situe la pension pour une personne seule ; il ne dit pas si elle suffit à un ménage qui en dépend pour vivre.
 <!-- MANUEL_EDIT:FIN -->
@@ -1389,11 +1389,11 @@ En RDC, la CNSS, la CNSSAP et le Service de sécurité sociale des parlementaire
 | Dont agents publics hors CNSSAP **et hors régimes spéciaux** | Effectif après exclusion de tous les régimes spéciaux | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
 | **Total des déclarations disponibles** | **Cotisants déclarés** | **677 994** | **682 827** | **783 490** | **813 975** | **1 584 693** | **1 815 905** | **1 472 744** |
 
-*Sources : déclarations ESS de la CNSS (2019–2024), de la CNSSAP (2020–2025) et du SESOPA (2019–2025 ; effectifs documentés pour l’Assemblée nationale). Le total retient une seule fois l’effectif que la CNSS répète pour ses trois branches. Il exclut l’estimation « Trésor » et ne dédoublonne pas les personnes entre institutions. Il exclut la CNSSAP en 2019 et la CNSS en 2025.*
+*Sources : ESS CNSS (2019–2024), CNSSAP (2020–2025) et SESOPA (2019–2025, Assemblée nationale). Le total compte une seule fois les cotisants communs aux trois branches de la CNSS, sans dédoublonnage entre institutions. Il exclut l’estimation « Trésor ». La CNSSAP manque en 2019 et la CNSS en 2025.*
 
 ¹ *La ligne CNSSAP porte sur les cotisants du régime de base. Le <a href="/files/06_sources/bulletins_rdc/Bulletin Statistique RDC- premiere édition.pdf" title="Premier Bulletin, p. 19, tableau 5" class="source-ref" data-val-id="s43-p10-d1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.3_age_actif.md">premier Bulletin dénombre 172 204 cotisants en 2019</a>. Leur ajout aux 677 994 du total ESS donnerait <span class="val" data-val-id="s43-p10-d2" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.3_age_actif.md">850 198 à sources mixtes</span>. Cette archive ne remplace ni le N/D de l’ESS ni son total.*
 
-² *Estimation « Trésor » reprise de l’annexe C. La valeur de 2019 reprend celle de 2020 ; elle ne repose pas sur une observation CNSSAP de 2019. Voir l’encadré pour la méthode et les sources.*
+² *Estimation « Trésor » (annexe C) : la valeur de 2020 est reconduite en 2019, faute d’observation CNSSAP pour 2019. Voir l’encadré ci-dessous.*
 
 Entre 2022 et 2023, le régime de base de la CNSSAP passe de <span class="val" data-val-id="s43-tendance-d3" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.3_age_actif.md">198 399 à 1 004 106 cotisants déclarés dans l’ESS (+805 707)</span>. La population comptée change : l’<a href="/files/13-atelier_validation/Entrant de l'atelier de validation/Fichiers/ANNUAIRE STATISTIQUE CNSSAP_2025.xlsx" title="Annuaire CNSSAP 2025, Cotisants branche des pensions, E6:F6" class="source-ref" data-val-id="s43-p11-d1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.3_age_actif.md">annuaire recense 689 908 cotisants de l’enseignement primaire, secondaire et technique (EPST) en 2023</a>, là où figurait un tiret en 2022. La hausse ne mesure donc pas les premières affiliations. Le basculement décrit dans le premier Bulletin (p. 20) porte sur des pensionnés, non sur un flux observé de cotisants actifs.
 
@@ -1492,7 +1492,7 @@ Statut : rédigé (texte et tableaux 2019-2022 CNSS/CNSSAP présents ; données 
 
 La protection sociale des enfants et des familles vise à aider les ménages à faire face aux dépenses liées à l’alimentation, aux soins et à l’éducation des enfants. Une allocation familiale apporte un complément de revenu au foyer ; un repas servi à l’école répond directement à un besoin de l’enfant.
 
-En RDC, la CNSS renseigne le nombre d’allocataires et estime le nombre d’enfants qui leur sont rattachés. Le Programme alimentaire mondial (PAM) déclare les élèves servis dans les écoles qu’il appuie. Un enfant peut bénéficier des deux dispositifs : faute de données sur leur chevauchement, leurs effectifs ne s’additionnent pas.
+En RDC, la CNSS déclare le nombre d’allocataires, à partir duquel le bulletin estime le nombre d’enfants rattachés. Le Programme alimentaire mondial (PAM) déclare les élèves servis dans les écoles qu’il appuie. Pour 2019–2025, l’indicateur national de couverture des 0–17 ans (C.2) ajoute ces élèves aux bénéficiaires des prestations familiales et des rentes d’orphelin. Un même enfant peut figurer dans plusieurs de ces effectifs : leur somme ne mesure pas un nombre d’enfants distincts.
 
 ### Allocations familiales — régimes contributifs et statutaires <span class="valid-badge nv" title="Non validé — processus de validation non déclenché">non validé</span>
 
@@ -1506,7 +1506,7 @@ L’allocataire est le parent qui reçoit l’allocation familiale pour ses enfa
 | CNSSAP — agents publics | [N/A] | [N/A] | [N/A] | [N/A] | [N/D] | [N/D] | [N/D] |
 | Régimes statutaires — militaires, policiers et magistrats | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
 
-*Source : ESS CNSS 2019–2024, feuille « Régime 1 », cellule L7. L’effectif des allocataires est un facteur de la formule, non le résultat affiché. La même valeur figure en 2021 et en 2023 ; les déclarations ne permettent pas de confirmer qu’il s’agit de deux observations indépendantes.*
+*Source : ESS CNSS 2019–2024, régime 1. Le tableau compte les parents allocataires, non le nombre estimé d’enfants. Les effectifs identiques de 2021 et 2023 ne sont pas confirmés comme deux observations indépendantes.*
 
 *Lecture : à la [CNSSAP](https://www.cnssap.cd/prestations-aux-familles/), la branche n’était pas opérationnelle avant 2023 (N/A). À partir de 2023, les ESS disponibles ne renseignent pas le nombre de parents allocataires (N/D). Les statuts des [militaires](https://www.legal-tools.org/doc/fc2e4c/pdf/), des [policiers](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/95007/COD-95007.pdf) et des [magistrats](../../06_sources/officielles_web/RDC_Loi_organique_06_020_statut_magistrats_2006.txt) prévoient également des allocations familiales. L’absence d’effectifs ne signifie pas qu’aucune prestation n’a été versée.*
 
@@ -1555,14 +1555,15 @@ La [Stratégie nationale de l’alimentation scolaire 2025–2030](https://edu-n
 
 | Année | Élèves du primaire servis sur site (réalisations) | Enfants cités dans le récit annuel | Territoires desservis selon le récit |
 |---|---:|---:|---|
-| 2019–2020 | [N/D] | [N/D] | [N/D] |
+| 2019 | <a href="/files/06_sources/officielles_web/WFP_RDC_rapport_annuel_2019.pdf#page=29" title="Source : PAM, rapport annuel RDC 2019, p. 29" class="source-ref" data-val-id="s44-site2019" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.4_enfants_familles.md">121 417</a> | [121 400](/files/06_sources/officielles_web/WFP_RDC_rapport_annuel_2019.pdf#page=3) | Extension au Tanganyika et au Kasaï Central |
+| 2020 | <a href="/files/06_sources/officielles_web/WFP_RDC_rapport_annuel_2020.pdf#page=35" title="Source : PAM, rapport annuel RDC 2020, p. 35" class="source-ref" data-val-id="s44-site2020" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.4_enfants_familles.md">150 827</a> | [Plus de 150 800](/files/06_sources/officielles_web/WFP_RDC_rapport_annuel_2020.pdf#page=3) | [N/D] |
 | 2021 | <a href="/files/06_sources/officielles_web/WFP_RDC_rapport_annuel_2021.pdf#page=61" class="source-ref" data-val-id="s44-site2021" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.4_enfants_familles.md">209 878</a> | <a href="/files/06_sources/officielles_web/WFP_RDC_rapport_annuel_2021.pdf#page=18" class="source-ref" data-val-id="s44-t48-d1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.4_enfants_familles.md">226 000</a> | Notamment Kasaï Oriental, Tanganyika et Nord-Kivu (Beni et Oicha) |
 | 2022 | <a href="/files/06_sources/officielles_web/WFP_RDC_rapport_annuel_2022.pdf#page=61" class="source-ref" data-val-id="s44-site2022" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.4_enfants_familles.md">222 781</a> | <a href="/files/06_sources/officielles_web/WFP_RDC_rapport_annuel_2022.pdf#page=19" class="source-ref" data-val-id="s44-t48-d2" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.4_enfants_familles.md">222 800</a> | Notamment Tanganyika et Nord-Kivu (Rutshuru) |
 | 2023 | <a href="/files/06_sources/officielles_web/WFP_RDC_rapport_annuel_2023.pdf#page=89" class="source-ref" data-val-id="s44-site2023" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.4_enfants_familles.md">180 796</a> | <a href="/files/06_sources/officielles_web/WFP_RDC_rapport_annuel_2023.pdf#page=16" class="source-ref" data-val-id="s44-t48-d3" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.4_enfants_familles.md">237 000</a> | Quatre provinces : Tanganyika, Nord-Kivu, Sud-Kivu et Kasaï |
 | 2024 | <a href="/files/06_sources/officielles_web/WFP_RDC_rapport_annuel_2024.pdf#page=104" class="source-ref" data-val-id="s44-site2024" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.4_enfants_familles.md">194 636</a> | <a href="/files/06_sources/officielles_web/WFP_RDC_rapport_annuel_2024.pdf#page=16" class="source-ref" data-val-id="s44-t48-d4" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.4_enfants_familles.md">272 000</a> | Six provinces : Nord-Kivu, Sud-Kivu, Tanganyika, Kasaï Oriental, Kasaï Central et Lomami |
 | 2025 | <a href="/files/06_sources/officielles_web/WFP_RDC_rapport_annuel_2025.pdf#page=83" class="source-ref" data-val-id="s44-site2025" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.4_enfants_familles.md">145 030</a> | <a href="/files/06_sources/officielles_web/WFP_RDC_rapport_annuel_2025.pdf#page=16" class="source-ref" data-val-id="s44-t48-d5" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.4_enfants_familles.md">145 000</a> | Cinq provinces : Sud-Kivu, Tanganyika, Kasaï Oriental, Kasaï Central et Lomami |
 
-*Source : PAM, rapports annuels pour la RDC, 2021–2025. La première colonne d’effectifs reprend chaque année la même rubrique : les repas servis sur site aux élèves du primaire, hors rations à emporter. Le récit annuel décrit le programme et ne constitue pas une seconde population à ajouter. Aucun effectif n’a été vérifié pour 2019 et 2020.*
+*Source : PAM, rapports annuels pour la RDC, 2019–2025. La première colonne chiffrée compte les élèves du primaire servis sur site. En 2020, le PAM déclare aussi [64 729 enfants bénéficiaires de rations à emporter](/files/06_sources/officielles_web/WFP_RDC_rapport_annuel_2020.pdf#page=35) après la fermeture des écoles. Un même enfant a pu recevoir les deux formes d’aide : ces effectifs ne s’additionnent pas. Le récit annuel ne constitue pas un troisième groupe.*
 
 De 2021 à 2023, le récit annuel du PAM fait état de <span class="val" data-val-id="s44-p7-d1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.4_enfants_familles.md">222 800 à 237 000 enfants bénéficiaires de repas scolaires</span>. Les tableaux détaillés distinguent déjà en 2023 les élèves servis sur site des bénéficiaires de rations à emporter, sans établir qu’il s’agit d’enfants distincts. Entre 2024 et 2025, le nombre d’élèves servis sur site diminue de 49 606 (−25,5 %). Le programme passe de six à cinq provinces : la baisse ne se mesure donc pas à territoire constant et ne décrit pas l’ensemble des cantines de la RDC.
 
@@ -1657,11 +1658,11 @@ Le ministère des Affaires sociales (MINAS) propose aussi des [services de forma
 | Institution ou dispositif | Indicateur | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 |---|---|---|---|---|---|---|---|---|
 | CNSS | Pensionnés d'invalidité (nombre) | <span class="val" data-val-id="s45-t1-d1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">883</span> | <span class="val" data-val-id="s45-t1-d2" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">568</span> | <span class="val" data-val-id="s45-t1-d3" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">524</span> | <span class="val" data-val-id="s45-t1-d4" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">728</span> | <span class="val" data-val-id="s45-t1-d5b" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">432</span> | <span class="val" data-val-id="s45-t1-d6b" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">439</span> | [N/D] |
-| CNSS | Rente ou allocation d’incapacité AT/MP (bénéficiaires) | 1 082 | 1 020 | 955 | 1 053 | 1 020 | <a href="/files/06_sources/ESS/ESS_CNSS/ESS CNSS 2024.xlsm" title="ESS CNSS 2024 corrigée — Régime 2, rente ou allocation d’incapacité" class="source-ref" data-val-id="s45-atmp2024" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">2 853</a> | [N/D] |
+| CNSS | Rente ou allocation d’incapacité AT/MP (bénéficiaires) | <span class="val" data-val-id="s45-atmp2019" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">1 082</span> | <span class="val" data-val-id="s45-atmp2020" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">1 020</span> | <span class="val" data-val-id="s45-atmp2021" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">955</span> | <span class="val" data-val-id="s45-atmp2022" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">1 053</span> | <span class="val" data-val-id="s45-atmp2023" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">1 020</span> | <span class="val" data-val-id="s45-atmp2024" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">2 853</span> | [N/D] |
 | CNSSAP | Pensionnés invalidité (total) | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
 | Régimes spéciaux | Pensionnés invalidité (total) | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
 
-*Sources : ESS CNSS (2019–2024), régimes 2 et 3 ; ESS CNSSAP (2020–2025). En 2022, le zéro calculé dans le classeur CNSSAP renvoie à une cellule vide : la caisse n’a pas déclaré un effectif nul. Les prestations de réparation déclarées en 2024 et 2025 relèvent des risques professionnels, non de la pension d’invalidité. N/D : effectif non documenté.*
+*Sources : ESS CNSS (2019–2024, régimes 2 et 3) et CNSSAP (2020–2025). En 2022, la CNSSAP n’a pas renseigné l’effectif : N/D ne signifie pas zéro. Ses prestations de réparation de 2024 et 2025 relèvent des risques professionnels, non de la pension d’invalidité.*
 
 À la CNSS, les bénéficiaires d’une rente ou d’une allocation d’incapacité AT/MP passent de 1 020 en 2023 à 2 853 en 2024 (+179,7 %). La déclaration ne distingue pas les deux prestations et ne mesure pas le nombre d’accidents survenus dans l’année.
 
@@ -1677,7 +1678,7 @@ Le montant renseigné pour la CNSS est le plus faible montant mensuel payé dans
 | Pension d’invalidité des régimes spéciaux (CDF/mois) | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
 | Seuil de pauvreté (CDF/personne/mois) | <span class="val" data-val-id="s45-t2-d13" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">72 420</span> | <span class="val" data-val-id="s45-t2-d14" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">72 420</span> | <span class="val" data-val-id="s45-t2-d15" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">72 420</span> | <span class="val" data-val-id="s45-t2-d16" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">72 420</span> | <span class="val" data-val-id="s45-t2-d17" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">72 420</span> | <span class="val" data-val-id="s45-t2-d18" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">172 774</span> | [N/D] |
 
-*Sources : ESS CNSS (2019–2024), régime 3, cellule Q6 (minimum mensuel payé). De 2019 à 2023, la référence provisoire de 2 414 CDF par jour est reconduite sur une base de 30 jours, sans confirmation annuelle. En 2024, le [rapport final de l’ECVM, INS, p. 32](https://www.ins.gouv.cd/publication/Rapport%20Final_ECVM%20RDC%202024.pdf#page=32) donne un seuil de 2 073 282 CDF par personne et par an, ramené au mois dans le tableau. La rupture de référence limite les comparaisons entre périodes. N/D : donnée non disponible.*
+*Sources : pension minimum, ESS CNSS (2019–2024, régime 3) ; seuil de pauvreté, référence provisoire de 2 414 CDF par jour sur 30 jours, reconduite de 2019 à 2023. En 2024, le seuil annuel de 2 073 282 CDF par personne ([ECVM, INS, p. 32](https://www.ins.gouv.cd/publication/Rapport%20Final_ECVM%20RDC%202024.pdf#page=32)) est ramené au mois. Les deux périodes ne sont pas directement comparables. N/D : donnée non disponible.*
 
 Le minimum mensuel déclaré par la CNSS passe de <span class="val" data-val-id="s45-p7-d1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">180 000 CDF en 2019 à 320 000 CDF en 2021 et 2022</span>, puis revient à <span class="val" data-val-id="s45-p6-d2" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.5_invalidite.md">230 000 CDF en 2023 et 2024</span>. En 2024, il dépasse d’environ un tiers le seuil de pauvreté par personne. Ce repère vaut pour 2024 : les montants des autres années sont exprimés en francs courants et ne permettent pas, à eux seuls, de suivre l’évolution du pouvoir d’achat de la pension.
 
@@ -1775,7 +1776,7 @@ Le tableau 4.12 présente les bénéficiaires déclarés en RDC, et non le nombr
 | Autres régimes spéciaux | Pension des survivants (bénéf.) | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
 | **Total des déclarations disponibles** | **Pensions de survivants ou de réversion** | **25 191** | **26 415** | **29 208** | **39 140** | **50 780** | **47 164** | **6 052** |
 
-*Lecture : le total additionne les seules pensions renseignées, sans dédoublonnage individuel. En 2025, il comprend les 5 381 déclarations de la CNSSAP et les 671 du SESOPA (Assemblée nationale) ; la CNSS n’a pas fourni de donnée pour cette année. Ce n’est pas un total national. Les rentes AT/MP et les aides funéraires en sont exclues. Pour la CNSS, les 1 107 bénéficiaires de rentes AT/MP en 2024 sont une estimation arrondie (2 853 × 1 020 / 2 628), non un décompte observé.*
+*Lecture : le total porte sur les seules pensions déclarées, sans dédoublonnage individuel, hors rentes AT/MP et aides funéraires. En 2025, il couvre la CNSSAP (5 381) et le SESOPA (671, Assemblée nationale), mais pas la CNSS. Ce n’est pas un total national. Les 1 107 bénéficiaires de rentes AT/MP à la CNSS en 2024 sont un effectif estimé et arrondi.*
 
 *Sources : déclarations ESS — CNSS (2019–2024), CNSSAP (2020–2025) et SESOPA (2019–2025, Assemblée nationale). En l’absence d’ESS CNSSAP pour 2019, le chiffre de 70 provient du premier Bulletin statistique de la RDC (tableau 6, p. 14), sous le libellé « Pension de réversion ». Les ESS ultérieures distinguent les prestations aux conjoints et aux orphelins.*
 
@@ -1814,7 +1815,7 @@ Le tableau présente les minima mensuels déclarés pour les pensions de surviva
 
 *Sources : ESS CNSS, CNSSAP et SESOPA (déclarations institutionnelles). Les montants CNSSAP de 2023–2024 ne sont pas retenus faute de confirmation de leur caractère individuel. En 2025, les 107 787 CDF déclarés pour le basculement sont une moyenne, non un minimum.*
 
-*Lecture du seuil de pauvreté : de 2019 à 2023, les 72 420 CDF correspondent à une référence journalière provisoire attribuée à l’INS (2 414 CDF × 30 jours), reconduite sans nouvelle observation annuelle. En 2024, le seuil annuel de l’ECVM (INS, rapport final, p. 32) est divisé par douze : 2 073 282 / 12 = 172 773,50 CDF, arrondis à 172 774 CDF. Les deux périodes ne sont pas directement comparables.*
+*Seuil de pauvreté : en 2019–2023, la référence provisoire attribuée à l’INS est reconduite à 72 420 CDF par mois (2 414 CDF par jour sur 30 jours). En 2024, le seuil annuel de l’ECVM (INS, rapport final, p. 32), soit 2 073 282 CDF, équivaut à 172 774 CDF par mois après arrondi. Les deux périodes ne sont pas directement comparables.*
 
 <!-- FIN FICHIER -->
 
@@ -1892,7 +1893,7 @@ Pour les mutuelles volontaires, la POMUCO fait état de <a href="/files/06_sourc
 | Goma (Nord-Kivu) | N/D | N/D | 10 695 | 3 006 | 2 304 | 2 717 | 2 696 |
 | **Total disponible (CGAT)** | **N/D** | **N/D** | **36 681** | **32 766** | **34 542** | **35 337** | **35 058** |
 
-*Source : déclarations institutionnelles du CGAT, formulaires ESS 2021–2025 ([annexe B, tableau B.8.2](../../04_annexes/annexe_B_fiches_institutionnelles.md)). Le total compte une seule fois l’effectif de chaque rubrique géographique, même lorsque cet effectif est repris pour plusieurs actes. Ces trois rubriques ne désignent pas trois mutuelles : le CGAT en accompagne 13. Le total ne s’ajoute pas à l’effectif du réseau de la POMUCO.*
+*Source : ESS du CGAT, 2021–2025 ([annexe B, tableau B.8.2](../../04_annexes/annexe_B_fiches_institutionnelles.md)). Le total compte chaque effectif géographique une fois, quel que soit le nombre d’actes. Les trois rubriques géographiques ne sont pas des mutuelles : le CGAT en accompagne 13. Ce total ne s’ajoute pas à celui du réseau de la POMUCO.*
 
 Pour le Fonds de solidarité de santé (FSS), le [décret n° 25/046 du 15 décembre 2025](https://leganews.pro/works/019ed103-ee1f-7c1c-83a7-50db00d504c1) fixe les modalités d’affiliation à l’assurance maladie obligatoire. À la fin de 2025, la mise en œuvre effective des sous-régimes contributifs recensés dans l’ESS n’est pas confirmée : les sources ne précisent ni la date des premiers versements de cotisations ni les effectifs couverts.
 
@@ -1925,7 +1926,7 @@ Le tableau 4.15 porte uniquement sur la gratuité de la maternité (*Kobota Ofel
 | 2024 | Kinshasa ; Kongo-Central (août–décembre) ; Kasaï-Oriental (décembre) | <span class="val" data-val-id="s47-kobota-2024-0" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.7_sante.md">700 098</span> | <span class="val" data-val-id="s47-kobota-2024-1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.7_sante.md">251 178</span> | **<span class="val" data-val-id="s47-kobota-2024-2" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.7_sante.md">951 276</span>** | <span class="val" data-val-id="s47-kobota-2024-3" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.7_sante.md">71 779 182 064,28</span> |
 | 2025 | Kinshasa, Kongo-Central et Kasaï-Oriental | <span class="val" data-val-id="s47-kobota-2025-0" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.7_sante.md">1 986 066</span> | <span class="val" data-val-id="s47-kobota-2025-1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.7_sante.md">531 015</span> | **<span class="val" data-val-id="s47-kobota-2025-2" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.7_sante.md">2 517 081</span>** | <span class="val" data-val-id="s47-kobota-2025-3" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.7_sante.md">116 036 430 002,37</span> |
 
-*Source : FSS, transmission institutionnelle primaire à l’atelier de validation, distincte de l’ESS ([détail en annexe B](../../04_annexes/annexe_B_fiches_institutionnelles.md)). Le total additionne les prises en charge des femmes enceintes et des nouveau-nés ; il ne dénombre pas nécessairement des personnes distinctes. Les coûts sont arrondis au centime de CDF le plus proche, le demi-centime étant arrondi au centime supérieur : la valeur source de 2025 est de 116 036 430 002,365 CDF.*
+*Source : FSS, transmission à l’atelier de validation, distincte de l’ESS ([annexe B](../../04_annexes/annexe_B_fiches_institutionnelles.md)). Le total compte les prises en charge des femmes enceintes et des nouveau-nés, pas nécessairement des personnes distinctes. Les coûts sont arrondis au centime de CDF.*
 
 En 2023, les données couvrent quatre mois à Kinshasa. En 2024, elles incluent aussi le Kongo-Central à partir d’août et le Kasaï-Oriental en décembre. Les chiffres de 2025 portent sur les trois provinces. La hausse de l’activité déclarée accompagne donc l’élargissement du programme et ne mesure pas une progression à périmètre constant. Les coûts supportés par le FSS ne permettent pas non plus de déterminer les dépenses restant à la charge des familles.
 <!-- MANUEL_EDIT:FIN -->
@@ -2028,16 +2029,16 @@ En RDC, les cotisations des travailleurs et des employeurs financent les régime
 | CNSS — dépenses déclarées pour les branches 1 à 3 | Milliards de CDF courants | <span class="val" data-val-id="s48-t2-d8" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">328,5</span> | <span class="val" data-val-id="s48-t2-d9" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">436,5</span> | <span class="val" data-val-id="s48-t2-d10" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">493,2</span> | <span class="val" data-val-id="s48-t2-d11" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">677,8</span> | [N/D] | [N/D] | [N/D] |
 | CNSSAP — recettes déclarées (ESS) | Milliards de CDF courants | [N/D] | <span class="val" data-val-id="s48-t1-d5" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">40,5</span> | <span class="val" data-val-id="s48-t1-d6" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">41,6</span> | <span class="val" data-val-id="s48-t1-d7" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">62,2</span> | <span class="val" data-val-id="s48-t1-d20" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">353,8</span> | <span class="val" data-val-id="s48-t1-d21" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">569,2</span> | <span class="val" data-val-id="s48-t1-d2025" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">833,1</span> |
 | CNSSAP — dépenses déclarées (ESS, périmètre variable) | Milliards de CDF courants | [N/D] | <span class="val" data-val-id="s48-t2-d12" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">7,2</span> | <span class="val" data-val-id="s48-t2-d13" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">8,5</span> | <span class="val" data-val-id="s48-t2-d14" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">34,4</span> | <span class="val" data-val-id="s48-t2-d22" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">32,8</span> | <span class="val" data-val-id="s48-t2-d23" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">51,3</span> | <span class="val" data-val-id="s48-t2-d2025" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">140,0</span> |
-| CNSSAP — dépenses administratives déclarées (ESS) | Milliards de CDF courants | [N/D] | <span class="val" data-val-id="s48-t3-d15" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">5,6</span> | <span class="val" data-val-id="s48-t3-d16" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">6,9</span> | <span class="val" data-val-id="s48-t3-d17" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">14,0</span> | <span class="val" data-val-id="s48-t3-d24" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">41,8</span> | <span class="val" data-val-id="s48-t3-d25" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">73,4</span> | <span class="val" data-val-id="s48-t3-d2025" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">261,4</span> |
+| CNSSAP — dépenses administratives déclarées (ESS) | Milliards de CDF courants | [N/D] | <span class="val" data-val-id="s48-t3-d15" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">5,6 Mds CDF</span> | <span class="val" data-val-id="s48-t3-d16" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">6,9 Mds CDF</span> | <span class="val" data-val-id="s48-t3-d17" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">14,0 Mds CDF</span> | <span class="val" data-val-id="s48-t3-d24" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">41,8 Mds CDF</span> | <span class="val" data-val-id="s48-t3-d25" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">73,4 Mds CDF</span> | <span class="val" data-val-id="s48-t3-d2025" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">261,4 Mds CDF</span> |
 | CNSSAP — frais de gestion / total des charges (annuaire) | % | [N/D] | <span class="val" data-val-id="s48-t3-d2020" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">77,8 %</span> | <span class="val" data-val-id="s48-t3-d2021" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">81,2 %</span> | <span class="val" data-val-id="s48-t3-d2022" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">40,7 %</span> | <span class="val" data-val-id="s48-t3-d2023" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">45,4 %</span> | <span class="val" data-val-id="s48-t3-d2024" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">50,9 %</span> | <span class="val" data-val-id="s48-t3-d2025-ratio" data-val-status="à valider" data-val-file="03_chapitres/chapitre_4/4.8_depenses_financement.md">65,1 %</span> |
 | Régimes spéciaux — recettes totales | Milliards de CDF courants | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
 | Régimes spéciaux — dépenses de prestations | Milliards de CDF courants | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
 | **Caisses déclarantes — recettes ESS disponibles** | **Milliards de CDF courants** | **577,8** | **766,2** | **968,1** | **1 130,0** | **2 108,4** | **2 455,9** | **833,1** |
 | **Caisses déclarantes — somme des dépenses ESS renseignées (périmètre variable)** | **Milliards de CDF courants** | **328,5** | **443,7** | **501,7** | **712,2** | **32,8** | **51,3** | **140,0** |
 
-*Sources : déclarations ESS de la CNSS (2019–2024) et de la CNSSAP (2020–2025), feuille « Inventaire des régimes », colonnes AG à AI ; [Annuaire statistique CNSSAP 2025, feuilles « Charges » et « Revenus »](../../13-atelier_validation/Entrant%20de%20l%27atelier%20de%20validation/Fichiers/ANNUAIRE%20STATISTIQUE%20CNSSAP_2025.xlsx) ; [transmission du FSS à l’atelier (tableau 4.15)](4.7_sante.md) ; [déclaration du CGAT sur les dépenses de soins hors fonctionnement](../../06_sources/institutions/CGAT/_texte/CGAT_POMUCO_presentation_2026.txt) ; rapports annuels du PAM en RDC, 2021–2025.*
+*Sources : ESS CNSS (2019–2024) et CNSSAP (2020–2025), inventaire des régimes ; [Annuaire statistique CNSSAP 2025, « Charges » et « Revenus »](../../13-atelier_validation/Entrant%20de%20l%27atelier%20de%20validation/Fichiers/ANNUAIRE%20STATISTIQUE%20CNSSAP_2025.xlsx) ; [FSS, atelier de validation (tableau 4.15)](4.7_sante.md) ; [CGAT, dépenses de soins hors fonctionnement](../../06_sources/institutions/CGAT/_texte/CGAT_POMUCO_presentation_2026.txt) ; PAM, rapports annuels pour la RDC (2021–2025).*
 
-*Lecture : [N/D] signifie qu’aucun montant annuel comparable n’est disponible, non que la dépense est nulle. Les recettes couvrent la CNSS seule en 2019, les deux caisses de 2020 à 2024 et la CNSSAP seule en 2025. Pour les dépenses, la CNSS n’est plus renseignée après 2022 : le passage de 712,2 à 32,8 milliards ne mesure donc pas une baisse des dépenses du système. Ces dépenses ne mesurent pas non plus les sommes effectivement versées aux ménages.*
+*Lecture : les recettes couvrent la CNSS en 2019, les deux caisses en 2020–2024 et la CNSSAP en 2025. Les dépenses de la CNSS manquent après 2022 : le passage de 712,2 à 32,8 milliards de CDF ne mesure pas une baisse des dépenses du système. Les dépenses déclarées ne correspondent pas aux seuls versements aux ménages. [N/D] : montant annuel comparable non disponible, et non montant nul.*
 
 **Périmètre des comptes.** À la CNSS, le montant commun aux trois premières branches est compté une seule fois en 2019–2022. La quatrième branche, « Action sanitaire et sociale », renseigne aussi des dépenses ; elles ne sont pas ajoutées, faute de savoir si le montant commun les inclut déjà. À partir de 2023, les recettes renseignées sont distinctes par branche. L’échelle monétaire n’étant pas sélectionnée dans les formulaires CNSS, les montants reprennent la convention en CDF du tableau de bord.
 
@@ -2094,50 +2095,55 @@ Statut : rédigé
 
 ### Définition et méthodologie <span class="valid-badge nv" title="Non validé — processus de validation non déclenché">non validé</span>
 
-L'indicateur ODD 1.3.1 mesure la proportion de la population effectivement couverte par au moins une prestation de protection sociale. Il est calculé selon la méthodologie de l'OIT, qui distingue la couverture légale — le droit formel à une prestation — de la couverture effective — le bénéfice réel d'une prestation ou la cotisation active, selon le sous-indicateur. Seule la couverture effective est retenue dans le présent bulletin. Le détail des cinq critères d'inclusion de la composante budgétaire est documenté en Annexe A.4.
+L'indicateur ODD 1.3.1 mesure la couverture effective par la protection sociale. Un droit prévu par la loi ne suffit pas à établir qu’une personne est effectivement couverte. Selon le groupe étudié, la mesure porte notamment sur la perception d’une prestation ou sur la cotisation active à un régime. Le mode de financement, contributif ou budgétaire, ne définit pas en lui-même un sous-indicateur de l’ODD.
 
-**Note méthodologique sur la composition de l'indicateur agrégé**
+Le tableau 5.1 définit les sous-indicateurs de la [fiche méthodologique de l’OIT publiée par les Nations Unies](https://unstats.un.org/sdgs/metadata/files/Metadata-01-03-01a.pdf) ainsi qu’un indicateur complémentaire : les cotisants au régime de retraite (C.9). Le tableau 5.2 en présente les résultats pour la RDC, dans le même ordre. Les groupes peuvent se recouper : leurs pourcentages ne s’additionnent pas.
 
+<p class="table-caption"><strong>Tableau 5.1</strong> — Définitions des sous-indicateurs de l’ODD 1.3.1 et de l’indicateur complémentaire sur les cotisants au régime de retraite</p>
 
-
-L'indicateur est décomposé par groupe de population conformément aux catégories officielles de l'OIT :
-
-<p class="table-caption"><strong>Tableau 5.1</strong> — Définitions des sous-indicateurs de l'ODD 1.3.1</p>
-
-| Sous-indicateur ODD 1.3.1 | Définition |
+| Indicateur | Définition |
 |---|---|
-| Population totale | % de la population couverte par au moins une prestation |
-| Population âgée de 0 à 17 ans | % couverte par une prestation enfance/famille |
-| Femmes ayant accouché | % couvertes par une prestation maternité |
-| Personnes âgées | % recevant une pension de vieillesse |
-| Actifs — cotisants à un régime contributif | % d'actifs pour lesquels une cotisation est effectivement enregistrée auprès de la CNSS ou de la CNSSAP |
-| Actifs — couverture statutaire budgétaire | % d'actifs couverts par un dispositif statutaire budgétaire répondant aux cinq critères d'inclusion |
-| Actifs — couverture consolidée nationale | % d'actifs couverts par l'une des deux modalités précédentes, après dédoublonnage |
-| Personnes handicapées | % recevant une prestation invalidité |
-| **Accidents du travail et maladies professionnelles** | **% de la force de travail (15+) couverte contre les risques professionnels** |
+| Population totale | Part des personnes recevant au moins une prestation de protection sociale en espèces ou cotisant activement à un régime de sécurité sociale. |
+| Enfants ou ménages avec enfants | En RDC, part des enfants de 0 à 17 ans qui bénéficient d’au moins une prestation pour enfants ou familles, en espèces (par exemple, les allocations familiales) ou en nature (par exemple, les repas scolaires du PAM). |
+| Maternité | Part des femmes ayant accouché qui reçoivent une prestation de maternité en espèces. |
+| Handicap grave | Part des personnes en situation de handicap grave qui reçoivent une prestation d’invalidité en espèces. |
+| Accidents du travail | Part des personnes en emploi couvertes en cas d’accident du travail ; la méthode de calcul prévoit également la main-d’œuvre comme population de référence. |
+| Chômage | Part des personnes au chômage qui reçoivent une prestation de chômage en espèces. |
+| Vieillesse | Part des personnes ayant dépassé l’âge légal de la retraite qui reçoivent une pension de vieillesse. |
+| Personnes vulnérables | Part de la population vulnérable qui reçoit une prestation d’assistance sociale en espèces. |
+| Personnes pauvres | Part des personnes vivant sous le seuil national de pauvreté qui reçoivent une prestation d’assistance sociale en espèces. |
+| Cotisants au régime de retraite | Part des personnes de 15 à 64 ans qui cotisent activement à un régime de retraite contributif (C.9). |
 
-###  <span class="valid-badge nv" title="Non validé — processus de validation non déclenché">non validé</span>
+### Résultats pour la RDC et champ du calcul national <span class="valid-badge nv" title="Non validé — processus de validation non déclenché">non validé</span>
 
-**Note méthodologique :** Le sous-indicateur AT/MP (accidents du travail et maladies professionnelles) rapporte le numérateur (cotisants actifs AT/MP) à la **force de travail 15+** (labour force = personnes en emploi + chômeurs), et non à la population totale ni à la seule population en emploi. Cette définition correspond au libellé officiel ILOSTAT de l'indicateur SDG_0131_SEX_SOC_RT_A : « *Labour force covered in the event of work injury* ». La force de travail est estimée en appliquant le taux de participation à la force de travail (63,44 %, ILOSTAT/MICS 2020) à la population de 15 ans et plus.
+Pour les accidents du travail et maladies professionnelles (AT/MP), la population de référence comprend les personnes de 15 ans et plus en emploi ou au chômage, et non les seules personnes en emploi (tableau C.5).
 
-<p class="table-caption"><strong>Tableau 5.2</strong> — Valeurs de l'ODD 1.3.1 pour la RDC par groupe de population (2019–2025)</p>
+Pour 2025, le bulletin prolonge chaque série d’effectifs de C.1, C.2, C.3, C.5, C.7 et C.9 à son propre taux de croissance annuel moyen de 2019 à 2024. C.4 retient 3 % de la population totale ainsi projetée. Ces estimations ne remplacent pas les déclarations institutionnelles manquantes : notamment, sans les numérateurs de C.7 et C.9, la population de référence de C.8 ne peut pas être calculée (annexe A.5).
 
-| Sous-indicateur ODD 1.3.1 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+<p class="table-caption"><strong>Tableau 5.2</strong> — Couverture par groupe de population : résultats nationaux de l’annexe C (en %, 2019–2025)</p>
+
+| Indicateur | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 |---|---|---|---|---|---|---|---|
-| Population totale (%) | 1,7 | 1,8 | 2,4 | 2,2 | 3,0 | 2,8 | 1,7 |
-| Population 0–17 ans (%) | 1,7 | 1,9 | 2,4 | 2,1 | 2,3 | 1,6 | 0,0 |
-| Femmes ayant accouché — allocation de maternité CNSS (%) | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | [N/D] |
-| Personnes âgées — pension vieillesse (%) | 1,0 | 1,0 | 1,0 | 1,1 | 1,1 | 1,1 | [N/D] |
-| Actifs — cotisants à un régime contributif (%) | 4,5 | 4,4 | 4,4 | 4,3 | 4,2 | 4,7 | [N/D] |
-| Actifs — couverture statutaire budgétaire (%) | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
-| Actifs — couverture consolidée nationale (%) | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
-| Personnes handicapées — invalidité (%) | 0,1 | 0,1 | 0,0 | 0,1 | 0,0 | 0,1 | [N/D] |
-| Force de travail — AT/MP (%) | 1,4 | 1,0 | 1,1 | 1,1 | 1,0 | 1,4 | [N/D] |
-| Personnes vulnérables — assistance sociale (%) | 0,9 | 1,0 | 1,5 | 1,4 | 1,5 | 1,1 | [N/D] |
+| Population totale | 1,8 | 1,8 | 2,4 | 2,2 | 3,0 | 2,8 | 1,7 |
+| Enfants ou ménages avec enfants | 2,0 | 2,2 | 2,9 | 2,5 | 2,7 | 2,1 | 0,2 |
+| Maternité | 0,0 | < 0,05 | < 0,05 | < 0,05 | < 0,05 | < 0,05 | [N/D] |
+| Handicap grave | 0,1 | 0,1 | < 0,05 | 0,1 | < 0,05 | 0,1 | [N/D] |
+| Accidents du travail | 1,4 | 1,0 | 1,1 | 1,1 | 1,0 | 1,4 | [N/D] |
+| Chômage | [N/A] | [N/A] | [N/A] | [N/A] | [N/A] | [N/A] | [N/A] |
+| Vieillesse | 1,0 | 1,0 | 1,0 | 1,1 | 1,1 | 1,1 | [N/D] |
+| Personnes vulnérables | 1,1 | 1,2 | 1,5 | 1,4 | 1,5 | 1,1 | [N/D] |
+| Personnes pauvres | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
+| Cotisants au régime de retraite | 4,5 | 4,4 | 4,4 | 4,3 | 4,2 | 4,7 | [N/D] |
 
-*Source : calculs du tableau de bord à partir de la base ESS OIT/BIT, des décisions d'inclusion enregistrées et des dénominateurs démographiques prioritaires de la base de référence.*
+Les repas scolaires du PAM entrent dans la couverture globale (C.1), celle des 0–17 ans (C.2) et l’assistance aux personnes vulnérables (C.8). Pour les enfants, le taux de 0,2 % en 2025 est partiel : les allocations familiales de la CNSS ne sont pas renseignées et le PAM ne compte cette année-là que les élèves servis sur site. L’écart avec 2024 ne mesure donc pas une baisse de la couverture à périmètre constant. Les effectifs ne sont pas dédoublonnés entre prestations.
 
-Les résultats montrent une couverture effective encore limitée pour l'ensemble des groupes de population observés. Les valeurs affichées à 0,0 % peuvent résulter de l'arrondi à une décimale de taux positifs très faibles ; elles ne signifient donc pas nécessairement qu'aucune prestation n'a été servie.
+Pour la maternité, le calcul porte sur les femmes ayant accouché qui ont reçu l’allocation de maternité de la CNSS (C.3). Pour les cotisants au régime de retraite (C.9), le taux inclut l’estimation des agents publics hors CNSSAP, distincte des cotisants déclarés ; cette estimation n’entre pas dans le numérateur global de C.1.
+
+Pour le chômage, « [N/A] » signifie « non applicable » : aucun régime de chômage n’est identifié dans le champ du bulletin (C.6). Pour les personnes pauvres, « [N/D] » signifie que le taux n’est pas disponible : le taux calculé pour les personnes vulnérables ne s’y substitue pas.
+
+*Sources : ESS annuelles des institutions et populations de référence, détaillées aux tableaux C.1 à C.9. En 2025, la couverture globale est partielle : les déclarations de la CNSS ne sont pas disponibles. La variation depuis 2024 ne mesure donc pas à elle seule une évolution nationale.*
+
+Lecture : « < 0,05 % » indique un taux positif inférieur à 0,05 % ; « 0,0 % » indique un numérateur nul pour un dénominateur connu et positif ; « [N/D] » indique qu’une donnée nécessaire au calcul manque.
 
 ### Comparaison régionale et internationale <span class="valid-badge nv" title="Non validé — processus de validation non déclenché">non validé</span>
 
@@ -2145,13 +2151,13 @@ Les résultats montrent une couverture effective encore limitée pour l'ensemble
 
 | Pays / Région | ODD 1.3.1 — population totale (%) | Année | Source |
 |---|---|---|---|
-| RDC | 4,6 | 2022 | Base ESS OIT/BIT et dénominateurs démographiques de référence — calcul du tableau de bord |
-| Angola | [N/D] | — | World Social Protection Report OIT — valeur à intégrer |
-| Mozambique | [N/D] | — | World Social Protection Report OIT — valeur à intégrer |
-| Afrique subsaharienne (moyenne) | [N/D] | — | World Social Protection Report OIT — valeur à intégrer |
-| Monde (moyenne) | [N/D] | — | World Social Protection Report OIT — valeur à intégrer |
+| RDC (calcul national) | 2,8 | 2024 | Bulletin RDC, tableau C.1 : ESS des institutions et projections de population de l’INS |
+| Angola | <span class="val" data-val-id="s51-t53-ago-d1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_5/00_plan_chapitre_5.md">8,7</span> | 2022 | OIT, enquête sur la sécurité sociale |
+| Mozambique | <span class="val" data-val-id="s51-t53-moz-d1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_5/00_plan_chapitre_5.md">6,0</span> | 2022 | OIT, enquête sur la sécurité sociale |
+| Afrique subsaharienne | <span class="val" data-val-id="s51-t53-ass-d1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_5/00_plan_chapitre_5.md">15,4</span> | 2023 | OIT, estimations modélisées |
+| Monde | <span class="val" data-val-id="s51-t53-monde-d1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_5/00_plan_chapitre_5.md">52,4</span> | 2023 | OIT, estimations modélisées |
 
-*Source : pour la RDC, calcul du tableau de bord à partir de la base ESS OIT/BIT et des dénominateurs démographiques de référence. Les comparaisons externes ne sont pas renseignées tant que les valeurs et années du World Social Protection Report 2024–2026 n'ont pas été intégrées et vérifiées.*
+*Pour la RDC, 2024 est l’année de référence du calcul national. Pour les autres pays et régions, le tableau retient la dernière observation disponible dans la [base mondiale des ODD de l’ONU](https://unstats.un.org/SDGAPI/v1/sdg/Series/Data?seriesCode=SI_COV_BENFTS&areaCode=24&areaCode=508&areaCode=202&areaCode=1&pageSize=500) (OIT, série SI_COV_BENFTS, ensemble des deux sexes, consultée le 20 novembre 2026). Les années et les méthodes diffèrent : ces taux donnent des repères, pas un classement à périmètre identique.*
 
 ### Trajectoire et objectifs <span class="valid-badge nv" title="Non validé — processus de validation non déclenché">non validé</span>
 
@@ -2159,9 +2165,9 @@ Les résultats montrent une couverture effective encore limitée pour l'ensemble
 
 | Indicateur | 2022 (référence) | 2025 (cible PNPS) | 2030 (cible ODD) |
 |---|---|---|---|
-| ODD <span class="val" data-val-id="s5-t4-d1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_5/00_plan_chapitre_5.md">1.3</span>.1 — population totale (%) | 4,6 | [N/D] | — |
+| ODD <span class="val" data-val-id="s5-t4-d1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_5/00_plan_chapitre_5.md">1.3</span>.1 — population totale (%) | 2,2 | [N/D] | — |
 
-*Source : valeur de référence 2022 issue du calcul du tableau de bord. La cible nationale intermédiaire n'est pas renseignée faute de valeur PNPS vérifiée ; l'ODD fixe une orientation d'universalisation à l'horizon 2030 plutôt qu'une valeur numérique unique applicable à tous les pays.*
+*La valeur de 2022 est une observation nationale (tableau C.1), et non une cible. Aucune cible chiffrée de la PNPS n’est documentée ici. La cible 1.3 vise, d’ici à 2030, une couverture substantielle des personnes pauvres et vulnérables ; elle ne fixe pas de pourcentage commun à tous les pays.*
 
 ---
 
@@ -2175,11 +2181,11 @@ L'indicateur ODD 3.8.1 mesure l'indice de couverture des services de santé esse
 
 | Indicateur | 2015 | 2017 | 2019 | 2021 | 2023 |
 |---|---|---|---|---|---|
-| Indice ODD <span class="val" data-val-id="s5-t5-d2" data-val-status="à valider" data-val-file="03_chapitres/chapitre_5/00_plan_chapitre_5.md">3.8</span>.1 — RDC (0–<span class="val" data-val-id="s5-t5-d3" data-val-status="à valider" data-val-file="03_chapitres/chapitre_5/00_plan_chapitre_5.md">100</span>) | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
+| Indice ODD <span class="val" data-val-id="s5-t5-d2" data-val-status="à valider" data-val-file="03_chapitres/chapitre_5/00_plan_chapitre_5.md">3.8</span>.1 — RDC (0–<span class="val" data-val-id="s5-t5-d3" data-val-status="à valider" data-val-file="03_chapitres/chapitre_5/00_plan_chapitre_5.md">100</span>) | 41 | 40 | 39 | 40 | 41 |
 
-*Source : OMS, Global Health Observatory, indicateur UHC Service Coverage Index (SDG 3.8.1) — données à collecter sur data.who.int.*
+*Source : [OMS et Banque mondiale, suivi de la couverture sanitaire universelle, série révisée en 2025](https://www.who.int/data/uhc-2025-technical-appendices-and-regional-data-tables).*
 
-Les ESS utilisées dans le présent bulletin ne permettent pas pour l’instant de calculer cet indice,. Les valeurs restent donc indiquées [N/D] jusqu'à l'intégration d'une série officielle.
+La RDC obtient 41 points sur 100 en 2023, soit le même score qu’en 2015. Ce score ne signifie pas que 41 % de la population est assurée ou reçoit tous les services essentiels. Pour 2021, le premier bulletin indiquait 42 points, contre 40 dans la série révisée : cet écart entre éditions traduit une révision statistique, non une baisse entre deux années.
 
 ### Comparaison régionale et internationale <span class="valid-badge nv" title="Non validé — processus de validation non déclenché">non validé</span>
 
@@ -2187,13 +2193,13 @@ Les ESS utilisées dans le présent bulletin ne permettent pas pour l’instant 
 
 | Pays / Région | Indice ODD 3.8.1 (0–100) | Année | Source |
 |---|---|---|---|
-| RDC | [N/D] | — | OMS GHO |
-| Angola | [N/D] | — | OMS GHO |
-| Mozambique | [N/D] | — | OMS GHO |
-| Afrique subsaharienne (moyenne) | [N/D] | — | OMS GHO |
-| Monde (moyenne) | [N/D] | — | OMS GHO |
+| RDC | 41 | 2023 | OMS |
+| Angola | 44 | 2023 | OMS |
+| Mozambique | 50 | 2023 | OMS |
+| Afrique subsaharienne (moyenne) | 50 | 2023 | OMS |
+| Monde (moyenne) | 71 | 2023 | OMS |
 
-*Source : OMS, Global Health Observatory.*
+*Source : OMS, même série révisée que le tableau 5.5. L’agrégat « Afrique subsaharienne » est celui du groupe géographique de la Banque mondiale, distinct de la Région africaine de l’OMS.*
 
 ### Trajectoire et objectifs <span class="valid-badge nv" title="Non validé — processus de validation non déclenché">non validé</span>
 
@@ -2203,18 +2209,20 @@ Les ESS utilisées dans le présent bulletin ne permettent pas pour l’instant 
 |---|---|---|
 | Indice ODD <span class="val" data-val-id="s5-t7-d4" data-val-status="à valider" data-val-file="03_chapitres/chapitre_5/00_plan_chapitre_5.md">3.8</span>.1 — RDC (0–<span class="val" data-val-id="s5-t7-d5" data-val-status="à valider" data-val-file="03_chapitres/chapitre_5/00_plan_chapitre_5.md">100</span>) | [N/D] | [N/D] |
 
-*Note : la valeur nationale de référence et une éventuelle cible nationale chiffrée pour 2030 seront renseignées après vérification dans les sources officielles de l'OMS et les documents nationaux de planification. L'ODD 3.8 vise l'accès universel aux services de santé essentiels ; le présent bulletin ne retient pas de cible numérique non sourcée.*
+*La dernière observation présentée est de 41 points en 2023 (tableau 5.5). Elle ne constitue pas une référence officielle de la politique nationale. Aucune valeur de référence adoptée ni cible nationale chiffrée pour 2030 n’est documentée ici.*
+
+**Protection financière (ODD 3.8.2).** En RDC, en **2012**, <a href="https://www.who.int/data/gho/data/themes/topics/financial-protection" title="OMS, protection financière en santé, définition révisée en 2025" class="source-ref" data-val-id="s52-protection-financiere-d1" data-val-status="à valider" data-val-file="03_chapitres/chapitre_5/00_plan_chapitre_5.md">60,03 % de la population</a> vivait dans un ménage dont les dépenses directes de santé dépassaient 40 % du budget restant après couverture des besoins essentiels. Pour cette même année, le premier bulletin indiquait **4,82 %** selon l’ancien seuil de 10 % du budget total du ménage. L’écart tient au changement de définition et ne mesure pas une évolution dans le temps.
 
 <!-- FIN FICHIER -->
 
 
 ---
 
-<!-- SECTION : Chapitre 6  Qualité, disponibilité et perspectives -->
+<!-- SECTION : Chapitre 6  Qualité, disponibilité des données et perspectives -->
 
 
 
-# Chapitre 6 — Qualité, disponibilité et perspectives
+# Chapitre 6 — Qualité, disponibilité des données et perspectives
 
 <!-- NOTE_INTERNE
 Objectif du chapitre :
@@ -2243,8 +2251,33 @@ Ton factuel et constructif. Ne pas critiquer les institutions nominalement. Form
 Note : ce chapitre était initialement numéroté 5. Il a été renommé 6 en juin 2026
 pour accueillir le chapitre 5 dédié à l'ODD 3.8 (couverture sanitaire universelle).
 
-Statut : structure initiale
+Repères pour la rédaction : tableau 4.1 (pensions par régime et par année), chapitre 5 (groupes de population et dénominateurs), annexe A.1 (périmètre statistique).
+Statut : rédigé
 -->
+
+## Texte rédigé
+
+## 6.1 — Données reçues
+
+Le tableau indique, pour chaque institution, les années pour lesquelles un questionnaire ESS a été reçu. La réception d’un questionnaire ne signifie pas que toutes ses rubriques sont renseignées.
+
+<p class="table-caption"><strong>Tableau 6.1</strong> — Questionnaires ESS reçus par institution et par année de référence, 2019–2025</p>
+| Institution ou service | Années avec questionnaire ESS reçu |
+|---|---|
+| Caisse nationale de sécurité sociale (CNSS) | 2019–2024 (questionnaire 2025 non transmis) |
+| Caisse nationale de sécurité sociale des agents publics (CNSSAP) | 2020–2025 |
+| Service de sécurité sociale des parlementaires (SESOPA) | 2019–2025 |
+| Ministère de l’Enseignement primaire, secondaire et technique (MEPST) | 2019–2022 |
+| Mutuelle de santé des enseignants (MESP) | 2019–2025 : un questionnaire ESS transmis chaque année. |
+| CGAT (appui aux mutuelles de santé) | 2021–2025 |
+| Fonds de solidarité de santé (FSS) | 2022 (rubriques chiffrées non renseignées) |
+| DEP-Santé (ministère de la Santé) | 2025 (questionnaire reçu, non exploité) |
+
+*Source : inventaire des questionnaires institutionnels archivés pour le bulletin. Les fichiers préparés par l’équipe à partir des rapports du Programme alimentaire mondial ou des estimations relatives au Trésor ne sont pas des questionnaires transmis par ces organismes.*
+
+## 6.3 — Recommandation
+
+Il est recommandé à l’équipe du bulletin et aux institutions contributrices de convenir, avant la collecte, des données attendues, d’un format commun de transmission et d’un calendrier qui tienne compte des contraintes de chaque institution. Pour faciliter les échanges, chaque institution est invitée à désigner une personne de contact. Enfin, il est recommandé à l’équipe du bulletin d’adresser à chaque institution, avant la clôture de la collecte, un relevé des données reçues et des rubriques restant à renseigner, afin qu’elle puisse confirmer ou compléter ses chiffres.
 
 <!-- FIN FICHIER -->
 
@@ -2345,9 +2378,9 @@ Ces conditions d'accès ont une incidence directe sur les indicateurs de couvert
 
 Plusieurs tableaux du chapitre 4 comparent le montant de prestations en espèces (pensions, allocations, rentes) au seuil de pauvreté national, afin d'en apprécier l'adéquation. Cette section documente, une seule fois pour l'ensemble du bulletin, la méthode de conversion retenue.
 
-La réponse transmise au projet attribue à l'INS un seuil de 2 414 CDF (2019–2023) puis de 5 680 CDF (2024), sous l'intitulé « CDF/personne/mois » ; le commentaire méthodologique associé précise toutefois qu'il s'agit de montants **par jour**. La valeur de 2 414 CDF/jour n'a pas été retrouvée dans une publication publique vérifiable de l'INS et reste donc provisoire. En revanche, le seuil ECVM 2024 de 5 680 CDF/jour est corroboré par les résultats publics de l'enquête. Les valeurs présentées dans le bulletin sont exprimées en équivalent mensuel : 2 414 × 30 ≈ 72 420 CDF pour 2019–2023, à titre provisoire, et environ 172 774 CDF/mois en 2024 sur la base du montant annuel ECVM publié de 2 073 282 CDF. Cette différence reflète à la fois l'évolution des prix et le changement d'enquête/méthode ; elle ne doit pas être interprétée comme une simple actualisation automatique par l'inflation.
+Pour **2019–2023**, le bulletin utilise un même seuil provisoire de **72 420 CDF par personne et par mois** (2 414 CDF par jour × 30). Il s’agit d’une référence reconduite, et non de cinq observations annuelles. Pour **2024**, le seuil publié par l’INS est de 2 073 282 CDF par personne et par an, soit **172 774 CDF par mois** après division par douze et arrondi. Le changement d’enquête et de méthode ne permet pas de lire l’écart entre les deux seuils comme une simple hausse des prix.
 
-*Sources : pour 2019–2023, [canevas de collecte, feuille « Canevas de saisie », ligne 18](../06_donnees/INS/Canevas_donnees_INS_Bulletin_PS_RDC.xlsx) : une référence reconduite, et non cinq observations annuelles. Pour 2024, [INS, rapport final de l’ECVM, p. 32 du PDF](https://www.ins.gouv.cd/publication/Rapport%20Final_ECVM%20RDC%202024.pdf) : 2 073 282 ÷ 12 = 172 773,50 CDF par personne et par mois, arrondis à 172 774 CDF.*
+*Sources : [INS, canevas de collecte, feuille « Canevas de saisie », ligne 18](../06_donnees/INS/Canevas_donnees_INS_Bulletin_PS_RDC.xlsx) ; [INS, rapport final de l’ECVM 2024, p. 32 du PDF](https://www.ins.gouv.cd/publication/Rapport%20Final_ECVM%20RDC%202024.pdf).*
 
 ---
 
@@ -2376,6 +2409,24 @@ Pour le sous-indicateur relatif aux actifs de l'ODD 1.3.1 (section 5.1), le calc
 | C5 — Absence de double comptage | Une même personne n'est comptée qu'une seule fois dans le numérateur considéré, notamment lorsqu'elle passe d'une prise en charge budgétaire directe à la CNSSAP. |
 
 Cette approche repose sur la **responsabilité permanente de l'État** et le **caractère durable** des dispositifs statutaires. Elle distingue explicitement le numérateur contributif correspondant aux cotisants actifs et la composante statutaire budgétaire ajoutée dans le calcul national. Elle ne présume pas que tous les agents publics hors CNSSAP sont effectivement couverts. Lorsque les données permettant de vérifier l'ensemble de ces critères sont absentes ou non officiellement validées, la composante concernée est renseignée [N/D] ; aucune estimation n'est avancée en substitution.
+
+## A.5 — Comment reproduire les estimations des chapitres 4 et 5
+
+**Enfants bénéficiaires.** Pour la CNSS, les formulaires ESS dénombrent des titulaires d’allocations familiales, pas leurs enfants. Le bulletin multiplie le nombre de titulaires (régime 1, L7) par **3,17**, puis arrondit le résultat à l’enfant. Ce coefficient est le nombre moyen d’enfants de moins de 20 ans par foyer en RDC en 2013 (ONU, *Household Size and Composition*, 2019). Le résultat n’est donc pas un registre d’enfants âgés de 0 à 17 ans.
+
+Pour les repas scolaires, l’unité est déjà l’élève : le coefficient de 3,17 ne s’applique pas. En C.2, le bulletin retient les élèves servis sur site en 2019–2020 et en 2025, et les effectifs cités dans le récit annuel du PAM en 2021–2024 (tableau 4.8). Il n’additionne pas les deux séries ni les rations à emporter aux repas sur site. En C.2 comme en C.8, un élève peut aussi figurer parmi les bénéficiaires de prestations familiales ou de rentes d’orphelin, sans que ce doublon puisse être identifié.
+
+**Populations de référence (annexe C).** Pour 2025, le bulletin prolonge séparément six séries : population totale (C.1), enfants de 0 à 17 ans (C.2), naissances vivantes (C.3), population active de 15 ans et plus (C.5), personnes de 60 ans et plus (C.7) et population de référence des 15–64 ans (C.9). Pour chaque série, le taux de croissance annuel moyen (TCAM) est calculé sur les cinq intervalles entre 2019 et 2024. L’effectif projeté est égal à l’effectif de 2024 multiplié par `(effectif 2024 / effectif 2019)^(1/5)`, puis arrondi à la personne. Il s’agit de projections du bulletin, non d’observations pour 2025. Pour C.2, les effectifs historiques sont estimés à partir de la population totale et de la proportion de 0–17 ans fournies par l’INS.
+
+**Maternité.** La série historique de C.3 fait expressément exception par sa source mixte : les naissances vivantes sont estimées, pour chaque année de 2019 à 2024, en multipliant la population INS/RDC par le taux brut de natalité de DonnéesMondiales.com (source secondaire), puis en divisant par 1 000. Elles approchent le nombre de femmes ayant accouché. La projection porte sur ces effectifs de naissances, et non sur les taux de natalité ; elle ne nécessite donc pas de taux pour 2025.
+
+**Dénominateurs dérivés.** Pour C.4, la population estimée en situation de handicap sévère représente 3 % de la population totale retenue en C.1. Pour C.8, on retranche de cette population totale les pensionnés de vieillesse (numérateur C.7) et les cotisants retraite (numérateur C.9). En 2025, ces deux numérateurs manquent : le dénominateur et le taux de C.8 restent non disponibles.
+
+**Handicap sévère (tableau C.4).** Pour chaque année, le bulletin estime le nombre de personnes en situation de handicap sévère à **3 % de la population totale**. Cette proportion est une hypothèse de calcul du dénominateur, et non une prévalence mesurée chaque année en RDC. Elle ne représente pas la proportion de personnes qui reçoivent une prestation d’invalidité.
+
+**Agents publics hors CNSSAP.** L’estimation complémentaire retranche les cotisants de la CNSSAP de l’effectif public de référence. Pour 2019–2023, la référence de 1 622 972 personnes est une seule observation ILOSTAT (2020) reconduite, et non une série annuelle. Pour 2024, le total de 1 727 000 agents rémunérés provient de Radio Okapi citant *La Fonction publique en chiffres*. Le changement de source limite la comparaison dans le temps ; la différence obtenue n’établit pas à elle seule une couverture effective.
+
+**Prestations et comptes.** Dans les formulaires ESS, le minimum mensuel de pension (colonne Q) et la moyenne (R) ne sont pas interchangeables ; pour l’invalidité CNSS, le minimum est lu en Q6 du régime 3. En 2024, les 1 107 bénéficiaires de rentes de survivants au titre des risques professionnels sont une estimation du classeur CNSS (2 853 × 1 020 ÷ 2 628, arrondi à la personne). Les postes comptables des formulaires ESS se lisent dans les colonnes AG à AI ; des charges communes à plusieurs branches ne doivent pas être additionnées plusieurs fois. Dans la transmission du FSS pour 2025, le coût de 116 036 430 002,365 CDF est arrondi au centime supérieur.
 
 <!-- FIN FICHIER -->
 
@@ -2492,7 +2543,7 @@ La CNSS administre le régime général de sécurité sociale. Son champ légal 
 | Allocations familiales : titulaires | 267 445 | 294 346 | 396 399 | 356 423 | 396 399 | 287 421 | [N/D] |
 | Allocations familiales : enfants estimés | 847 801 | 933 077 | 1 256 585 | 1 129 861 | 1 256 585 | 911 125 | [N/D] |
 
-*Sources : ESS CNSS 2019–2024, inventaire X6:X8 (mêmes cotisants, comptés une fois), régime 3, L5:L7 et L10 (pensions), régime 2, L5, L6 et L8 (AT/MP), régime 1, formule L7 (titulaires × 3,17, arrondi à l’enfant). En 2024, les 1 107 rentes de survivants AT/MP sont une estimation du classeur, pas un décompte de décès. En 2019, le premier Bulletin (tableau 3) classe 1 766 bénéficiaires de frais funéraires en AT/MP ; l’ESS les inscrit en action sanitaire et sociale. Ils ne sont pas ajoutés à la branche AT/MP.*
+*Sources : ESS CNSS 2019–2024 ; premier Bulletin, tableau 3. Les cotisants communs aux branches sont comptés une seule fois. En 2024, les 1 107 rentes de survivants AT/MP sont une estimation, non un décompte de décès. En 2019, les 1 766 bénéficiaires de frais funéraires sont classés en action sanitaire et sociale selon l’ESS, et non en AT/MP comme dans le premier Bulletin.*
 
 Les « bénéficiaires » du tableau détaillé des prestations familiales incluent d’autres prestations que les seules allocations familiales. De même, la ligne « Pension » n’est pas un décompte de retraités ordinaires. Pour les finances, les dépenses et recettes communes aux trois premières branches en 2019–2022 ne se comptent qu’une fois. L’inclusion de l’action sanitaire et sociale dans ces dépenses n’est pas établie. En 2023 et 2024, les recettes distinctes des trois branches totalisent respectivement 1 754,6 et 1 886,7 milliards de CDF ; l’échelle monétaire n’est pas précisée dans les inventaires CNSS (voir tableau 4.16).
 
@@ -2528,7 +2579,7 @@ Les « bénéficiaires » du tableau détaillé des prestations familiales inclu
 
 ### Données détaillées (par régime et année)
 
-<p class="table-caption"><strong>Tableau B.1.5</strong> — Données détaillées par régime et année, CNSS (2019–2025)<span class="footnote">Pour les allocations familiales de la CNSS, le nombre d'enfants bénéficiaires est estimé en multipliant par 3,17 le nombre de titulaires de prestations familiales communiqué par la CNSS. Ce facteur correspond au nombre moyen d'enfants de moins de 20 ans par foyer en RDC en 2013, d'après UN HH Size and Composition 2019. Il s'agit donc d'une estimation et non d'un décompte administratif direct d'enfants.</span></p>
+<p class="table-caption"><strong>Tableau B.1.5</strong> — Données détaillées par régime et année, CNSS (2019–2025)<span class="footnote">La CNSS déclare les titulaires d’allocations familiales. Le nombre d’enfants bénéficiaires est estimé sur la base de 3,17 enfants de moins de 20 ans par foyer (RDC, 2013 ; ONU, Household Size and Composition, 2019).</span></p>
 
 | Régime | Année | Cotisants totaux | Bénéficiaires totaux | Dépenses totales (Mds CDF) | Recettes totales (Mds CDF) | Dép. moy./bénéf. (k CDF) | Rec. moy./cotisant (k CDF) |
 |---|---|---|---|---|---|---|---|
@@ -2626,7 +2677,7 @@ La CNSSAP a pour mission de coordonner et d'administrer les prestations de sécu
 | Pension d’invalidité générale | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
 | Réparation au titre des risques professionnels (prestation distincte) | [N/A] | [N/A] | [N/A] | [N/A] | [N/D] | 2 | 2 |
 
-*Sources : ESS CNSSAP 2020–2025, inventaire X6:Z6 (base), feuilles de prestations L5:L7 ; premier Bulletin, tableaux 5 et 6 (ventilations arrondies 2020–2022 et 70 réversions en 2019). Le premier Bulletin documente aussi 172 204 cotisants et 845 retraités en 2019, hors série ESS. En 2023–2024, les champs hommes/femmes nuls ne ventilent pas les cotisants ; en 2025, leurs valeurs décimales ne reconstituent pas le total.*
+*Sources : ESS CNSSAP 2020–2025 ; premier Bulletin, tableaux 5 et 6. Pour 2019, les 172 204 cotisants, 845 retraités et 70 réversions proviennent du premier Bulletin, non de l’ESS. La répartition par sexe est arrondie en 2020–2022, indisponible en 2023–2024 et incohérente avec le total en 2025.*
 
 Le tableau distingue les cotisants du régime de base des retraités relevant du basculement.
 
@@ -2649,7 +2700,7 @@ Les effectifs de survie sont des déclarations non dédoublonnées. En 2025, 448
 
 ### Aperçu graphique (tous régimes, toutes années)
 
-<p class="fig-caption"><strong>Figure B.2.1</strong> — Évolution des cotisants, bénéficiaires, dépenses et recettes par rubrique représentée, CNSSAP (2019–2025)</p>
+<p class="fig-caption"><strong>Figure B.2.1</strong> — Évolution des cotisants, bénéficiaires, dépenses et recettes (tous régimes), CNSSAP (2019–2025)</p>
 
 <table style="width:100%; border-collapse:collapse;">
 <tr><td style="width:50%; padding:4px;"><img src="/files/04_annexes/illustrations/annexe_B_CNSSAP_cotisants.png" style="width:100%; height:auto;"></td><td style="width:50%; padding:4px;"><img src="/files/04_annexes/illustrations/annexe_B_CNSSAP_beneficiaires.png" style="width:100%; height:auto;"></td></tr>
@@ -2698,8 +2749,8 @@ Les effectifs de survie sont des déclarations non dédoublonnées. En 2025, 448
 <!-- NOTE_INTERNE
 Les règles enregistrées dans le formulaire institutionnel (Q1, Q1b, Q2 et Q4) sont appliquées aux visuels. Les données détaillées restent présentées par régime, sans déduplication.
 -->
-<span class="footnote">En 2022, les 34,40 milliards de CDF de charges sont répétés sur deux lignes et incluent déjà 14,00 milliards de gestion. En revanche, les recettes sont distinctes : 52,40 + 9,80 = 62,20 milliards. En 2025, les quatre rubriques totalisent 833,06 milliards de recettes techniques et 140,00 milliards de charges techniques, non de pensions versées. Source : inventaires ESS, colonnes AG à AI ; Annuaire statistique CNSSAP 2025, « Charges » et « Revenus ».</span>
-<span class="footnote">En 2025, les 9 136 et 4 038 bénéficiaires de la base et du basculement correspondent aux retraités. Le tiret dans l’inventaire des risques professionnels n’annule pas les deux réparations renseignées dans la feuille de prestations. Les quotients de dépenses par effectif ne sont pas des pensions individuelles.</span>
+<span class="footnote">En 2022, compter une seule fois les 34,40 milliards de CDF de charges, qui incluent 14,00 milliards de frais de gestion. Les recettes s’additionnent : 52,40 et 9,80 milliards de CDF, soit 62,20 milliards. En 2025, les 833,06 milliards de CDF de recettes et les 140,00 milliards de CDF de charges sont des montants techniques ; les charges ne mesurent pas les pensions versées. Sources : inventaires ESS CNSSAP ; Annuaire statistique CNSSAP 2025, « Charges » et « Revenus ».</span>
+<span class="footnote">Selon l’ESS CNSSAP 2025, les 9 136 bénéficiaires du régime de base et les 4 038 du basculement sont des retraités. Pour les risques professionnels, le tiret ne signifie pas zéro : deux réparations sont déclarées. La dépense par bénéficiaire n’est pas une pension individuelle.</span>
 <!-- NOTE_INTERNE
 Visuels et tableaux générés automatiquement, sans navigateur, via `py 09_scripts/generer_annexe_b_visuels.py`.
 -->
@@ -2756,7 +2807,7 @@ Le FSS est l'instrument public chargé de collecter les cotisations, de gérer l
 | Population de référence (agglomération de Kinshasa) | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | ≈17 000 000² | [N/D] | Référence démographique ONU, non donnée FSS |
 | Cotisants actifs | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | Aucun effectif ni encaissement annuel établi par sous-régime |
 
-*Le fichier ESS FSS 2022 est disponible, mais ses champs quantitatifs ne renseignent pas de série exploitable. Les valeurs 2023–2025 ci-dessus proviennent d'un fichier institutionnel distinct transmis lors de l'atelier de validation ; elles ne sont pas issues de l'ESS et ne doivent pas être intégrées aux agrégats ESS sans validation méthodologique complémentaire.*
+*Source : données du FSS transmises à l’atelier de validation (2023–2025), distinctes de l’ESS 2022, qui ne renseigne pas ces indicateurs. Les périodes et les provinces couvertes varient selon l’année. Ces chiffres ne s’ajoutent pas aux agrégats ESS sans vérification de leur comparabilité.*
 
 ### Données de prise en charge transmises par le FSS lors de l'atelier
 
@@ -2767,9 +2818,9 @@ Le FSS est l'instrument public chargé de collecter les cotisations, de gérer l
 | Kobota Ofele (non contributif) | 2024 | Kinshasa ; Kongo-Central (août–décembre) ; Kasaï-Oriental (décembre) | 700 098 | 251 178 | 951 276 | 71 779 182 064,28 |
 | Kobota Ofele (non contributif) | 2025 | Kinshasa, Kongo-Central et Kasaï-Oriental | 1 986 066 | 531 015 | 2 517 081 | 116 036 430 002,37 |
 
-¹ *Le total additionne les femmes enceintes et les nouveau-nés pris en charge. Il ne constitue pas nécessairement un nombre de personnes uniques. Source : fichier institutionnel FSS transmis lors de l'atelier de validation, distinct de l'ESS.*
+¹ *Le FSS additionne les femmes enceintes et les nouveau-nés pris en charge, sans garantir un décompte de personnes distinctes.*
 
-² *Référence démographique externe, et non donnée de couverture du FSS : environ 17 millions d'habitants dans l'agglomération de Kinshasa en 2024 selon les World Urbanization Prospects de l'ONU. Cette valeur ne doit pas être interprétée comme le nombre de bénéficiaires ou de personnes effectivement couvertes.*
+² *Les quelque 17 millions d’habitants de l’agglomération de Kinshasa en 2024 constituent un repère démographique, non un effectif couvert par le FSS (ONU, World Urbanization Prospects).*
 
 <!-- AUTO_GENERE:FSS:DEBUT -->
 
@@ -2876,7 +2927,7 @@ La MESP est la seule mutuelle obligatoire et statutaire en RDC. Elle est une soc
 | Contributeurs (titulaires enseignants) | 50 256 | 54 383 | 60 745 | 80 041 | 87 019 | 96 538 | 112 608 |
 | Bénéficiaires / personnes couvertes déclarées | 122 547 | 130 961 | 141 826 | 164 877 | 176 471 | 196 574 | 217 171 |
 
-*Source : ESS MESP 2019–2025, régime 1, I5 et L5. Dès 2019, le total des personnes protégées inclut les titulaires et les membres de leur famille ; ce n’est ni un effectif à ajouter aux titulaires ni un nombre de consultations. Les effectifs antérieurs à février 2025 ne prouvent pas un prélèvement généralisé.*
+*Source : ESS MESP 2019–2025. Les personnes protégées comprennent les titulaires et leur famille : ne pas y ajouter les titulaires. Il ne s’agit pas d’un nombre de consultations. Avant février 2025, ces effectifs ne prouvent pas que les cotisations étaient prélevées auprès de tous les titulaires.*
 
 <!-- AUTO_GENERE:MESP:DEBUT -->
 
@@ -2992,7 +3043,7 @@ La SESOPA gère le régime de protection sociale des parlementaires nationaux.
 | Pension de réversion | 396 | 605 | 636 | 652 | 682 | 674 | 671 |
 | Vieillesse et réversion : somme des déclarations | 1 414 | 1 636 | 1 657 | 1 681 | 1 705 | 1 930 | 1 948 |
 
-*Sources : ESS SESOPA 2019–2025, inventaire X6 et régime 1, L5 et L7 ; synthèse SESOPA de l’Assemblée nationale, p. 1. Le périmètre documenté est celui de l’Assemblée nationale, pas des deux chambres réunies. L’effectif des pensionnés non cotisants n’est pas renseigné.*
+*Sources : ESS SESOPA 2019–2025 ; synthèse SESOPA de l’Assemblée nationale, p. 1. Les effectifs concernent l’Assemblée nationale, non les deux chambres réunies. Le nombre de pensionnés non cotisants n’est pas renseigné.*
 
 Une transmission SESOPA couvrant janvier–juillet 2026 est conservée dans la base ESS à titre documentaire. Comme le bulletin couvre la période 2019–2025, ses valeurs ne sont pas intégrées aux tableaux ni aux graphiques ; elles pourront être mentionnées dans le texte lors d'une actualisation ultérieure, sous réserve de leur périmètre temporel partiel.
 
@@ -3130,7 +3181,7 @@ Le résidu est calculé **avant** exclusion des régimes spéciaux. La valeur de
 | Pensions de retraite octroyé de la fonction publique | 2024 | 713 896 | — | — | — | — | — |
 | Pensions de retraite octroyé de la fonction publique | 2025 | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
 
-<span class="footnote">Les valeurs de la colonne « Cotisants actifs estimés (hypothèse) » représentent, par hypothèse, la part des agents publics rémunérés hors CNSSAP. Elles sont calculées par différence entre le total public de référence et les cotisants CNSSAP, afin d’éviter leur double compte : <a href="/files/06_sources/officielles_web/_texte/OIT_ILOSTAT_RDC_salaries_secteur_public_2020_metadata.txt" title="Source : OIT, ILOSTAT — salariés du secteur public en RDC, observation 2020" class="source-ref" data-val-id="sB7-p1-d1" data-val-status="à valider" data-val-file="04_annexes/annexe_B_fiches_institutionnelles.md">1 622 972</a> pour 2019 à 2023 (observation ILOSTAT 2020 reprise faute de série annuelle homogène), <a href="/files/06_sources/ESS/ESS_TRESOR/_texte/EST_TRESOR_2023_metadata.txt" title="Source : ESS TRESOR 2023 — hypothèse de calcul documentée" class="source-ref" data-val-id="sB7-p1-d2" data-val-status="à valider" data-val-file="04_annexes/annexe_B_fiches_institutionnelles.md">618 866</a> pour le résiduel 2023, et <a href="/files/06_sources/sources_incertaines/Radio_Okapi_fonction_publique_chiffres_2026.txt" title="Source : Radio Okapi (2026), citant « La Fonction publique en chiffres » — à confirmer par le rapport primaire" class="source-ref" data-val-id="sB7-p1-d3" data-val-status="à valider" data-val-file="04_annexes/annexe_B_fiches_institutionnelles.md">1 727 000</a> pour le total 2024 des agents rémunérés, d’après Radio Okapi citant « La Fonction publique en chiffres ». Cette série n’est pas un décompte administratif direct ; les périmètres ILOSTAT et administratifs ne sont pas encore démontrés comparables.</span>
+<span class="footnote">Les cotisants hors CNSSAP sont estimés en retranchant les cotisants CNSSAP d’un total de référence : <a href="/files/06_sources/officielles_web/_texte/OIT_ILOSTAT_RDC_salaries_secteur_public_2020_metadata.txt" title="Source : OIT, ILOSTAT — salariés du secteur public en RDC, observation 2020" class="source-ref" data-val-id="sB7-p1-d1" data-val-status="à valider" data-val-file="04_annexes/annexe_B_fiches_institutionnelles.md">1 622 972</a> salariés du secteur public (ILOSTAT, 2020) pour 2019 à 2023, soit <a href="/files/06_sources/ESS/ESS_TRESOR/_texte/EST_TRESOR_2023_metadata.txt" title="Source : ESS TRESOR 2023 — hypothèse de calcul documentée" class="source-ref" data-val-id="sB7-p1-d2" data-val-status="à valider" data-val-file="04_annexes/annexe_B_fiches_institutionnelles.md">618 866</a> cotisants estimés hors CNSSAP en 2023. En 2024, la référence est de <a href="/files/06_sources/sources_incertaines/Radio_Okapi_fonction_publique_chiffres_2026.txt" title="Source : Radio Okapi (2026), citant « La Fonction publique en chiffres » — à confirmer par le rapport primaire" class="source-ref" data-val-id="sB7-p1-d3" data-val-status="à valider" data-val-file="04_annexes/annexe_B_fiches_institutionnelles.md">1 727 000</a> agents rémunérés (Radio Okapi, citant « La Fonction publique en chiffres »). La comparabilité des deux populations de référence n’est pas établie.</span>
 
 *Source : base consolidée des ESS OIT/BIT.*
 <!-- NOTE_INTERNE
@@ -3254,7 +3305,7 @@ Visuels et tableaux générés automatiquement, sans navigateur, via `py 09_scri
 
 # B.9 Ministère de l'Enseignement Primaire, Secondaire et Technique (MEPST)
 
-La protection sociale scolaire du MEPST et les élèves servis par le programme de repas scolaires du PAM (tableau 4.8) sont deux séries distinctes ; elles ne s’additionnent pas.
+Pour la gratuité du primaire public (tableau 3.7), les effectifs de 2019 à 2022 proviennent des projections du ministère de l’EPST. Pour 2024, le bulletin utilise les élèves inscrits dans le primaire public en 2023–2024 comme estimation des bénéficiaires (annuaire MINEDUC, tableau 29, p. 57). Ces élèves ne sont pas comptés au titre de la gratuité dans l’ODD 1.3.1 et ne s’ajoutent pas aux enfants servis par le programme de repas scolaires du PAM (tableau 4.8).
 
 <!-- AUTO_GENERE:MEPST:DEBUT -->
 
@@ -3289,11 +3340,13 @@ La protection sociale scolaire du MEPST et les élèves servis par le programme 
 
 | Régime | Année | Cotisants totaux | Bénéficiaires totaux | Dépenses totales (Mds CDF) | Recettes totales (Mds CDF) | Dép. moy./bénéf. (k CDF) | Rec. moy./cotisant (k CDF) |
 |---|---|---|---|---|---|---|---|
-| Protection sociale scolaire | 2019 | — | 16 668 703 | — | — | — | — |
+| Protection sociale scolaire | 2019 | — | 15 105 337 | — | — | — | — |
 | Protection sociale scolaire | 2020 | — | 16 668 703 | — | — | — | — |
 | Protection sociale scolaire | 2021 | — | 17 941 415 | — | — | — | — |
 | Protection sociale scolaire | 2022 | — | 18 386 994 | — | — | — | — |
-| Protection sociale scolaire | 2023–2025 | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
+| Protection sociale scolaire | 2023 | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
+| Protection sociale scolaire | 2024 | — | 19 704 829 | — | — | — | — |
+| Protection sociale scolaire | 2025 | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
 
 *Source : base consolidée des ESS OIT/BIT.*
 <!-- NOTE_INTERNE
@@ -3363,15 +3416,15 @@ Ne pas modifier manuellement le contenu situé entre les marqueurs AUTO_GENERE :
 peut être rédigé librement.
 -->
 
-Cette annexe présente, indicateur par indicateur, la construction complète des mesures de couverture effective du bulletin : la valeur de l'indicateur dans le temps, le détail des régimes et prestations qui composent son numérateur année par année, et la population de référence retenue comme dénominateur. Elle reprend la logique de l'onglet « Indicateurs » du tableau de bord interactif, où les décisions d'inclusion et d'exclusion de chaque régime ou prestation peuvent être consultées et ajustées.
+Cette annexe détaille les indicateurs de couverture effective du chapitre 5 : pour chaque année, elle présente le taux, les régimes et prestations qui contribuent au numérateur et la population de référence. Pour les critères d’inclusion, voir l’annexe A.1 et, pour les dispositifs budgétaires, l’annexe A.4.
 
-Pour rester lisible malgré la densité des données, cette annexe désigne les institutions par leur sigle (voir la [Liste des sigles et acronymes](../01_pages_preliminaires/sigles_acronymes.md)) et regroupe le détail du numérateur par régime : chaque ligne « Dont … » introduit un régime contributeur, ses prestations étant listées juste en dessous sous la forme « ↳ … », sans répéter l'institution ni le régime déjà indiqués. Le détail de construction du dénominateur (source retenue par année) est renvoyé en note de bas de page et factorisé par plage d'années partageant la même source.
+Les institutions sont désignées par leur sigle (voir la [Liste des sigles et acronymes](../01_pages_preliminaires/sigles_acronymes.md)). Les lignes « Dont » détaillent les effectifs par régime ou prestation.
 
 **Comment retrouver le numérateur.** Pour une année donnée, additionner les lignes de détail du même tableau, sans y ajouter la ligne en gras « Numérateur ». Les cotisants communs à plusieurs branches sont présentés une seule fois ; les prestations sont détaillées séparément. Ne pas additionner les numérateurs de deux tableaux : ils répondent à des questions différentes et peuvent porter sur les mêmes personnes. La somme des déclarations ne constitue pas un décompte individuel dédoublonné.
 
-**Cas particulier de l'hypothèse TRESOR hors CNSSAP.** Le code technique « TRESOR » ne désigne ni une institution ni un régime. Il qualifie une hypothèse de travail relative aux cotisants actifs estimés parmi les agents publics hors CNSSAP. Ces effectifs sont calculés par différence entre un total public de référence et les cotisants CNSSAP, afin d'éviter leur double compte ; ils sont retenus uniquement dans le sous-indicateur 2.9 des cotisants actifs à la retraite. Ils ne constituent pas une donnée administrative directe et restent exclus du numérateur global de l'ODD 1.3.1.
+**Agents publics hors CNSSAP.** La ligne « hypothèse Trésor » est une estimation, non une déclaration de cotisants. Elle entre dans le numérateur de C.9 et, par conséquent, dans les effectifs retranchés au dénominateur de C.8 ; elle est exclue du numérateur global de C.1.
 
-*Sources des tableaux et figures C.1 à C.9 : ESS annuelles des institutions, décisions d’inclusion du tableau de bord et populations de référence indiquées par tableau. [N/D] signifie qu’aucune valeur n’est disponible pour cette ligne dans le calcul considéré, même si une déclaration existe au chapitre 4. [N/A] signifie « non applicable ». Un effectif nul se distingue d’un taux affiché à 0,0 % : un taux positif très faible s’arrondit aussi à 0,0 %.*
+*Sources des tableaux et figures C.1 à C.9 : ESS annuelles des institutions et populations de référence indiquées pour chaque indicateur. [N/D] signifie que la valeur n’est pas disponible pour ce calcul, même si un effectif partiel figure au chapitre 4 ; [N/A] signifie « non applicable ». Dans les tableaux, « < 0,05 % » indique un taux positif inférieur à 0,05 % et « 0,0 % » un taux réellement nul.*
 
 ---
 
@@ -3391,8 +3444,8 @@ Pour rester lisible malgré la densité des données, cette annexe désigne les 
 
 | | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 |---|---|---|---|---|---|---|---|
-| **Indicateur de couverture (%)** | **1,7** | **1,8** | **2,4** | **2,2** | **3,0** | **2,8** | **1,7** |
-| **Numérateur (nombre de personnes)** | **1 594 016** | **1 687 762** | **2 344 287** | **2 262 834** | **3 188 896** | **3 111 478** | **1 900 698** |
+| **Indicateur de couverture (%)** | **1,8** | **1,8** | **2,4** | **2,2** | **3,0** | **2,8** | **1,7** |
+| **Numérateur (nombre de personnes)** | **1 715 433** | **1 687 762** | **2 344 287** | **2 262 834** | **3 188 896** | **3 111 478** | **1 900 698** |
 | *Dont Cotisants actifs communs aux branches retenues (CNSS, cotisants)* | *676 179* | *508 708* | *591 130* | *613 761* | *578 272* | *800 486* | *[N/D]* |
 | *↳ allocation de maternité (bénéf.)* | *0* | *108* | *167* | *414* | *167* | *390* | *[N/D]* |
 | *↳ allocations familiales (bénéf.)* | *847 801* | *933 077* | *1 256 585* | *1 129 861* | *1 256 585* | *911 125* | *[N/D]* |
@@ -3415,14 +3468,14 @@ Pour rester lisible malgré la densité des données, cette annexe désigne les 
 | *↳ Rente de survie pour l'orphelin (bénéf.)* | *[N/A]* | *[N/A]* | *[N/A]* | *549* | *8 922* | *720* | *[N/D]* |
 | *Dont Prestations en cas d'accident du travail — Risques professionnels (CNSSAP, bénéf.)* | *[N/D]* | *[N/D]* | *[N/D]* | *[N/D]* | *[N/D]* | *2* | *2* |
 | *↳ Prestations en cas de maladie professionnelle (bénéf.)* | *[N/D]* | *[N/D]* | *[N/D]* | *[N/D]* | *[N/D]* | *0* | *[N/D]* |
-| *Dont Pension de retraite — Réforme de basculement (CNSSAP, bénéf.)* | *[N/A]* | *[N/A]* | *[N/A]* | *[N/D]* | *[N/D]* | *[N/D]* | *4 038* |
-| *↳ Rente de survie au conjoint survivants (bénéf.)* | *[N/A]* | *[N/A]* | *[N/A]* | *[N/D]* | *[N/D]* | *[N/D]* | *4 383* |
-| *↳ Rente de survie pour l'orphelin (bénéf.)* | *[N/A]* | *[N/A]* | *[N/A]* | *[N/D]* | *[N/D]* | *[N/D]* | *550* |
-| *Dont Repas scolaires PAM — PAM_R1 (PAM, bénéf.)* | *[N/D]* | *[N/D]* | *226 000* | *222 800* | *237 000* | *272 000* | *145 030* |
+| *Dont Pension de retraite — Réforme de basculement (CNSSAP, bénéf.)* | *[N/D]* | *[N/D]* | *[N/D]* | *[N/D]* | *[N/D]* | *[N/D]* | *4 038* |
+| *↳ Rente de survie au conjoint survivants (bénéf.)* | *[N/D]* | *[N/D]* | *[N/D]* | *[N/D]* | *[N/D]* | *[N/D]* | *4 383* |
+| *↳ Rente de survie pour l'orphelin (bénéf.)* | *[N/D]* | *[N/D]* | *[N/D]* | *[N/D]* | *[N/D]* | *[N/D]* | *550* |
+| *Dont Repas scolaires PAM — élèves servis sur site — PAM_R1 (PAM, bénéf.)* | *121 417* | *[N/D]* | *226 000* | *222 800* | *237 000* | *272 000* | *145 030* |
 | *Dont Branche des pensions  de retraite et de réversion (SESOPA, cotisants)* | *1 815* | *1 815* | *1 815* | *1 815* | *2 315* | *2 315* | *2 315* |
 | *↳ Pension de retraite contributive (bénéf.)* | *1 018* | *1 031* | *1 021* | *1 029* | *1 023* | *1 256* | *1 277* |
 | *↳ Pension de réversion (rente viagère du conjoint survivant) (bénéf.)* | *396* | *605* | *636* | *652* | *682* | *674* | *671* |
-| Dénominateur (population de référence)<span class="footnote">Sources du dénominateur — 2019–2024 : Saisie manuelle — INS/RDC, canevas de collecte 2026 : population totale ; 2025 : src-unwpp-2024jul-rev [var-c-popsx / sex-t / age-0+] — population 0+.</span> | 92 947 442 | 95 989 998 | 99 148 932 | 102 396 968 | 105 789 731 | 109 276 265 | 112 832 473 |
+| Dénominateur (population de référence)<span class="footnote">Sources du dénominateur — 2019–2024 : INS/RDC, canevas de collecte 2026 ; 2025 : extrapolation du bulletin à partir de la série INS 2019–2024.</span> | 92 947 442 | 95 989 998 | 99 148 932 | 102 396 968 | 105 789 731 | 109 276 265 | 112 871 299 |
 
 <p class="fig-caption"><strong>Figure C.1</strong> — Évolution de l'indicateur de couverture (%) et du numérateur (effectifs) — ODD 1.3.1 — Global (2019–2025)</p>
 
@@ -3443,25 +3496,26 @@ En 2025, le taux global repose sur les déclarations disponibles, hors CNSS. La 
 <!-- AUTO_GENERE:ind_22_enfants:DEBUT -->
 ## C.2 — 2.2 Population 0–17 ans
 
-**Définition (BIT/OIT).** Proportion de la population âgée de 0 à 17 ans bénéficiant d'au moins une prestation en espèces de protection sociale destinée aux enfants ou aux familles.
+**Définition (BIT/OIT).** Part des enfants de 0 à 17 ans qui bénéficient d’au moins une prestation de protection sociale destinée aux enfants ou aux familles. En RDC, le calcul inclut des prestations en espèces et une prestation en nature : les repas scolaires du PAM.
 
-**Numérateur.** Nombre de bénéficiaires âgés de 0 à 17 ans recevant au moins une prestation en espèces pour enfants ou famille, hors indemnités journalières de maladie ou de maternité.
+**Numérateur.** Le calcul national additionne les enfants bénéficiaires des allocations familiales, les bénéficiaires de rentes d’orphelin et les élèves bénéficiaires des repas scolaires du PAM (prestation en nature). Les données agrégées ne permettent pas d’éliminer les doubles comptes entre prestations.
 
 **Dénominateur.** Population totale âgée de 0 à 17 ans.
 
-**Formule.** Bénéficiaires âgés de 0 à 17 ans ÷ population totale âgée de 0 à 17 ans × 100.
+**Formule.** Somme des effectifs retenus ÷ population totale âgée de 0 à 17 ans × 100.
 
 
 <p class="table-caption"><strong>Tableau C.2</strong> — Indicateur de couverture, numérateur et dénominateur — 2.2 Population 0–17 ans (2019–2025)</p>
 
 | | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 |---|---|---|---|---|---|---|---|
-| **Indicateur de couverture (%)** | **1,7** | **1,9** | **2,4** | **2,1** | **2,3** | **1,6** | **0,0** |
-| **Numérateur (nombre de personnes)**<span class="footnote">Pour les allocations familiales de la CNSS, le nombre d'enfants bénéficiaires est estimé en multipliant par 3,17 le nombre de titulaires de prestations familiales communiqué par la CNSS. Ce facteur correspond au nombre moyen d'enfants de moins de 20 ans par foyer en RDC en 2013, d'après UN HH Size and Composition 2019. Il s'agit donc d'une estimation et non d'un décompte administratif direct d'enfants.</span> | **847 801** | **933 117** | **1 256 688** | **1 130 597** | **1 266 245** | **914 223** | **448** |
+| **Indicateur de couverture (%)** | **2,0** | **2,2** | **2,9** | **2,5** | **2,7** | **2,1** | **0,2** |
+| **Numérateur (nombre de personnes)**<span class="footnote">Allocations familiales CNSS : estimation de 3,17 enfants par titulaire, non un décompte individuel (ONU, Household Size and Composition, 2019 ; moyenne des moins de 20 ans par foyer en RDC en 2013). Voir le tableau 4.6.</span> | **969 218** | **1 083 944** | **1 482 688** | **1 353 397** | **1 503 245** | **1 186 223** | **145 478** |
 | *Dont allocations familiales — Prestations familiales (CNSS, bénéf.)* | *847 801* | *933 077* | *1 256 585* | *1 129 861* | *1 256 585* | *911 125* | *[N/D]* |
 | *Dont Rente de survie pour l'orphelin — Régime de base (CNSSAP, bénéf.)* | *[N/D]* | *40* | *103* | *187* | *738* | *2 378* | *448* |
 | *Dont Rente de survie pour l'orphelin — Réforme du transfert (CNSSAP, bénéf.)* | *[N/A]* | *[N/A]* | *[N/A]* | *549* | *8 922* | *720* | *[N/D]* |
-| Dénominateur (population de référence)<span class="footnote">Sources du dénominateur — 2019 : Saisie manuelle — INS/RDC, canevas de collecte 2026 : population 0–17 ans (A3), calculee = % INS x population totale INS (2019) ; proportion INS approximative ; 2020 : Saisie manuelle — INS/RDC, canevas de collecte 2026 : population 0–17 ans (A3), calculee = % INS x population totale INS (2020) ; proportion INS approximative ; 2021 : Saisie manuelle — INS/RDC, canevas de collecte 2026 : population 0–17 ans (A3), calculee = % INS x population totale INS (2021) ; proportion INS approximative ; 2022 : Saisie manuelle — INS/RDC, canevas de collecte 2026 : population 0–17 ans (A3), calculee = % INS x population totale INS (2022) ; proportion INS approximative ; 2023 : Saisie manuelle — INS/RDC, canevas de collecte 2026 : population 0–17 ans (A3), calculee = % INS x population totale INS (2023) ; proportion INS approximative ; 2024 : Saisie manuelle — INS/RDC, canevas de collecte 2026 : population 0–17 ans (A3), calculee = % INS x population totale INS (2024) ; proportion INS approximative.</span> | 48 797 407 | 50 394 749 | 51 954 040 | 53 553 614 | 55 222 240 | 56 932 934 | 59 229 488 |
+| *Dont Repas scolaires PAM — élèves servis sur site — PAM_R1 (PAM, bénéf.)* | *121 417* | *150 827* | *226 000* | *222 800* | *237 000* | *272 000* | *145 030* |
+| Dénominateur (population de référence)<span class="footnote">Sources du dénominateur — 2019–2024 : INS/RDC, canevas de collecte 2026 (part estimée des 0–17 ans) ; 2025 : extrapolation du bulletin à partir de la série INS 2019–2024.</span> | 48 797 407 | 50 394 749 | 51 954 040 | 53 553 614 | 55 222 240 | 56 932 934 | 58 716 063 |
 
 <p class="fig-caption"><strong>Figure C.2</strong> — Évolution de l'indicateur de couverture (%) et du numérateur (effectifs) — 2.2 Population 0–17 ans (2019–2025)</p>
 
@@ -3471,7 +3525,9 @@ En 2025, le taux global repose sur les déclarations disponibles, hors CNSS. La 
 
 <!-- AUTO_GENERE:ind_22_enfants:FIN -->
 
-**Allocations familiales et rentes d’orphelin.** De 2019 à 2024, les six effectifs CNSS du tableau 4.6 reproduisent les titulaires du tableau 4.5 multipliés par 3,17 (ESS CNSS, régime 1, cellule L7), arrondis à l’enfant. Ce ne sont pas des enfants de 0 à 17 ans identifiés individuellement. Les rentes d’orphelin retenues s’y ajoutent ; les repas scolaires n’entrent pas dans C.2. En 2025, le calcul retient **448** orphelins du régime de base (ESS CNSSAP, régime de base). Le 0,0 % est donc un taux partiel arrondi, non une absence de bénéficiaires. Le dénominateur 2025 provient des Perspectives de la population mondiale de l’ONU (révision 2024, 0–17 ans).
+**Lecture de C.2.** De 2019 à 2025, le numérateur inclut les repas scolaires du PAM en plus des allocations familiales et des rentes d’orphelin documentées. En 2025, les effectifs déclarés sont rapportés à la population des 0–17 ans projetée à partir des effectifs historiques du bulletin (annexe A.5). Le taux est partiel : les allocations familiales de la CNSS ne sont pas renseignées. Faute d’identifiant commun, la somme peut compter deux fois un même enfant.
+
+Les **272 000** enfants cités dans le récit du PAM en 2024 et les **145 030** élèves servis sur site en 2025 ne sont pas directement comparables : la définition de l’effectif retenu change, et le programme passe de six à cinq provinces (tableau 4.8).
 
 ---
 
@@ -3491,10 +3547,10 @@ En 2025, le taux global repose sur les déclarations disponibles, hors CNSS. La 
 
 | | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 |---|---|---|---|---|---|---|---|
-| **Indicateur de couverture (%)** | **0,0** | **0,0** | **0,0** | **0,0** | **0,0** | **0,0** | **[N/D]** |
+| **Indicateur de couverture (%)** | **0,0** | **< 0,05** | **< 0,05** | **< 0,05** | **< 0,05** | **< 0,05** | **[N/D]** |
 | **Numérateur (nombre de personnes)** | **0** | **108** | **167** | **414** | **167** | **390** | **[N/D]** |
 | *Dont allocation de maternité — Prestations familiales (CNSS, bénéf.)* | *0* | *108* | *167* | *414* | *167* | *390* | *[N/D]* |
-| Dénominateur (population de référence)<span class="footnote">Sources du dénominateur — 2019 : Estimation démographique : population totale INS/RDC (92 947 442) × taux brut de natalité DonnéesMondiales.com (42,5 pour 1 000) ; 2020 : Saisie manuelle - INS/RDC, canevas de collecte 2026 : nombre de naissances vivantes (2020), utilise comme approximation du nombre de femmes ayant accouche ; 2021 : Estimation démographique : population totale INS/RDC (99 148 932) × taux brut de natalité DonnéesMondiales.com (41,9 pour 1 000) ; 2022 : Estimation démographique : population totale INS/RDC (102 396 968) × taux brut de natalité DonnéesMondiales.com (41,6 pour 1 000) ; 2023 : Estimation démographique : population totale INS/RDC (105 789 731) × taux brut de natalité DonnéesMondiales.com (41,3 pour 1 000) ; 2024 : Estimation démographique : population totale INS/RDC (109 276 265) × taux brut de natalité DonnéesMondiales.com (40,9 pour 1 000).</span> | 3 950 266 | 719 335 | 4 154 340 | 4 259 714 | 4 369 116 | 4 469 399 | [N/D] |
+| Dénominateur (population de référence)<span class="footnote">Sources du dénominateur — 2019–2024 : estimation à partir de la population INS/RDC et du taux de natalité de DonnéesMondiales.com (source secondaire) ; 2025 : extrapolation du bulletin à partir des naissances estimées en 2019–2024 (population INS et taux de natalité de DonnéesMondiales.com).</span> | 3 950 266 | 4 050 778 | 4 154 340 | 4 259 714 | 4 369 116 | 4 469 399 | 4 581 141 |
 
 <p class="fig-caption"><strong>Figure C.3</strong> — Évolution de l'indicateur de couverture (%) et du numérateur (effectifs) — 2.3 Maternité (2019–2025)</p>
 
@@ -3522,11 +3578,11 @@ En 2025, le taux global repose sur les déclarations disponibles, hors CNSS. La 
 
 | | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 |---|---|---|---|---|---|---|---|
-| **Indicateur de couverture (%)** | **0,1** | **0,1** | **0,0** | **0,1** | **0,0** | **0,1** | **[N/D]** |
+| **Indicateur de couverture (%)** | **0,1** | **0,1** | **< 0,05** | **0,1** | **< 0,05** | **0,1** | **[N/D]** |
 | **Numérateur (nombre de personnes)** | **1 965** | **1 588** | **1 479** | **1 781** | **1 452** | **3 292** | **[N/D]** |
 | *Dont Rente ou allocation d'incapacité — Risques professionnels (CNSS, bénéf.)* | *1 082* | *1 020* | *955* | *1 053* | *1 020* | *2 853* | *[N/D]* |
 | *Dont Pension d'invalidité — Pension (CNSS, bénéf.)* | *883* | *568* | *524* | *728* | *432* | *439* | *[N/D]* |
-| Dénominateur (population de référence)<span class="footnote">Sources du dénominateur — 2019–2024 : Estimation BIT/OMS : population totale INS/RDC × 3 % (handicap grave) ; 2025 : Estimation BIT/OMS : population totale ONU WPP 2024 (112 832 473) × 3 % (handicap grave).</span> | 2 788 423 | 2 879 700 | 2 974 468 | 3 071 909 | 3 173 692 | 3 278 288 | 3 384 974 |
+| Dénominateur (population de référence)<span class="footnote">Sources du dénominateur — 2019–2024 : estimation BIT/OMS, 3 % de la population (INS/RDC) ; 2025 : 3 % de la population totale extrapolée par le bulletin à partir de la série INS 2019–2024.</span> | 2 788 423 | 2 879 700 | 2 974 468 | 3 071 909 | 3 173 692 | 3 278 288 | 3 386 139 |
 
 <p class="fig-caption"><strong>Figure C.4</strong> — Évolution de l'indicateur de couverture (%) et du numérateur (effectifs) — 2.4 Handicap / invalidité (2019–2025)</p>
 
@@ -3536,7 +3592,7 @@ En 2025, le taux global repose sur les déclarations disponibles, hors CNSS. La 
 
 <!-- AUTO_GENERE:ind_24_handicap:FIN -->
 
-**Invalidité et incapacité.** Le tableau 4.9 distingue la pension d’invalidité non professionnelle (ESS CNSS, régime 3, L6) de la rente ou allocation d’incapacité professionnelle (régime 2, L5). C.4 additionne les deux séries sans dédoublonnage individuel : en 2024, 439 + 2 853 = **3 292**. Le chapitre ne publie pas cette somme comme un total de personnes. Aucun zéro d’invalidité CNSSAP n’est établi en 2022 ; les deux bénéficiaires de réparation professionnelle déclarés en 2024 et en 2025 ne sont pas des pensionnés d’invalidité générale.
+**Invalidité et incapacité.** C.4 additionne les pensions d’invalidité non professionnelle et les prestations d’incapacité professionnelle de la CNSS, sans dédoublonnage individuel (tableau 4.9). Les **3 292** de 2024 ne sont donc pas nécessairement des personnes distinctes. Les prestations de réparation professionnelle de la CNSSAP ne sont pas des pensions d’invalidité générale ; une valeur manquante ne vaut pas zéro.
 
 ---
 
@@ -3561,7 +3617,7 @@ En 2025, le taux global repose sur les déclarations disponibles, hors CNSS. La 
 | *Dont Risques professionnels (CNSS, cotisants)* | *676 179* | *508 708* | *591 130* | *613 761* | *578 272* | *800 486* | *[N/D]* |
 | *↳ Rente ou allocation d'incapacité (bénéf.)* | *1 082* | *1 020* | *955* | *1 053* | *1 020* | *2 853* | *[N/D]* |
 | *↳ rentes de survivants (bénéf.)* | *1 476* | *1 608* | *1 845* | *1 781* | *1 608* | *1 107* | *[N/D]* |
-| Dénominateur (population de référence)<span class="footnote">Sources du dénominateur — 2019–2024 : Saisie manuelle — INS/RDC, canevas de collecte 2026 : population active 15 ans et plus, calculee = % INS x population totale INS.</span> | 50 191 619 | 51 642 619 | 53 143 828 | 54 679 981 | 56 280 137 | 57 916 420 | 39 847 328 |
+| Dénominateur (population de référence)<span class="footnote">Sources du dénominateur — 2019–2024 : INS/RDC, canevas de collecte 2026 (population active estimée) ; 2025 : extrapolation du bulletin à partir de la série INS 2019–2024.</span> | 50 191 619 | 51 642 619 | 53 143 828 | 54 679 981 | 56 280 137 | 57 916 420 | 59 598 566 |
 
 <p class="fig-caption"><strong>Figure C.5</strong> — Évolution de l'indicateur de couverture (%) et du numérateur (effectifs) — 2.5 AT/MP (2019–2025)</p>
 
@@ -3571,7 +3627,9 @@ En 2025, le taux global repose sur les déclarations disponibles, hors CNSS. La 
 
 <!-- AUTO_GENERE:ind_25_atmp:FIN -->
 
-**Composition du numérateur.** C.5 additionne les cotisants CNSS, les bénéficiaires d’incapacité et les rentes de survivants AT/MP ; ce n’est ni le nombre d’accidents ni le total des pensions de survivants du chapitre 4. En 2024, les 1 107 de la dernière ligne sont une estimation arrondie dans l’ESS CNSS (régime 2, L6 : 2 853 × 1 020 / 2 628), non un décompte observé. En 2025, le dénominateur est la force de travail de 15 ans et plus (estimation modélisée ILOSTAT) ; aucun numérateur C.5 n’est disponible.
+**Composition du numérateur.** C.5 additionne les cotisants CNSS, les bénéficiaires de prestations d’incapacité et les rentes de survivants AT/MP, et non les accidents. Les 1 107 rentes de survivants en 2024 sont estimées, non dénombrées (ESS CNSS ; voir le tableau 4.12 bis).
+
+**Estimation du dénominateur 2025.** L’INS n’ayant été sollicité que pour 2019–2024, le bulletin prolonge d’un an la série de population active estimée à partir du canevas INS. Le taux de croissance annuel moyen de 2019 à 2024 (2,90 %) est appliqué à l’effectif de 2024, avant arrondi à la personne. Il ne s’agit pas d’une observation INS pour 2025. Faute de numérateur AT/MP, le taux de couverture 2025 reste non disponible.
 
 ---
 
@@ -3616,7 +3674,7 @@ En 2025, le taux global repose sur les déclarations disponibles, hors CNSS. La 
 | *Dont Pension de retraite — Régime de base (CNSSAP, bénéf.)* | *[N/D]* | *814* | *780* | *1 329* | *6 238* | *10 485* | *[N/D]* |
 | *Dont Pension de retraite — Réforme du transfert (CNSSAP, bénéf.)* | *[N/A]* | *[N/A]* | *[N/A]* | *3 653* | *4 522* | *2 510* | *[N/D]* |
 | *Dont Pension de retraite contributive — SESOPA_R1 (SESOPA, bénéf.)* | *1 018* | *1 031* | *1 021* | *1 029* | *1 023* | *1 256* | *[N/D]* |
-| Dénominateur (population de référence)<span class="footnote">Sources du dénominateur — 2019–2024 : Saisie manuelle — INS/RDC, canevas de collecte 2026 : population 60 ans et plus, seuil unique retenu.</span> | 3 996 740 | 4 223 560 | 4 461 702 | 4 710 261 | 4 972 117 | 5 245 261 | [N/D] |
+| Dénominateur (population de référence)<span class="footnote">Sources du dénominateur — 2019–2024 : INS/RDC, canevas de collecte 2026 ; 2025 : extrapolation du bulletin à partir de la série INS 2019–2024.</span> | 3 996 740 | 4 223 560 | 4 461 702 | 4 710 261 | 4 972 117 | 5 245 261 | 5 538 337 |
 
 <p class="fig-caption"><strong>Figure C.7</strong> — Évolution de l'indicateur de couverture (%) et du numérateur (effectifs) — 2.7 Vieillesse (2019–2025)</p>
 
@@ -3626,7 +3684,7 @@ En 2025, le taux global repose sur les déclarations disponibles, hors CNSS. La 
 
 <!-- AUTO_GENERE:ind_27_vieillesse:FIN -->
 
-**Rapprochement avec le tableau 4.1.** Les sommes coïncident de 2019 à 2024. En 2019, les 845 retraités CNSSAP archivés dans le premier bulletin ne sont pas ajoutés à la série ESS. En 2025, le chapitre recense **14 451** pensions renseignées : 9 136 du régime de base CNSSAP, 4 038 du transfèrement (rubrique de basculement, régime 4, L5) et 1 277 du SESOPA. C.7 ne fournit en 2025 ni numérateur retenu ni dénominateur de 60 ans et plus ; aucun taux n’est imputé à partir du total partiel du chapitre.
+**Rapprochement avec le tableau 4.1.** Les effectifs concordent de 2019 à 2024 (voir C.10 pour la comparaison avec le premier bulletin). En 2025, les **14 451** pensions renseignées au tableau 4.1 constituent un total partiel. La population de 60 ans et plus est projetée, mais le numérateur de C.7 manque : le taux reste non disponible.
 
 ---
 
@@ -3646,13 +3704,13 @@ En 2025, le taux global repose sur les déclarations disponibles, hors CNSS. La 
 
 | | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 |---|---|---|---|---|---|---|---|
-| **Indicateur de couverture (%)** | **0,9** | **1,0** | **1,5** | **1,4** | **1,5** | **1,1** | **[N/D]** |
-| **Numérateur (nombre de personnes)**<span class="footnote">Le numérateur additionne les enfants bénéficiaires de prestations familiales, dont les allocations familiales CNSS déjà estimées à partir de 3,17 enfants par titulaire, et les enfants servis par les repas scolaires PAM (2021-2025). Faute d'identifiant individuel commun, cette somme ne déduplique pas un éventuel recoupement entre les deux interventions. En 2024, la valeur PAM retenue est 272 000 enfants, avec réserve : le tableau détaillé du rapport indique 194 636 enfants servis sur site. Le dénominateur est la population totale, moins les cotisants actifs dédupliqués, TRESOR inclus, et les bénéficiaires de pensions de vieillesse.</span> | **847 801** | **933 117** | **1 482 688** | **1 353 397** | **1 503 245** | **1 186 223** | **145 478** |
+| **Indicateur de couverture (%)** | **1,1** | **1,2** | **1,5** | **1,4** | **1,5** | **1,1** | **[N/D]** |
+| **Numérateur (nombre de personnes)**<span class="footnote">Un enfant peut être compté au titre des prestations familiales et des repas scolaires. Voir le tableau C.2 pour les allocations familiales et le tableau 4.8 pour le changement de périmètre des repas scolaires en 2025.</span> | **969 218** | **1 083 944** | **1 482 688** | **1 353 397** | **1 503 245** | **1 186 223** | **145 478** |
 | *Dont allocations familiales — Prestations familiales (CNSS, bénéf.)* | *847 801* | *933 077* | *1 256 585* | *1 129 861* | *1 256 585* | *911 125* | *[N/D]* |
 | *Dont Rente de survie pour l'orphelin — Régime de base (CNSSAP, bénéf.)* | *[N/D]* | *40* | *103* | *187* | *738* | *2 378* | *448* |
 | *Dont Rente de survie pour l'orphelin — Réforme du transfert (CNSSAP, bénéf.)* | *[N/A]* | *[N/A]* | *[N/A]* | *549* | *8 922* | *720* | *[N/D]* |
-| *Dont Repas scolaires PAM — PAM_R1 (PAM, bénéf.)* | *[N/D]* | *[N/D]* | *226 000* | *222 800* | *237 000* | *272 000* | *145 030* |
-| Dénominateur (population de référence)<span class="footnote">Dénominateur : population totale moins les cotisants actifs dédupliqués, TRESOR inclus, et les bénéficiaires de pensions de vieillesse.</span> | 90 779 121 | 93 815 115 | 96 888 535 | 100 107 080 | 103 530 092 | 106 686 336 | [N/D] |
+| *Dont Repas scolaires PAM — élèves servis sur site — PAM_R1 (PAM, bénéf.)* | *121 417* | *150 827* | *226 000* | *222 800* | *237 000* | *272 000* | *145 030* |
+| Dénominateur (population de référence)<span class="footnote">La population vulnérable est estimée à partir des séries des tableaux C.1, C.7 et C.9.</span> | 90 779 121 | 93 815 115 | 96 888 535 | 100 107 080 | 103 530 092 | 106 686 336 | [N/D] |
 
 <p class="fig-caption"><strong>Figure C.8</strong> — Évolution de l'indicateur de couverture (%) et du numérateur (effectifs) — 2.8 Vulnérables / assistance (2019–2025)</p>
 
@@ -3662,7 +3720,7 @@ En 2025, le taux global repose sur les déclarations disponibles, hors CNSS. La 
 
 <!-- AUTO_GENERE:ind_28_vulnerables:FIN -->
 
-**Repas scolaires : quelle série est utilisée ?** Les tableaux C.1 et C.8 reprennent l’ESS PAM (régime 1, L6). En 2021–2024, elle suit le récit des rapports annuels (226 000 ; 222 800 ; 237 000 ; 272 000), et non la seule ligne « élèves du primaire servis sur site » (209 878 ; 222 781 ; 180 796 ; 194 636). En 2025, les **145 030** sont au contraire la réalisation sur site ; le récit indique 145 000. Le tableau 4.8 distingue ces deux séries. Passer de 272 000 à 145 030 ne mesure pas une variation à prestation et territoire constants. Le numérateur complémentaire C.8 conserve 145 030 + 448 = **145 478** en 2025 ; faute de valeurs C.7 et C.9 à retrancher de la population totale, son taux reste [N/D].
+**Repas scolaires.** De 2021 à 2024, les tableaux C.1 et C.8 reprennent les effectifs du récit des rapports annuels du PAM ; en 2025, ils ne comptent que les élèves servis sur site (ESS PAM ; voir les deux séries au tableau 4.8). Le passage de 272 000 à **145 030** ne mesure donc pas une variation à périmètre constant. En 2025, le numérateur de C.8 est disponible, mais pas le taux : les numérateurs de C.7 et C.9 à retrancher de la population totale projetée manquent.
 
 ---
 
@@ -3688,7 +3746,7 @@ En 2025, le taux global repose sur les déclarations disponibles, hors CNSS. La 
 | *Dont Régime de base (CNSSAP, cotisants)* | *[N/D]* | *172 304* | *190 545* | *198 399* | *1 004 106* | *1 013 104* | *[N/D]* |
 | *Dont Branche des pensions  de retraite et de réversion (SESOPA, cotisants)* | *1 815* | *1 815* | *1 815* | *1 815* | *2 315* | *2 315* | *[N/D]* |
 | *Dont hypothèse Trésor — agents publics estimés hors CNSSAP, avant exclusion des régimes spéciaux* | *1 450 668* | *1 450 668* | *1 432 427* | *1 424 573* | *618 866* | *713 896* | *[N/D]* |
-| Dénominateur (population de référence)<span class="footnote">Sources du dénominateur — 2019–2024 : Saisie manuelle — INS/RDC, canevas de collecte 2026 : approximation calculee a partir des donnees INS : population active 15 ans et plus moins population 65 ans et plus.</span> | 47 589 090 | 48 858 909 | 50 169 360 | 51 505 675 | 52 894 866 | 54 310 304 | 57 506 566 |
+| Dénominateur (population de référence)<span class="footnote">Sources du dénominateur — 2019–2024 : INS/RDC, canevas de collecte 2026 (approximation : population active de 15 ans et plus moins les 65 ans et plus) ; 2025 : extrapolation du bulletin à partir de la série INS 2019–2024.</span> | 47 589 090 | 48 858 909 | 50 169 360 | 51 505 675 | 52 894 866 | 54 310 304 | 55 764 421 |
 
 <p class="fig-caption"><strong>Figure C.9</strong> — Évolution de l'indicateur de couverture (%) et du numérateur (effectifs) — 2.9 Cotisants actifs retraite (2019–2025)</p>
 
@@ -3698,25 +3756,27 @@ En 2025, le taux global repose sur les déclarations disponibles, hors CNSS. La 
 
 <!-- AUTO_GENERE:ind_29_cotisants:FIN -->
 
-**Cotisants déclarés et estimation.** De 2019 à 2024, la différence entre le numérateur C.9 et le total déclaré du tableau 4.3 est exactement la ligne « hypothèse Trésor » : en 2024, **1 815 905 déclarés + 713 896 estimés = 2 529 801**. Cette estimation n’exclut pas tous les régimes spéciaux. En 2025, le chapitre recense **1 472 744** cotisants déclarés (1 470 429 du régime de base CNSSAP et 2 315 du SESOPA) ; il n’existe pas de numérateur C.9 pour cette année. Les 262 419 du complémentaire en C.1 ne sont pas une déclaration de cotisants du transfèrement et ne s’ajoutent pas au total du tableau 4.3. En 2025, la population de référence de C.9 provient des Perspectives de la population mondiale de l’ONU (révision 2024, 15–64 ans).
+**Cotisants déclarés et estimation.** De 2019 à 2024, la différence entre le numérateur C.9 et le total déclaré du tableau 4.3 est exactement la ligne « hypothèse Trésor » : en 2024, **1 815 905 déclarés + 713 896 estimés = 2 529 801**. Cette estimation n’exclut pas tous les régimes spéciaux. En 2025, le chapitre recense **1 472 744** cotisants déclarés (1 470 429 du régime de base CNSSAP et 2 315 du SESOPA) ; il n’existe pas de numérateur C.9 pour cette année. Les 262 419 du complémentaire en C.1 ne sont pas une déclaration de cotisants du transfèrement et ne s’ajoutent pas au total du tableau 4.3. La projection 2025 prolonge l’approximation des effectifs de 15–64 ans utilisée en 2019–2024 ; elle ne constitue pas un décompte direct.
 
 ## C.10 — Réconciliation avec le premier bulletin (2019–2022)
+
+**Couverture globale en 2022.** Le [premier bulletin, tableau 23, notes 44 et 45](<../06_sources/bulletins_rdc/Bulletin Statistique RDC- premiere édition.pdf>) cite une estimation de l’OIT de **5,2 %**. Elle utilise notamment l’effectif de la fonction publique en 2020 pour estimer le nombre de cotisants de la CNSSAP. Le calcul national du présent bulletin (tableaux 5.3 et C.1) retient **2,2 %** pour 2022. Il s’agit de deux calculs pour la même année, non d’une évolution de la couverture.
 
 Le tableau ci-dessous rapproche les valeurs publiées dans le premier Bulletin statistique de la protection sociale en RDC et les valeurs des mêmes années recalculées selon les règles retenues dans la présente édition. Les valeurs sont arrondies à une décimale dans la colonne de recalcul. Une absence de comparabilité signifie que le concept, et non seulement la source, a changé.
 
 <p class="table-caption"><strong>Tableau C.10</strong> — Réconciliation des indicateurs avec le premier bulletin (2019–2022)</p>
 | Sous-indicateur | Premier bulletin : 2019 / 2020 / 2021 / 2022 | Méthode actuelle recalculée : 2019 / 2020 / 2021 / 2022 | Réconciliation et comparabilité |
 |---|---|---|---|
-| Enfants | 1,78 % / 1,90 % / 2,47 % / 2,15 % | 1,7 % / 1,9 % / 2,4 % / 2,1 % | Les deux éditions visent les moins de 18 ans et utilisent le facteur CNSS de 3,17. Les estimations de population diffèrent ; en 2022, C.2 inclut aussi 549 orphelins du transfèrement, absents du tableau 14 du premier bulletin. L’écart ne tient pas au seul arrondi. |
+| Enfants | 1,78 % / 1,90 % / 2,47 % / 2,15 % | 2,0 % / 2,2 % / 2,9 % / 2,5 % | Les deux éditions visent les moins de 18 ans et utilisent le facteur CNSS de 3,17. C.2 inclut les repas scolaires du PAM sur les quatre années et, en 2022, 549 orphelins du transfèrement absents du tableau 14 du premier bulletin. Les estimations de population diffèrent aussi : l’écart entre éditions ne mesure pas une évolution de la couverture. |
 | AT/MP | 2,14 % / 1,62 % / 1,76 % / 1,76 % | 1,4 % / 1,0 % / 1,1 % / 1,1 % | Le numérateur de 2022 reste 616 595 personnes. La rupture provient du dénominateur : la population active de l'ancien bulletin est remplacée par la force de travail de 15 ans et plus de la série actuelle. Comparabilité limitée. |
 | Vieillesse | 0,94 % / 0,93 % / 0,98 % / 1,03 % | 1,0 % / 1,0 % / 1,0 % / 1,1 % | Les deux éditions incluent la retraite anticipée CNSS. C.7 utilise la population de 60 ans et plus et inclut le SESOPA ainsi que le transfèrement renseigné en 2022 ; il ne reprend pas les 845 retraités CNSSAP archivés pour 2019. Comparabilité partielle. |
-| Invalidité / handicap | 0 % / 0 % / 0 % / 0 % | 0,1 % / 0,1 % / 0,0 % / 0,1 % | Le numérateur reste composé des pensions d'invalidité et des rentes d'incapacité. L'écart apparent résulte principalement du passage d'un affichage à zéro entier à un arrondi à une décimale. Comparabilité élevée. |
+| Invalidité / handicap | 0 % / 0 % / 0 % / 0 % | 0,1 % / 0,1 % / < 0,05 % / 0,1 % | Le numérateur reste composé des pensions d'invalidité et des rentes d'incapacité. Les zéros du premier bulletin sont reproduits à la précision de cette édition. |
 | Personnes vulnérables — assistance sociale | 0,94 % / 1,00 % / 1,31 % / 1,14 % | 0,9 % / 1,0 % / 1,5 % / 1,4 % | Le dénominateur actuel retire les cotisants actifs dédupliqués, TRESOR inclus, et les pensionnés de vieillesse. À partir de 2021, le numérateur ajoute les repas scolaires PAM ; il ne déduplique pas un éventuel recoupement avec les prestations familiales. Comparabilité limitée. |
-| Cotisants et couverture statutaire des actifs | 2,76 % / 2,25 % / 2,41 % / 2,42 % | 4,5 % / 4,4 % / 4,4 % / 4,3 % | L'ancien indicateur associait cotisants et bénéficiaires de prestations de long terme rapportés à la population active. L'indicateur actuel ne mesure que les cotisants actifs, rapportés à la population de 15 à 64 ans, avec une déduplication Q1 et l'hypothèse TRESOR. Non directement comparable. |
-| Maternité | Pas de série de couverture publiée selon le format actuel | 0,0 % / 0,0 % / 0,0 % / 0,0 % | Le numérateur actuel est limité aux bénéficiaires de l'allocation de maternité CNSS, à l'exclusion des indemnités journalières. Le dénominateur est constitué des naissances vivantes observées ou estimées. Nouvelle série. |
+| Cotisants et couverture statutaire des actifs | 2,76 % / 2,25 % / 2,41 % / 2,42 % | 4,5 % / 4,4 % / 4,4 % / 4,3 % | L’ancien indicateur rapportait les cotisants et les bénéficiaires de prestations de long terme à la population active. C.9 rapporte les seuls cotisants actifs, y compris les agents publics estimés hors CNSSAP, à la population de 15 à 64 ans. Les deux taux ne sont pas directement comparables. |
+| Maternité | Pas de série de couverture publiée selon le format actuel | 0,0 % / < 0,05 % / < 0,05 % / < 0,05 % | Le numérateur actuel est limité aux bénéficiaires de l'allocation de maternité CNSS, à l'exclusion des indemnités journalières. Le dénominateur est constitué des naissances vivantes estimées (annexe A.5). Nouvelle série. |
 | Chômage | Absence de régime constatée | N/A | Aucun régime d'assurance chômage n'est identifié dans les deux éditions. La présente édition affiche donc N/A plutôt qu'un taux nul. |
 
-*Source : premier Bulletin statistique de la protection sociale en RDC, tableaux 13 à 20, et recalculs de la présente édition à partir des ESS, des décisions d'inclusion et des dénominateurs documentés dans la présente annexe.*
+*Sources : premier Bulletin statistique de la protection sociale en RDC, tableaux 13 à 20 ; pour la présente édition, ESS annuelles et populations de référence des tableaux C.1 à C.9.*
 
 <!-- FIN FICHIER -->
 
@@ -3749,11 +3809,11 @@ La protection maternité de la CNSS comprend trois prestations distinctes : l'in
 | Bénéf. allocations prénatales (CNSS) | 0 | <span class="val" data-val-id="s43-t2-d10" data-val-status="à valider" data-val-file="04_annexes/annexe_F_tableaux_statistiques.md">162</span> | <span class="val" data-val-id="s43-t2-d11" data-val-status="à valider" data-val-file="04_annexes/annexe_F_tableaux_statistiques.md">184</span> | <span class="val" data-val-id="s43-t2-d12" data-val-status="à valider" data-val-file="04_annexes/annexe_F_tableaux_statistiques.md">532</span> | <span class="val" data-val-id="s43-t2-d17b" data-val-status="à valider" data-val-file="04_annexes/annexe_F_tableaux_statistiques.md">531</span> | <span class="val" data-val-id="s43-t2-d18b" data-val-status="à valider" data-val-file="04_annexes/annexe_F_tableaux_statistiques.md">365</span> | [N/D] |
 | Bénéf. maternité — régimes spéciaux | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
 
-*Source : ESS OIT — CNSS (2019–2024), feuille « Régime 1 ». En 2019, les zéros reproduisent l’ESS ; le premier Bulletin indique « non applicable » pour l’indemnité journalière et l’allocation de maternité. Les trois lignes correspondent à des prestations, non à des groupes de personnes nécessairement distincts. Régimes spéciaux : données non disponibles.*
+*Source : ESS OIT — CNSS (2019–2024), branche des prestations familiales. Une même personne peut recevoir plusieurs prestations : les trois effectifs CNSS ne s’additionnent pas. Pour 2019, le tableau reprend les zéros de l’ESS ; le premier Bulletin indique « non applicable » pour l’indemnité journalière et l’allocation de maternité. Les données des régimes spéciaux sont indisponibles.*
 
 Les indemnités journalières de maternité restent présentées ici comme données institutionnelles, mais elles sont exclues des indicateurs ODD 1.3.1 afin d'éviter de compter comme personnes couvertes par une prestation des bénéficiaires ponctuels déjà compris dans les cotisants actifs.
 
-> **Note méthodologique — faiblesse des chiffres de maternité CNSS :** Les effectifs de bénéficiaires déclarés sont faibles au regard de la population féminine cotisante observée dans les ESS. Les données disponibles ne permettent pas d'en établir la cause. Elles peuvent notamment refléter un recours limité aux prestations, une déclaration incomplète ou un décalage dans l'enregistrement des demandes. Ces hypothèses doivent être vérifiées auprès de la CNSS.
+> **Lecture :** La CNSS déclare peu de bénéficiaires de prestations de maternité en espèces au regard du nombre de cotisantes. L’ESS ne permet pas d’en déterminer la cause ni d’en déduire le recours aux soins obstétricaux.
 
 ### Protection contre les accidents du travail et maladies professionnelles <span class="valid-badge nv" title="Non validé — processus de validation non déclenché">non validé</span>
 
@@ -3768,7 +3828,7 @@ En cas d’accident du travail ou de maladie professionnelle (AT/MP), la CNSS di
 | Frais de réadaptation fonctionnelle (CNSS) | [N/D] | [N/D] | [N/D] | <span class="val" data-val-id="s43-t3-d2022" data-val-status="à valider" data-val-file="04_annexes/annexe_F_tableaux_statistiques.md">677</span> | [N/D] | [N/D]<sup>3</sup> | [N/D] |
 | Minimum mensuel payé déclaré — rente ou allocation d’incapacité AT/MP (CDF) | <span class="val" data-val-id="s43-t3-d17" data-val-status="à valider" data-val-file="04_annexes/annexe_F_tableaux_statistiques.md">180 000</span> | <span class="val" data-val-id="s43-t3-d18" data-val-status="à valider" data-val-file="04_annexes/annexe_F_tableaux_statistiques.md">220 000</span> | <span class="val" data-val-id="s43-t3-d19" data-val-status="à valider" data-val-file="04_annexes/annexe_F_tableaux_statistiques.md">320 000</span> | <span class="val" data-val-id="s43-t3-d20" data-val-status="à valider" data-val-file="04_annexes/annexe_F_tableaux_statistiques.md">320 000</span> | <span class="val" data-val-id="sf-t2-min23" data-val-status="à valider" data-val-file="04_annexes/annexe_F_tableaux_statistiques.md">180 000</span> | <span class="val" data-val-id="sf-t2-min24" data-val-status="à valider" data-val-file="04_annexes/annexe_F_tableaux_statistiques.md">320 000</span> | [N/D] |
 
-³ *ESS CNSS, feuille « Régime 2 » : L5 renseigne les bénéficiaires de la rente ou allocation d’incapacité ; Q5, le minimum payé. En 2024, le classeur corrigé renseigne ces deux cellules, mais pas l’effectif des bénéficiaires de la réadaptation (L9).*
+³ *Source : ESS CNSS 2024, branche des risques professionnels. L’effectif des bénéficiaires de la réadaptation n’est pas renseigné : il ne s’agit pas d’un zéro. Pour l’incapacité, l’ESS renseigne à la fois le nombre de bénéficiaires et le minimum payé.*
 
 ### Adéquation des indemnités — Rentes/allocations incapacité AT/MP <span class="valid-badge nv" title="Non validé — processus de validation non déclenché">non validé</span>
 

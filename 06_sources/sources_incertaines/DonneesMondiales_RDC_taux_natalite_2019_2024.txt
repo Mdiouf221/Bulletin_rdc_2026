@@ -25,6 +25,7 @@ de natalité / 1 000. Les populations totales INS/RDC sont celles du canevas de 
 | Année | Population totale INS/RDC | Taux | Naissances vivantes estimées |
 |---|---:|---:|---:|
 | 2019 | 92 947 442 | 42,5 pour 1 000 | 3 950 266 |
+| 2020 | 95 989 998 | 42,2 pour 1 000 | 4 050 778 |
 | 2021 | 99 148 932 | 41,9 pour 1 000 | 4 154 340 |
 | 2022 | 102 396 968 | 41,6 pour 1 000 | 4 259 714 |
 | 2023 | 105 789 731 | 41,3 pour 1 000 | 4 369 116 |
@@ -34,6 +35,4 @@ Réserve méthodologique
 -----------------------
 La page ne précise pas, dans le contenu consulté, la source primaire ou la méthode de sa série.
 Les valeurs sont donc intégrées comme estimations démographiques à confirmer, non comme des
-observations administratives. La valeur INS de 2020 (719 335 naissances vivantes enregistrées)
-est conservée comme observation distincte ; elle n'est pas remplacée par l'estimation
-démographique de 4 050 778.
+observations administratives. La même méthode est retenue pour toutes les années renseignées.

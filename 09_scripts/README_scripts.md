@@ -436,7 +436,7 @@ Boutons disponibles dans la barre d'en-tête :
 - **✏️ Modifier le texte** — cliquez sur une rubrique du sommaire de gauche, puis sur **Modifier le texte**. L’éditeur ouvre le fichier correspondant. La liste **Rubrique du sommaire** reprend les mêmes titres dans le même ordre et permet de changer de passage. Un titre sans texte public modifiable reste visible et un message l’indique à l’ouverture. Les notes internes et les annotations sont préservées ; les tableaux et les blocs `AUTO_GENERE` restent en lecture seule.
   Dans un passage modifiable, sélectionnez un mot ou une expression, puis cliquez sur **Gras** (ou utilisez `Ctrl+B` / `⌘B`). Répétez le geste pour retirer le gras. Cliquez sur **Enregistrer** pour conserver la mise en forme.
   Une ancienne modification manuelle limitée à une sous-section n’empêche pas d’ouvrir et de modifier le texte situé avant ou après celle-ci.
-  Après **Enregistrer**, la prévisualisation attend que le bulletin soit reconstruit avant de se recharger. Il n’est pas nécessaire d’appuyer sur `F5`.
+  Après **Enregistrer**, la prévisualisation attend que le bulletin soit reconstruit avant de se recharger. Il n’est pas nécessaire d’appuyer sur `F5`. Les passages modifiés s’affichent comme le reste du bulletin, sans mention ni surlignage.
 - **📊 Tableau de bord** — ouvre le tableau de bord interactif des régimes (ESS)
 - **📤 Exporter HTML** — génère un fichier HTML autonome pour relecture hors ligne et l'ouvre dans un nouvel onglet
 - **🖨️ Export PDF** — ouvre la boîte d'impression du navigateur pour enregistrer le rendu courant en PDF
@@ -500,6 +500,7 @@ python 09_scripts/exporter.py --open      # générer et ouvrir automatiquement
 
 - Le pipeline Word conserve le traitement actuel (texte, annotations `source-ref`, styles, TOF, tableaux).
 - En mode `linked`/`embedded`, les images PNG des annexes **B et C** sont remplacées par un **copier-coller COM Excel → Word** (`ChartObject.Copy()` + `PasteSpecial` OLE), sans screenshot ni `CopyPicture`.
+- Largeurs nominales du collage : **453 pt hors tableau, 186 pt en cellule**, réduites si nécessaire à l’espace disponible, proportions conservées. Pour contrôler les cadres enregistrés sans ouvrir Word ni actualiser les liens : `.\09_scripts\mesurer_cadres_word.ps1 -DocxPath <copie.docx> -VerifierPlafonds`. Ce contrôle porte sur les dimensions, pas sur la validité des liaisons.
 - Les classeurs sources sont lus **en lecture seule** :
   - `10_output/annexe_B_graphiques_par_institution.xlsx`
   - `10_output/annexe_C_graphiques_par_indicateur.xlsx`
@@ -508,6 +509,7 @@ python 09_scripts/exporter.py --open      # générer et ouvrir automatiquement
 - Avant tout export Word, le bulletin est assemblé et le HTML source est régénéré. `--reuse-html` permet de déroger explicitement à cette règle pour réutiliser le HTML daté du jour ; il échoue si ce fichier n'existe pas.
 - `linked` est le mode par défaut : Word pointe vers les graphiques des classeurs Excel des annexes B et C. Conserver ces classeurs à leur emplacement ; après modification et enregistrement dans Excel, actualiser les liaisons dans Word. Choisir `embedded` pour diffuser une copie autonome. Si Word/Excel COM ou un graphique attendu est indisponible, le mode par défaut échoue au lieu de produire silencieusement un PNG.
 - `auto` : tente `embedded` si COM Word/Excel est disponible ; sinon fallback explicite en `png`.
+- En mode `linked`, Word colle les graphiques natifs de l’introduction et des annexes par lots. La largeur est plafonnée à 15,98 cm hors tableau et à 6,56 cm en cellule, sans dépasser l’espace disponible. Pour contrôler le DOCX enregistré, utiliser `mesurer_cadres_word.ps1 -DocxPath <fichier.docx> -VerifierPlafonds`.
 - `embedded`/`linked` explicites : en cas d'actifs manquants ou incompatibles, l'export échoue avec erreur explicite (pas de DOCX final partiellement collé).
 
 Le fichier HTML produit est **autonome** : CSS intégrée, aucune connexion réseau requise, partageable par email, clé USB ou OneDrive. Il contient la table des matières, les indicateurs de statut, un bouton d'impression, et les règles CSS A4.

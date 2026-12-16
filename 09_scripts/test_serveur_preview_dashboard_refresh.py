@@ -345,17 +345,14 @@ class TextEditorHelperTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             serveur_preview._restore_readonly_tables(altered, tables)
 
-    def test_manual_edit_markers_render_a_highlight_wrapper(self):
+    def test_manual_edit_uses_normal_preview_formatting(self):
         source = (
             serveur_preview.MANUAL_EDIT_START
             + "\nTexte édité.\n"
             + serveur_preview.MANUAL_EDIT_END
         )
 
-        rendered = serveur_preview._render_manual_edit_markers(source)
-
-        self.assertIn('<div class="manual-edit" markdown="1">', rendered)
-        self.assertIn("</div>", rendered)
+        self.assertEqual(serveur_preview.preprocess_md(source).strip(), "Texte édité.")
 
     def test_build_update_preserves_notes_tables_and_following_content(self):
         source_text = (
@@ -504,7 +501,7 @@ class TextEditorHelperTests(unittest.TestCase):
                         preview_html = response.read().decode("utf-8")
                     self.assertIn("Texte modifié.", html.unescape(preview_html))
                     self.assertNotIn("Texte initial.", preview_html)
-                    self.assertIn('<div class="manual-edit">', preview_html)
+                    self.assertNotIn('class="manual-edit"', preview_html)
                     self.assertIn("<table>", preview_html)
                     self.assertIn("Valeur protégée", preview_html)
                 finally:

@@ -20,7 +20,7 @@ révisé  2026-06-08
 5. Chapitre 3  Cartographie institutionnelle de la protection sociale (sections 3.1–3.2)
 6. Chapitre 4  Protection sociale face aux risques de vie — couverture, prestations et financement (sections 4.1–4.7)
 7. Chapitre 5  Positionnement au regard des indicateurs ODD (sections 5.1–5.2)
-8. Chapitre 6  Qualité, disponibilité et perspectives (sections 6.1–6.4) *(structure initiale)*
+8. Chapitre 6  Qualité, disponibilité des données et perspectives (sections 6.1–6.4) *(rédigé)*
 9. Conclusion générale et recommandations *(à rédiger)*
 10. Annexes
 
@@ -82,7 +82,7 @@ Voir 03_chapitres/chapitre_4/00_plan_chapitre_4.md
 Voir 03_chapitres/chapitre_5/00_plan_chapitre_5.md
 -->
 
-## Chapitre 6  Qualité, disponibilité et perspectives
+## Chapitre 6  Qualité, disponibilité des données et perspectives
 
 <!-- NOTE_INTERNE
 Voir 03_chapitres/chapitre_6/00_plan_chapitre_6.md

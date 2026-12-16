@@ -682,6 +682,20 @@ def _insert_excel_charts(docx_path: str, *, paste_mode: str):
     if not os.path.isfile(EXCEL_CHART_LINK_SCRIPT):
         raise FileNotFoundError(f"Script de liaison Word/Excel introuvable : {EXCEL_CHART_LINK_SCRIPT}")
 
+    if marker_count != len(manifest["charts"]):
+        raise RuntimeError("Nombre de graphiques incohérent dans le manifeste.")
+    # Word peut interrompre son serveur COM après de nombreux collages natifs.
+    # Le document de travail n'est publié qu'après la réussite de tous les lots.
+    charts = manifest["charts"]
+    batch_size = 12 if paste_mode == "linked" else marker_count
+    for start in range(0, marker_count, batch_size):
+        _insert_excel_chart_batch(docx_path, paste_mode, {
+            **manifest, "charts": charts[start:start + batch_size],
+        })
+
+
+def _insert_excel_chart_batch(docx_path: str, paste_mode: str, manifest: dict):
+    marker_count = len(manifest["charts"])
     manifest_tmp = _build_temp_artifact_path("tmp_export_word_excel_manifest", ".json")
     with open(manifest_tmp, "w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)

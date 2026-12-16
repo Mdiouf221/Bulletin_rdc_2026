@@ -251,6 +251,7 @@ def preprocess_md(md_text: str) -> str:
     - Ne fabrique pas de marqueur pour les sections sans texte
     - Supprime les blocs NOTE_INTERNE (<!-- NOTE_INTERNE ... -->)
     """
+    md_text = md_text.replace(MANUAL_EDIT_START, "").replace(MANUAL_EDIT_END, "")
     # 1. Supprimer les blocs NOTE_INTERNE
     md_text = re.sub(r'<!--\s*NOTE_INTERNE.*?-->', '', md_text, flags=re.DOTALL)
     md_text = re.sub(
@@ -598,13 +599,6 @@ def _text_edit_sources(only_file=None):
                 "tables": tables,
             }
     return sources
-
-
-def _render_manual_edit_markers(md_text: str) -> str:
-    return md_text.replace(
-        MANUAL_EDIT_START,
-        '<div class="manual-edit" markdown="1">',
-    ).replace(MANUAL_EDIT_END, "</div>")
 
 
 class _VisualTextSourceParser(HTMLParser):
@@ -1178,7 +1172,7 @@ def build_html(preview_path=None) -> str:
         md_text = assembled.read_text(encoding="utf-8")
 
     status_map = {}
-    md_preview = preprocess_md(_render_manual_edit_markers(md_text))
+    md_preview = preprocess_md(md_text)
     md = markdown.Markdown(
         extensions=[
             "tables",

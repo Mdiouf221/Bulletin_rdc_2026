@@ -13,6 +13,34 @@
   }
  },
  "sources": [
+  {
+   "id": "PAM-RAPPORT-ANNUEL-RDC-2019",
+   "titre": "Democratic Republic of the Congo — Annual Country Report 2019",
+   "organisation": "Programme alimentaire mondial (PAM)",
+   "annee": 2019,
+   "niveau_fiabilite": 1,
+   "url_source": "https://executiveboard.wfp.org/document_download/WFP-0000113901",
+   "fichier_pdf": "06_sources/officielles_web/WFP_RDC_rapport_annuel_2019.pdf",
+   "fichier_metadata": "06_sources/officielles_web/WFP_RDC_rapport_annuel_2019_metadata.txt",
+   "fichier_texte_extrait": "06_sources/officielles_web/_texte/WFP_RDC_rapport_annuel_2019.txt",
+   "statut_verification": "vérifié",
+   "note": "Récit p. 3 ; élèves servis sur site p. 29.",
+   "sections_citantes": ["03_chapitres/chapitre_4/4.4_enfants_familles.md"]
+  },
+  {
+   "id": "PAM-RAPPORT-ANNUEL-RDC-2020",
+   "titre": "Democratic Republic of the Congo — Annual Country Report 2020",
+   "organisation": "Programme alimentaire mondial (PAM)",
+   "annee": 2020,
+   "niveau_fiabilite": 1,
+   "url_source": "https://executiveboard.wfp.org/document_download/WFP-0000125414",
+   "fichier_pdf": "06_sources/officielles_web/WFP_RDC_rapport_annuel_2020.pdf",
+   "fichier_metadata": "06_sources/officielles_web/WFP_RDC_rapport_annuel_2020_metadata.txt",
+   "fichier_texte_extrait": "06_sources/officielles_web/_texte/WFP_RDC_rapport_annuel_2020.txt",
+   "statut_verification": "vérifié",
+   "note": "Récit p. 3 ; élèves servis sur site et rations à emporter p. 35, sans somme des modalités.",
+   "sections_citantes": ["03_chapitres/chapitre_4/4.4_enfants_familles.md"]
+  },
   {"id":"RDC-Code-travail-015-2002","titre":"Loi n° 015/2002 du 16 octobre 2002 portant Code du travail","organisation":"RDC, Journal officiel","annee":2002,"niveau_fiabilite":2,"url_source":"https://annuairetravail.gouv.cd/admin/pdf_storage/code-du-travail-2002_694dd6b8c1741.pdf","fichier_pdf":"06_sources/officielles_web/RDC_Code_travail_2002.pdf","fichier_metadata":"06_sources/officielles_web/RDC_Code_travail_2002.txt","fichier_texte_extrait":"06_sources/officielles_web/_texte/RDC_Code_travail_2002.txt","statut_pdf":"présent","statut_texte":"converti","statut_verification":"vérifié","note":"Texte initial non consolidé ; lire avec la loi n° 16/010.","sections_citantes":[]},
   {"id":"RDC-Code-travail-16-010","titre":"Loi n° 16/010 du 15 juillet 2016 modifiant et complétant la loi n° 015-2002 portant Code du travail","organisation":"RDC, Journal officiel","annee":2016,"niveau_fiabilite":2,"url_source":"https://annuairetravail.gouv.cd/admin/pdf_storage/loi-n-16-010-du-juillet-2016-modifiant-et-compl-tant-la-loi-n-015-2002-portant-code-de-travail_6957fa9c4a5b2.pdf","fichier_pdf":"06_sources/officielles_web/RDC_Modification_code_travail_2016.pdf","fichier_metadata":"06_sources/officielles_web/RDC_Modification_code_travail_2016.txt","fichier_texte_extrait":"06_sources/officielles_web/_texte/RDC_Modification_code_travail_2016.txt","statut_pdf":"présent","statut_texte":"converti","statut_verification":"vérifié","note":"Art. 129 remplacé ; art. 130 non remplacé par cette loi.","sections_citantes":[]},
   {"id":"RDC-Securite-sociale-16-009","titre":"Loi n° 16/009 du 15 juillet 2016 fixant les règles relatives au régime général de la sécurité sociale","organisation":"RDC, Journal officiel","annee":2016,"niveau_fiabilite":2,"url_source":"https://annuairetravail.gouv.cd/admin/pdf_storage/loi-sur-la-cnss_694bfeb47b1cd.pdf","fichier_pdf":"06_sources/officielles_web/RDC_Regime_general_securite_sociale_2016.pdf","fichier_metadata":"06_sources/officielles_web/RDC_Regime_general_securite_sociale_2016.txt","fichier_texte_extrait":"06_sources/officielles_web/_texte/RDC_Regime_general_securite_sociale_2016.txt","statut_pdf":"présent","statut_texte":"converti","statut_verification":"vérifié","note":"Reproduction au Journal officiel du 5 avril 2019. Coordination monétaire de la maternité non explicitée dans les trois lois examinées.","sections_citantes":[]},
@@ -1653,6 +1681,28 @@
    "sections_citantes": [
     "04_annexes/annexe_C_detail_indicateurs.md"
    ]
+  },
+  {
+   "id": "ONU-OIT-ODD131-COMPARAISON-2026",
+   "titre": "Base mondiale des ODD — Population couverte par au moins une prestation (SI_COV_BENFTS)",
+   "organisation": "OIT via la Division de statistique des Nations Unies",
+   "niveau_fiabilite": 1,
+   "url_source": "https://unstats.un.org/SDGAPI/v1/sdg/Series/Data?seriesCode=SI_COV_BENFTS&areaCode=24&areaCode=508&areaCode=202&areaCode=1&pageSize=500",
+   "fichier_json": "06_sources/officielles_web/ONU_OIT_ODD131_comparaison_2026.json",
+   "fichier_metadata": "06_sources/officielles_web/_texte/ONU_OIT_ODD131_comparaison_2026.txt",
+   "date_consultation": "2026-11-20",
+   "sections_citantes": ["03_chapitres/chapitre_5/00_plan_chapitre_5.md"]
+  },
+  {
+   "id": "MINEDUC-ANNUAIRE-2023-2024",
+   "titre": "Annuaire statistique de l’enseignement préscolaire, primaire et secondaire 2023–2024",
+   "organisation": "Ministère de l’Éducation nationale et Nouvelle Citoyenneté, DIGE",
+   "annee": 2026,
+   "fichier_pdf": "06_sources/institutions/MINEDUC_Annuaire_statistique_2023-2024.pdf",
+   "fichier_metadata": "06_sources/institutions/MINEDUC_Annuaire_statistique_2023-2024_metadata.txt",
+   "fichier_texte_extrait": "06_sources/institutions/_texte/MINEDUC_Annuaire_statistique_2023-2024.txt",
+   "note": "Source primaire institutionnelle. Tableau 29, p. 57 : inscrits dans le primaire public, non bénéficiaires vérifiés de la gratuité.",
+   "sections_citantes": ["03_chapitres/chapitre_2/2_2_programmes_hors_perimetre.md"]
   },
   {
    "id": "PAM-RAPPORT-ANNUEL-RDC-2025",

@@ -1563,12 +1563,9 @@ def build_section_content(
     label = _institution_caption_label(institution)
     section_no, table_no, figure_no = _locate_section_no_and_counters(md_text, institution)
     family_beneficiaries_footnote = (
-        '<span class="footnote">Pour les allocations familiales de la CNSS, le nombre '
-        "d'enfants bénéficiaires est estimé en multipliant par 3,17 le nombre de titulaires "
-        "de prestations familiales communiqué par la CNSS. Ce facteur correspond au nombre "
-        "moyen d'enfants de moins de 20 ans par foyer en RDC en 2013, d'après UN HH Size and "
-        "Composition 2019. Il s'agit donc d'une estimation et non d'un décompte administratif "
-        "direct d'enfants.</span>"
+        '<span class="footnote">La CNSS déclare les titulaires d’allocations familiales. '
+        "Le nombre d’enfants bénéficiaires est estimé sur la base de 3,17 enfants de moins "
+        "de 20 ans par foyer (RDC, 2013 ; ONU, Household Size and Composition, 2019).</span>"
         if institution == "CNSS" else ""
     )
 
@@ -1583,27 +1580,24 @@ def build_section_content(
     sex_md = build_sex_charts_markdown(sex_chart_files, institution)
     detail_md = build_detailed_data_markdown(regimes, regime_meta, institution)
     tresor_detail_footnote = (
-        '\n<span class="footnote">Les valeurs de la colonne « Cotisants actifs estimés '
-        '(hypothèse) » représentent, par hypothèse, la part des agents publics rémunérés '
-        'hors CNSSAP. Elles sont calculées par différence entre le total public de référence '
-        'et les cotisants CNSSAP, afin d’éviter leur double compte : '
+        '\n<span class="footnote">Les cotisants hors CNSSAP sont estimés en retranchant '
+        'les cotisants CNSSAP d’un total de référence : '
         '<a href="/files/06_sources/officielles_web/_texte/OIT_ILOSTAT_RDC_salaries_secteur_public_2020_metadata.txt" '
         'title="Source : OIT, ILOSTAT — salariés du secteur public en RDC, observation 2020" '
         'class="source-ref" data-val-id="sB7-p1-d1" data-val-status="à valider" '
         'data-val-file="04_annexes/annexe_B_fiches_institutionnelles.md">1 622 972</a> '
-        'pour 2019 à 2023 (observation ILOSTAT 2020 reprise faute de série annuelle homogène), '
+        'salariés du secteur public (ILOSTAT, 2020) pour 2019 à 2023, soit '
         '<a href="/files/06_sources/ESS/ESS_TRESOR/_texte/EST_TRESOR_2023_metadata.txt" '
         'title="Source : ESS TRESOR 2023 — hypothèse de calcul documentée" '
         'class="source-ref" data-val-id="sB7-p1-d2" data-val-status="à valider" '
         'data-val-file="04_annexes/annexe_B_fiches_institutionnelles.md">618 866</a> '
-        'pour le résiduel 2023, et '
+        'cotisants estimés hors CNSSAP en 2023. En 2024, la référence est de '
         '<a href="/files/06_sources/sources_incertaines/Radio_Okapi_fonction_publique_chiffres_2026.txt" '
         'title="Source : Radio Okapi (2026), citant « La Fonction publique en chiffres » — à confirmer par le rapport primaire" '
         'class="source-ref" data-val-id="sB7-p1-d3" data-val-status="à valider" '
         'data-val-file="04_annexes/annexe_B_fiches_institutionnelles.md">1 727 000</a> '
-        'pour le total 2024 des agents rémunérés, d’après Radio Okapi citant « La Fonction '
-        'publique en chiffres ». Cette série n’est pas un décompte administratif direct ; '
-        'les périmètres ILOSTAT et administratifs ne sont pas encore démontrés comparables.</span>\n'
+        'agents rémunérés (Radio Okapi, citant « La Fonction publique en chiffres »). '
+        'La comparabilité des deux populations de référence n’est pas établie.</span>\n'
         if institution == "TRESOR" else ""
     )
     contributors_term = (
@@ -1626,18 +1620,18 @@ def build_section_content(
     )
     if institution == "CNSSAP":
         settings_note += (
-            '<span class="footnote">En 2022, les 34,40 milliards de CDF de charges sont répétés '
-            "sur deux lignes et incluent déjà 14,00 milliards de gestion. En revanche, les recettes "
-            "sont distinctes : 52,40 + 9,80 = 62,20 milliards. En 2025, les quatre rubriques "
-            "totalisent 833,06 milliards de recettes techniques et 140,00 milliards de charges "
-            "techniques, non de pensions versées. Source : inventaires ESS, colonnes AG à AI ; "
+            '<span class="footnote">En 2022, compter une seule fois les 34,40 milliards de CDF '
+            "de charges, qui incluent 14,00 milliards de frais de gestion. Les recettes s’additionnent : "
+            "52,40 et 9,80 milliards de CDF, soit 62,20 milliards. En 2025, les 833,06 milliards de CDF "
+            "de recettes et les 140,00 milliards de CDF de charges sont des montants techniques ; "
+            "les charges ne mesurent pas les pensions versées. Sources : inventaires ESS CNSSAP ; "
             "Annuaire statistique CNSSAP 2025, « Charges » et « Revenus ».</span>\n"
         )
         settings_note += (
-            '<span class="footnote">En 2025, les 9 136 et 4 038 bénéficiaires de la base et du '
-            "basculement correspondent aux retraités. Le tiret dans l’inventaire des risques professionnels "
-            "n’annule pas les deux réparations renseignées dans la feuille de prestations. Les quotients "
-            "de dépenses par effectif ne sont pas des pensions individuelles.</span>\n"
+            '<span class="footnote">Selon l’ESS CNSSAP 2025, les 9 136 bénéficiaires du régime de base '
+            "et les 4 038 du basculement sont des retraités. Pour les risques professionnels, le tiret "
+            "ne signifie pas zéro : deux réparations sont déclarées. La dépense par bénéficiaire "
+            "n’est pas une pension individuelle.</span>\n"
         )
 
     if section_no:

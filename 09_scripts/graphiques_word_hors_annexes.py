@@ -107,8 +107,15 @@ def _write_panel(book, panel, rows, header):
     category_range = [sheet, 1, 0, n, 0]
     for col in range(1, len(labels)):
         series_col = 3 if panel == "2" and col == 1 else col
-        chart.add_series({"name": [sheet, 0, col], "categories": category_range,
-                          "values": [sheet, 1, series_col, n, series_col]})
+        serie = {"name": [sheet, 0, col], "categories": category_range,
+                 "values": [sheet, 1, series_col, n, series_col]}
+        palettes = {"1": ("#1a3a6b", "#006D77", "#2e5fa3"),
+                    "2": ("#1a3a6b", "#006D77"),
+                    "5a": ("#006D77", "#dee2e6"), "5b": ("#006D77", "#dee2e6"),
+                    "6": ("#1a3a6b", "#006D77", "#2e5fa3")}
+        if panel in palettes:
+            serie["line" if panel == "1" else "fill"] = {"color": palettes[panel][col-1]}
+        chart.add_series(serie)
     if panel == "2":
         chart.set_x_axis({"name": unit, "num_format": "#,##0;#,##0"})
         chart.set_y_axis({"label_position": "low"})

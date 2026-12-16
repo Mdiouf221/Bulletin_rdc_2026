@@ -49,7 +49,7 @@ BLEU_FONCE = "#1a3a6b"
 BLEU_MOYEN = "#2e5fa3"
 BLEU_CLAIR = "#7da8d4"
 OR = "#c8a951"
-OR_CLAIR = "#e8d08a"
+BLEU_PETROLE = "#006D77"
 GRIS = "#6c757d"
 GRIS_CLAIR = "#dee2e6"
 ROUGE = "#c0392b"
@@ -106,7 +106,7 @@ def fig1(dpi):
     ax.fill_between(annees, total,  color=BLEU_FONCE, alpha=0.20, label="Population urbaine")
     ax.plot(annees, total, color=BLEU_FONCE, linewidth=2.2, marker="o",
             markersize=4, label="Population totale")
-    ax.plot(annees, urban, color=OR,         linewidth=1.6, linestyle="--",
+    ax.plot(annees, urban, color=BLEU_PETROLE, linewidth=1.6, linestyle="--",
             marker="s", markersize=3, label="Population urbaine (ligne)")
     ax.plot(annees, rural, color=BLEU_MOYEN, linewidth=1.6, linestyle=":",
             marker="^", markersize=3, label="Population rurale (ligne)")
@@ -161,7 +161,7 @@ def fig2(dpi):
     # -- Zones des grands groupes --
     ax.axhspan(-0.5,  2.5, alpha=0.10, color=BLEU_CLAIR, zorder=0)   # 0-14 ans
     ax.axhspan( 2.5, 12.5, alpha=0.05, color=BLEU_MOYEN, zorder=0)   # 15-64 ans
-    ax.axhspan(12.5, 16.5, alpha=0.10, color=OR_CLAIR,   zorder=0)   # 65+ ans
+    ax.axhspan(12.5, 16.5, alpha=0.07, color=BLEU_PETROLE, zorder=0)   # 65+ ans
 
     for yline in [2.5, 12.5]:
         ax.axhline(yline, color=GRIS_CLAIR, linewidth=0.9, linestyle="--", zorder=1)
@@ -169,7 +169,7 @@ def fig2(dpi):
     # -- Barres horizontales --
     ax.barh(y, [-v for v in h_pct], color=BLEU_FONCE, alpha=0.88,
             label="Hommes", height=0.72, zorder=2)
-    ax.barh(y,  f_pct,              color=OR,         alpha=0.88,
+    ax.barh(y,  f_pct,              color=BLEU_PETROLE, alpha=0.88,
             label="Femmes",  height=0.72, zorder=2)
 
     # -- Axe Y : etiquettes des tranches --
@@ -384,8 +384,6 @@ def fig5(dpi):
     informel  = [96.0, 95.7, 97.8]
     formel    = [100 - v for v in informel]
 
-    couleurs_cat = [BLEU_FONCE, BLEU_MOYEN, OR]
-
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 5.0))
 
     # ---- PANNEAU 1 : Taux d'activite (LFPR) ----
@@ -393,7 +391,7 @@ def fig5(dpi):
     w = 0.45
 
     b_act = ax1.bar(x, lfpr,    width=w, label="Population active",
-                    color=couleurs_cat, edgecolor="white", linewidth=0.8)
+                    color=BLEU_PETROLE, edgecolor="white", linewidth=0.8)
     b_ina = ax1.bar(x, inactifs, width=w, bottom=lfpr,
                     label="Population inactive (15+)",
                     color=[GRIS_CLAIR]*3, edgecolor="white", linewidth=0.8,
@@ -416,7 +414,7 @@ def fig5(dpi):
     ax1.set_title("Taux d'activite (15+) par sexe, RDC\n(population active / population 15+)",
                   **FONT_TITRE)
 
-    patch_act = mpatches.Patch(facecolor=BLEU_FONCE, label="Actifs (travaillent ou cherchent emploi)",
+    patch_act = mpatches.Patch(facecolor=BLEU_PETROLE, label="Actifs (travaillent ou cherchent emploi)",
                                 edgecolor="white")
     patch_ina = mpatches.Patch(facecolor=GRIS_CLAIR, label="Inactifs (15+)",
                                 edgecolor=GRIS, alpha=0.75)
@@ -434,7 +432,7 @@ def fig5(dpi):
 
     # ---- PANNEAU 2 : Taux d'emploi informel ----
     b_inf = ax2.bar(x, informel, width=w, label="Emploi informel (%)",
-                    color=couleurs_cat, edgecolor="white", linewidth=0.8)
+                    color=BLEU_PETROLE, edgecolor="white", linewidth=0.8)
     b_for = ax2.bar(x, formel,   width=w, bottom=informel,
                     label="Emploi formel (%)",
                     color=[GRIS_CLAIR]*3, edgecolor="white", linewidth=0.8,
@@ -457,7 +455,7 @@ def fig5(dpi):
     ax2.set_title("Taux d'emploi informel par sexe, RDC\n(parmi les actifs occupe\u0301s)",
                   **FONT_TITRE)
 
-    patch_inf = mpatches.Patch(facecolor=BLEU_FONCE, label="Emploi informel",
+    patch_inf = mpatches.Patch(facecolor=BLEU_PETROLE, label="Emploi informel",
                                 edgecolor="white")
     patch_for = mpatches.Patch(facecolor=GRIS_CLAIR, label="Emploi formel",
                                 edgecolor=GRIS, alpha=0.75)
@@ -502,7 +500,7 @@ def fig6(dpi):
     fig, ax = plt.subplots(figsize=(8, 4.5))
 
     c_total  = BLEU_FONCE
-    c_femmes = OR
+    c_femmes = BLEU_PETROLE
     c_hommes = BLEU_MOYEN
 
     b1 = ax.bar(x - w,   val_total,  width=w, label="Ensemble",

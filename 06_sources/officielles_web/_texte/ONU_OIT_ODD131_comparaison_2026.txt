@@ -1,0 +1,8 @@
+Source : Organisation internationale du Travail, via la base mondiale des indicateurs ODD de l’ONU.
+URL : https://unstats.un.org/SDGAPI/v1/sdg/Series/Data?seriesCode=SI_COV_BENFTS&areaCode=24&areaCode=508&areaCode=202&areaCode=1&pageSize=500
+Consultation : 20 novembre 2026. Niveau 1 : organisation internationale officielle.
+Série SI_COV_BENFTS : proportion de la population couverte par au moins une prestation de protection sociale (%).
+Sélection : dernière observation disponible par territoire, Sex=BOTHSEX, Reporting Type=G, Units=PERCENT.
+Angola (24) : 8,7 % en 2022 ; Mozambique (508) : 6,0 % en 2022. Source : ILO - Social Security Inquiry Database.
+Afrique subsaharienne (202) : 15,4 % en 2023 ; monde (1) : 52,4 % en 2023. Source : ILO modelled estimates 2024.
+La date du modèle n’est pas l’année d’observation. Le taux RDC provient séparément du tableau C.1 du bulletin.

@@ -72,7 +72,7 @@ sections:
       - "03_chapitres/chapitre_5/00_plan_chapitre_5.md"
 
   - id: "chapitre_6_qualite"
-    title: "Chapitre 6  Qualité, disponibilité et perspectives"
+    title: "Chapitre 6  Qualité, disponibilité des données et perspectives"
     files:
       - "03_chapitres/chapitre_6/00_plan_chapitre_6.md"
 

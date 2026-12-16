@@ -40,6 +40,7 @@ Toute source utilisée pour un chiffre, une définition, une institution, un ind
 | Indicateurs ODD 1.3.1 | Nations Unies / OIT | À préciser | Cadre des indicateurs de couverture effective | à compléter |
 | Base SSI / World Social Protection Database | OIT | À préciser | Cadre statistique et comparabilité internationale | à compléter |
 | ILOSTAT — salariés du secteur public en RDC | OIT | 2020 | Population de référence contextuelle pour la section 4.3 et le tableau 4.3 | disponible |
+| Base mondiale des ODD, série SI_COV_BENFTS | ONU / OIT | 2022–2023 | Derniers taux de couverture disponibles pour les comparaisons du tableau 5.3 | [extraction officielle](../06_sources/officielles_web/ONU_OIT_ODD131_comparaison_2026.json) |
 | Normes internationales du travail pertinentes | OIT | À préciser | Cadre normatif général | à compléter |
 
 ## Sources démographiques et économiques
@@ -59,6 +60,8 @@ Toute source utilisée pour un chiffre, une définition, une institution, un ind
 - Organisation mondiale de la Santé (OMS), Bureau régional de l’Afrique. [RDC : l’OMS appuie la continuité des services de santé à l’Est](https://www.afro.who.int/node/21661), 24 juin 2025.
 
 ## Notes de citation
+
+Source statistique scolaire : Ministère de l’Éducation nationale et Nouvelle Citoyenneté, DIGE. *Annuaire statistique de l’enseignement préscolaire, primaire et secondaire 2023–2024*. Kinshasa, juin 2026, tableau 29, p. 57.
 
 - Les sources précises doivent être documentées au niveau des tableaux, figures ou indicateurs concernés.
 - Les chiffres ne doivent pas être introduits dans le texte sans source identifiable.

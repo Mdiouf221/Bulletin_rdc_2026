@@ -12,6 +12,10 @@ Ce dossier regroupe les fichiers ESS (tableaux statistiques standardisés) issus
 
 ## Fichiers disponibles
 
+### ESS_MEPST/ — Gratuité du primaire public
+- 2019–2022 : estimations du premier bulletin (tableau 10, note 22), issues des projections de l’EPST.
+- `ESS MEPST 2024.xlsm` : classeur reconstitué pour le bulletin à partir de l’annuaire MINEDUC 2023–2024 (tableau 29, p. 57), et non questionnaire transmis par le ministère. Les 19 704 829 inscrits dans le primaire public servent d’approximation des bénéficiaires de la gratuité. Ne pas reporter cet effectif sur 2023 ni le compter dans l’ODD 1.3.1.
+
 ### ESS_CNSS/ (2019–2022)
 - `ESS CNSS 2019.xlsm`
 - `ESS CNSS 2020.xlsm`

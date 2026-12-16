@@ -1,4 +1,4 @@
-# Annexe B — Fiches institutionnelles détaillées
+﻿# Annexe B — Fiches institutionnelles détaillées
 
 <!-- NOTE_INTERNE
 Objectif de l'annexe :
@@ -110,7 +110,7 @@ La CNSS administre le régime général de sécurité sociale. Son champ légal 
 | Allocations familiales : titulaires | 267 445 | 294 346 | 396 399 | 356 423 | 396 399 | 287 421 | [N/D] |
 | Allocations familiales : enfants estimés | 847 801 | 933 077 | 1 256 585 | 1 129 861 | 1 256 585 | 911 125 | [N/D] |
 
-*Sources : ESS CNSS 2019–2024, inventaire X6:X8 (mêmes cotisants, comptés une fois), régime 3, L5:L7 et L10 (pensions), régime 2, L5, L6 et L8 (AT/MP), régime 1, formule L7 (titulaires × 3,17, arrondi à l’enfant). En 2024, les 1 107 rentes de survivants AT/MP sont une estimation du classeur, pas un décompte de décès. En 2019, le premier Bulletin (tableau 3) classe 1 766 bénéficiaires de frais funéraires en AT/MP ; l’ESS les inscrit en action sanitaire et sociale. Ils ne sont pas ajoutés à la branche AT/MP.*
+*Sources : ESS CNSS 2019–2024 ; premier Bulletin, tableau 3. Les cotisants communs aux branches sont comptés une seule fois. En 2024, les 1 107 rentes de survivants AT/MP sont une estimation, non un décompte de décès. En 2019, les 1 766 bénéficiaires de frais funéraires sont classés en action sanitaire et sociale selon l’ESS, et non en AT/MP comme dans le premier Bulletin.*
 
 Les « bénéficiaires » du tableau détaillé des prestations familiales incluent d’autres prestations que les seules allocations familiales. De même, la ligne « Pension » n’est pas un décompte de retraités ordinaires. Pour les finances, les dépenses et recettes communes aux trois premières branches en 2019–2022 ne se comptent qu’une fois. L’inclusion de l’action sanitaire et sociale dans ces dépenses n’est pas établie. En 2023 et 2024, les recettes distinctes des trois branches totalisent respectivement 1 754,6 et 1 886,7 milliards de CDF ; l’échelle monétaire n’est pas précisée dans les inventaires CNSS (voir tableau 4.16).
 
@@ -146,7 +146,7 @@ Les « bénéficiaires » du tableau détaillé des prestations familiales inclu
 
 ### Données détaillées (par régime et année)
 
-<p class="table-caption"><strong>Tableau B.1.5</strong> — Données détaillées par régime et année, CNSS (2019–2025)<span class="footnote">Pour les allocations familiales de la CNSS, le nombre d'enfants bénéficiaires est estimé en multipliant par 3,17 le nombre de titulaires de prestations familiales communiqué par la CNSS. Ce facteur correspond au nombre moyen d'enfants de moins de 20 ans par foyer en RDC en 2013, d'après UN HH Size and Composition 2019. Il s'agit donc d'une estimation et non d'un décompte administratif direct d'enfants.</span></p>
+<p class="table-caption"><strong>Tableau B.1.5</strong> — Données détaillées par régime et année, CNSS (2019–2025)<span class="footnote">La CNSS déclare les titulaires d’allocations familiales. Le nombre d’enfants bénéficiaires est estimé sur la base de 3,17 enfants de moins de 20 ans par foyer (RDC, 2013 ; ONU, Household Size and Composition, 2019).</span></p>
 
 | Régime | Année | Cotisants totaux | Bénéficiaires totaux | Dépenses totales (Mds CDF) | Recettes totales (Mds CDF) | Dép. moy./bénéf. (k CDF) | Rec. moy./cotisant (k CDF) |
 |---|---|---|---|---|---|---|---|
@@ -244,7 +244,7 @@ La CNSSAP a pour mission de coordonner et d'administrer les prestations de sécu
 | Pension d’invalidité générale | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
 | Réparation au titre des risques professionnels (prestation distincte) | [N/A] | [N/A] | [N/A] | [N/A] | [N/D] | 2 | 2 |
 
-*Sources : ESS CNSSAP 2020–2025, inventaire X6:Z6 (base), feuilles de prestations L5:L7 ; premier Bulletin, tableaux 5 et 6 (ventilations arrondies 2020–2022 et 70 réversions en 2019). Le premier Bulletin documente aussi 172 204 cotisants et 845 retraités en 2019, hors série ESS. En 2023–2024, les champs hommes/femmes nuls ne ventilent pas les cotisants ; en 2025, leurs valeurs décimales ne reconstituent pas le total.*
+*Sources : ESS CNSSAP 2020–2025 ; premier Bulletin, tableaux 5 et 6. Pour 2019, les 172 204 cotisants, 845 retraités et 70 réversions proviennent du premier Bulletin, non de l’ESS. La répartition par sexe est arrondie en 2020–2022, indisponible en 2023–2024 et incohérente avec le total en 2025.*
 
 Le tableau distingue les cotisants du régime de base des retraités relevant du basculement.
 
@@ -267,7 +267,7 @@ Les effectifs de survie sont des déclarations non dédoublonnées. En 2025, 448
 
 ### Aperçu graphique (tous régimes, toutes années)
 
-<p class="fig-caption"><strong>Figure B.2.1</strong> — Évolution des cotisants, bénéficiaires, dépenses et recettes par rubrique représentée, CNSSAP (2019–2025)</p>
+<p class="fig-caption"><strong>Figure B.2.1</strong> — Évolution des cotisants, bénéficiaires, dépenses et recettes (tous régimes), CNSSAP (2019–2025)</p>
 
 <table style="width:100%; border-collapse:collapse;">
 <tr><td style="width:50%; padding:4px;"><img src="/files/04_annexes/illustrations/annexe_B_CNSSAP_cotisants.png" style="width:100%; height:auto;"></td><td style="width:50%; padding:4px;"><img src="/files/04_annexes/illustrations/annexe_B_CNSSAP_beneficiaires.png" style="width:100%; height:auto;"></td></tr>
@@ -316,8 +316,8 @@ Les effectifs de survie sont des déclarations non dédoublonnées. En 2025, 448
 <!-- NOTE_INTERNE
 Les règles enregistrées dans le formulaire institutionnel (Q1, Q1b, Q2 et Q4) sont appliquées aux visuels. Les données détaillées restent présentées par régime, sans déduplication.
 -->
-<span class="footnote">En 2022, les 34,40 milliards de CDF de charges sont répétés sur deux lignes et incluent déjà 14,00 milliards de gestion. En revanche, les recettes sont distinctes : 52,40 + 9,80 = 62,20 milliards. En 2025, les quatre rubriques totalisent 833,06 milliards de recettes techniques et 140,00 milliards de charges techniques, non de pensions versées. Source : inventaires ESS, colonnes AG à AI ; Annuaire statistique CNSSAP 2025, « Charges » et « Revenus ».</span>
-<span class="footnote">En 2025, les 9 136 et 4 038 bénéficiaires de la base et du basculement correspondent aux retraités. Le tiret dans l’inventaire des risques professionnels n’annule pas les deux réparations renseignées dans la feuille de prestations. Les quotients de dépenses par effectif ne sont pas des pensions individuelles.</span>
+<span class="footnote">En 2022, compter une seule fois les 34,40 milliards de CDF de charges, qui incluent 14,00 milliards de frais de gestion. Les recettes s’additionnent : 52,40 et 9,80 milliards de CDF, soit 62,20 milliards. En 2025, les 833,06 milliards de CDF de recettes et les 140,00 milliards de CDF de charges sont des montants techniques ; les charges ne mesurent pas les pensions versées. Sources : inventaires ESS CNSSAP ; Annuaire statistique CNSSAP 2025, « Charges » et « Revenus ».</span>
+<span class="footnote">Selon l’ESS CNSSAP 2025, les 9 136 bénéficiaires du régime de base et les 4 038 du basculement sont des retraités. Pour les risques professionnels, le tiret ne signifie pas zéro : deux réparations sont déclarées. La dépense par bénéficiaire n’est pas une pension individuelle.</span>
 <!-- NOTE_INTERNE
 Visuels et tableaux générés automatiquement, sans navigateur, via `py 09_scripts/generer_annexe_b_visuels.py`.
 -->
@@ -374,7 +374,7 @@ Le FSS est l'instrument public chargé de collecter les cotisations, de gérer l
 | Population de référence (agglomération de Kinshasa) | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | ≈17 000 000² | [N/D] | Référence démographique ONU, non donnée FSS |
 | Cotisants actifs | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | Aucun effectif ni encaissement annuel établi par sous-régime |
 
-*Le fichier ESS FSS 2022 est disponible, mais ses champs quantitatifs ne renseignent pas de série exploitable. Les valeurs 2023–2025 ci-dessus proviennent d'un fichier institutionnel distinct transmis lors de l'atelier de validation ; elles ne sont pas issues de l'ESS et ne doivent pas être intégrées aux agrégats ESS sans validation méthodologique complémentaire.*
+*Source : données du FSS transmises à l’atelier de validation (2023–2025), distinctes de l’ESS 2022, qui ne renseigne pas ces indicateurs. Les périodes et les provinces couvertes varient selon l’année. Ces chiffres ne s’ajoutent pas aux agrégats ESS sans vérification de leur comparabilité.*
 
 ### Données de prise en charge transmises par le FSS lors de l'atelier
 
@@ -385,9 +385,9 @@ Le FSS est l'instrument public chargé de collecter les cotisations, de gérer l
 | Kobota Ofele (non contributif) | 2024 | Kinshasa ; Kongo-Central (août–décembre) ; Kasaï-Oriental (décembre) | 700 098 | 251 178 | 951 276 | 71 779 182 064,28 |
 | Kobota Ofele (non contributif) | 2025 | Kinshasa, Kongo-Central et Kasaï-Oriental | 1 986 066 | 531 015 | 2 517 081 | 116 036 430 002,37 |
 
-¹ *Le total additionne les femmes enceintes et les nouveau-nés pris en charge. Il ne constitue pas nécessairement un nombre de personnes uniques. Source : fichier institutionnel FSS transmis lors de l'atelier de validation, distinct de l'ESS.*
+¹ *Le FSS additionne les femmes enceintes et les nouveau-nés pris en charge, sans garantir un décompte de personnes distinctes.*
 
-² *Référence démographique externe, et non donnée de couverture du FSS : environ 17 millions d'habitants dans l'agglomération de Kinshasa en 2024 selon les World Urbanization Prospects de l'ONU. Cette valeur ne doit pas être interprétée comme le nombre de bénéficiaires ou de personnes effectivement couvertes.*
+² *Les quelque 17 millions d’habitants de l’agglomération de Kinshasa en 2024 constituent un repère démographique, non un effectif couvert par le FSS (ONU, World Urbanization Prospects).*
 
 <!-- AUTO_GENERE:FSS:DEBUT -->
 
@@ -494,7 +494,7 @@ La MESP est la seule mutuelle obligatoire et statutaire en RDC. Elle est une soc
 | Contributeurs (titulaires enseignants) | 50 256 | 54 383 | 60 745 | 80 041 | 87 019 | 96 538 | 112 608 |
 | Bénéficiaires / personnes couvertes déclarées | 122 547 | 130 961 | 141 826 | 164 877 | 176 471 | 196 574 | 217 171 |
 
-*Source : ESS MESP 2019–2025, régime 1, I5 et L5. Dès 2019, le total des personnes protégées inclut les titulaires et les membres de leur famille ; ce n’est ni un effectif à ajouter aux titulaires ni un nombre de consultations. Les effectifs antérieurs à février 2025 ne prouvent pas un prélèvement généralisé.*
+*Source : ESS MESP 2019–2025. Les personnes protégées comprennent les titulaires et leur famille : ne pas y ajouter les titulaires. Il ne s’agit pas d’un nombre de consultations. Avant février 2025, ces effectifs ne prouvent pas que les cotisations étaient prélevées auprès de tous les titulaires.*
 
 <!-- AUTO_GENERE:MESP:DEBUT -->
 
@@ -610,7 +610,7 @@ La SESOPA gère le régime de protection sociale des parlementaires nationaux.
 | Pension de réversion | 396 | 605 | 636 | 652 | 682 | 674 | 671 |
 | Vieillesse et réversion : somme des déclarations | 1 414 | 1 636 | 1 657 | 1 681 | 1 705 | 1 930 | 1 948 |
 
-*Sources : ESS SESOPA 2019–2025, inventaire X6 et régime 1, L5 et L7 ; synthèse SESOPA de l’Assemblée nationale, p. 1. Le périmètre documenté est celui de l’Assemblée nationale, pas des deux chambres réunies. L’effectif des pensionnés non cotisants n’est pas renseigné.*
+*Sources : ESS SESOPA 2019–2025 ; synthèse SESOPA de l’Assemblée nationale, p. 1. Les effectifs concernent l’Assemblée nationale, non les deux chambres réunies. Le nombre de pensionnés non cotisants n’est pas renseigné.*
 
 Une transmission SESOPA couvrant janvier–juillet 2026 est conservée dans la base ESS à titre documentaire. Comme le bulletin couvre la période 2019–2025, ses valeurs ne sont pas intégrées aux tableaux ni aux graphiques ; elles pourront être mentionnées dans le texte lors d'une actualisation ultérieure, sous réserve de leur périmètre temporel partiel.
 
@@ -748,7 +748,7 @@ Le résidu est calculé **avant** exclusion des régimes spéciaux. La valeur de
 | Pensions de retraite octroyé de la fonction publique | 2024 | 713 896 | — | — | — | — | — |
 | Pensions de retraite octroyé de la fonction publique | 2025 | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
 
-<span class="footnote">Les valeurs de la colonne « Cotisants actifs estimés (hypothèse) » représentent, par hypothèse, la part des agents publics rémunérés hors CNSSAP. Elles sont calculées par différence entre le total public de référence et les cotisants CNSSAP, afin d’éviter leur double compte : <a href="/files/06_sources/officielles_web/_texte/OIT_ILOSTAT_RDC_salaries_secteur_public_2020_metadata.txt" title="Source : OIT, ILOSTAT — salariés du secteur public en RDC, observation 2020" class="source-ref" data-val-id="sB7-p1-d1" data-val-status="à valider" data-val-file="04_annexes/annexe_B_fiches_institutionnelles.md">1 622 972</a> pour 2019 à 2023 (observation ILOSTAT 2020 reprise faute de série annuelle homogène), <a href="/files/06_sources/ESS/ESS_TRESOR/_texte/EST_TRESOR_2023_metadata.txt" title="Source : ESS TRESOR 2023 — hypothèse de calcul documentée" class="source-ref" data-val-id="sB7-p1-d2" data-val-status="à valider" data-val-file="04_annexes/annexe_B_fiches_institutionnelles.md">618 866</a> pour le résiduel 2023, et <a href="/files/06_sources/sources_incertaines/Radio_Okapi_fonction_publique_chiffres_2026.txt" title="Source : Radio Okapi (2026), citant « La Fonction publique en chiffres » — à confirmer par le rapport primaire" class="source-ref" data-val-id="sB7-p1-d3" data-val-status="à valider" data-val-file="04_annexes/annexe_B_fiches_institutionnelles.md">1 727 000</a> pour le total 2024 des agents rémunérés, d’après Radio Okapi citant « La Fonction publique en chiffres ». Cette série n’est pas un décompte administratif direct ; les périmètres ILOSTAT et administratifs ne sont pas encore démontrés comparables.</span>
+<span class="footnote">Les cotisants hors CNSSAP sont estimés en retranchant les cotisants CNSSAP d’un total de référence : <a href="/files/06_sources/officielles_web/_texte/OIT_ILOSTAT_RDC_salaries_secteur_public_2020_metadata.txt" title="Source : OIT, ILOSTAT — salariés du secteur public en RDC, observation 2020" class="source-ref" data-val-id="sB7-p1-d1" data-val-status="à valider" data-val-file="04_annexes/annexe_B_fiches_institutionnelles.md">1 622 972</a> salariés du secteur public (ILOSTAT, 2020) pour 2019 à 2023, soit <a href="/files/06_sources/ESS/ESS_TRESOR/_texte/EST_TRESOR_2023_metadata.txt" title="Source : ESS TRESOR 2023 — hypothèse de calcul documentée" class="source-ref" data-val-id="sB7-p1-d2" data-val-status="à valider" data-val-file="04_annexes/annexe_B_fiches_institutionnelles.md">618 866</a> cotisants estimés hors CNSSAP en 2023. En 2024, la référence est de <a href="/files/06_sources/sources_incertaines/Radio_Okapi_fonction_publique_chiffres_2026.txt" title="Source : Radio Okapi (2026), citant « La Fonction publique en chiffres » — à confirmer par le rapport primaire" class="source-ref" data-val-id="sB7-p1-d3" data-val-status="à valider" data-val-file="04_annexes/annexe_B_fiches_institutionnelles.md">1 727 000</a> agents rémunérés (Radio Okapi, citant « La Fonction publique en chiffres »). La comparabilité des deux populations de référence n’est pas établie.</span>
 
 *Source : base consolidée des ESS OIT/BIT.*
 <!-- NOTE_INTERNE
@@ -872,7 +872,7 @@ Visuels et tableaux générés automatiquement, sans navigateur, via `py 09_scri
 
 # B.9 Ministère de l'Enseignement Primaire, Secondaire et Technique (MEPST)
 
-La protection sociale scolaire du MEPST et les élèves servis par le programme de repas scolaires du PAM (tableau 4.8) sont deux séries distinctes ; elles ne s’additionnent pas.
+Pour la gratuité du primaire public (tableau 3.7), les effectifs de 2019 à 2022 proviennent des projections du ministère de l’EPST. Pour 2024, le bulletin utilise les élèves inscrits dans le primaire public en 2023–2024 comme estimation des bénéficiaires (annuaire MINEDUC, tableau 29, p. 57). Ces élèves ne sont pas comptés au titre de la gratuité dans l’ODD 1.3.1 et ne s’ajoutent pas aux enfants servis par le programme de repas scolaires du PAM (tableau 4.8).
 
 <!-- AUTO_GENERE:MEPST:DEBUT -->
 
@@ -907,11 +907,13 @@ La protection sociale scolaire du MEPST et les élèves servis par le programme 
 
 | Régime | Année | Cotisants totaux | Bénéficiaires totaux | Dépenses totales (Mds CDF) | Recettes totales (Mds CDF) | Dép. moy./bénéf. (k CDF) | Rec. moy./cotisant (k CDF) |
 |---|---|---|---|---|---|---|---|
-| Protection sociale scolaire | 2019 | — | 16 668 703 | — | — | — | — |
+| Protection sociale scolaire | 2019 | — | 15 105 337 | — | — | — | — |
 | Protection sociale scolaire | 2020 | — | 16 668 703 | — | — | — | — |
 | Protection sociale scolaire | 2021 | — | 17 941 415 | — | — | — | — |
 | Protection sociale scolaire | 2022 | — | 18 386 994 | — | — | — | — |
-| Protection sociale scolaire | 2023–2025 | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
+| Protection sociale scolaire | 2023 | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
+| Protection sociale scolaire | 2024 | — | 19 704 829 | — | — | — | — |
+| Protection sociale scolaire | 2025 | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] | [N/D] |
 
 *Source : base consolidée des ESS OIT/BIT.*
 <!-- NOTE_INTERNE

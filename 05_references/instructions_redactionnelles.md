@@ -61,6 +61,12 @@ Le bulletin doit adopter un style institutionnel, clair, analytique et prudent. 
 
 ## Conventions visuelles — Figures et tableaux
 
+### Que garder dans une note publiée ?
+
+Indiquer la source au plus près du résultat : organisme, série ou enquête, année. Une même série de chiffres présentée dans une phrase n’appelle qu’une référence commune. Sous un tableau, garder la précision sans laquelle on lirait mal les chiffres : unité, population exclue du total, absence de dédoublonnage, rupture de série ou caractère provisoire. Ne pas répéter le titre ni la légende.
+
+Renvoyer le détail d’une méthode réutilisée à l’annexe A et la décomposition d’un indicateur ODD à l’annexe C. Consigner les écarts entre fichiers, cellules à rapprocher et demandes de confirmation dans le [document de suivi des points à arbitrer](../00_pilotage/relecture_integrale_points_a_arbitrer.md), hors publication. Ne pas y reléguer la conséquence d’un doute qui change l’interprétation du chiffre publié.
+
 ### Figures
 
 Les figures (graphiques, cartes, schémas) sont insérées avec la légende immédiatement avant l'image, en utilisant `<p class="fig-caption">` :

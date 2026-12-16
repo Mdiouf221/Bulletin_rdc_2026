@@ -70,7 +70,7 @@ Dans les sorties ODD, `0` signifie une valeur explicitement observée égale à 
 | **Référence mondiale 2023** | 36,4 % |
 | **Référence mondiale 2020** | 44,9 % |
 | **Unité** | % des femmes ayant accouché |
-| **Note** | En RDC, les indemnités journalières de maternité déclarées dans les ESS sont conservées comme données institutionnelles, mais exclues des indicateurs ODD pour éviter le double comptage avec les cotisants actifs. Le numérateur retient les bénéficiaires de l'allocation de maternité CNSS. Le dénominateur applique une règle stable : naissances vivantes observées lorsqu'elles sont disponibles ; à défaut, estimation démographique documentée à partir du taux brut de natalité et de la population de la même année. |
+| **Note** | En RDC, les indemnités journalières de maternité déclarées dans les ESS sont conservées comme données institutionnelles, mais exclues des indicateurs ODD pour éviter le double comptage avec les cotisants actifs. Le numérateur retient les bénéficiaires de l'allocation de maternité CNSS. Le dénominateur historique est de source mixte : population INS/RDC × taux brut de natalité de DonnéesMondiales.com / 1 000. En 2025, projeter les naissances ainsi estimées selon la règle de la section 6.3, sans reconduire le taux de natalité. |
 
 ### 2.4 Personnes en situation de handicap grave — Prestations d'invalidité
 
@@ -137,11 +137,11 @@ Dans les sorties ODD, `0` signifie une valeur explicitement observée égale à 
 | Élément | Définition |
 |---------|-----------|
 | **Numérateur** | Nombre de personnes cotisant activement à un régime de retraite contributif |
-| **Dénominateur** | Population en âge de travailler de 15 à 64 ans |
+| **Dénominateur** | Population résidente de 15 à 64 ans inclus, en emploi ou non (tranche du tableau de bord). |
 | **Source OIT recommandée** | ESS — feuilles retraite (cotisants actifs) ; population âgée de 15 à 64 ans |
 | **Référence** | Variable selon pays |
 | **Unité** | % de la population âgée de 15 à 64 ans |
-| **Note** | Indicateur complémentaire mesurant la couverture contributive, distinct de la couverture effective par prestations. Le dénominateur de 15 à 64 ans est retenu uniformément pour toutes les années de la série. |
+| **Note** | Indicateur complémentaire, distinct de la couverture effective par prestations. La tranche de référence est la même pour toutes les années. Pour 2019–2024, le tableau de bord utilise une approximation (population active de 15 ans et plus moins population de 65 ans et plus), et non un décompte direct des résidents de 15 à 64 ans. |
 
 ---
 
@@ -312,29 +312,32 @@ Calculer les indicateurs ODD 1.3.1 à partir des données ESS RDC (Option B ou C
 ```
 Pour chaque sous-indicateur ODD 1.3.1 :
   1. Identifier le numérateur dans les ESS disponibles (CNSS, CNSSAP, MINAS, ESS consolidé 2023)
-  2. Identifier le dénominateur approprié (ONU WPP, ILOSTAT, INS RDC)
+  2. Retenir la population de référence et la méthode nationale de la section 6.3
   3. Vérifier l'absence de double comptage entre régimes
   4. Documenter le niveau de fiabilité (robuste / estimé / absent)
   5. Comparer avec la valeur du tableau de bord OIT et expliquer tout écart > 1 point
 ```
 
-### 6.3 Sources recommandées par dénominateur
+### 6.3 Dénominateurs retenus pour le calcul national
 
-| Dénominateur | Source | Référence |
-|-------------|--------|-----------|
-| Population totale | ONU WPP 2024 RDC | `06_sources/officielles_web/_texte/ONU_WPP_2024_RDC_population.txt` |
-| Population 0–17 ans | INS/RDC, canevas de collecte 2026 (A3) | Idem |
-| Population au-delà âge légal retraite | ONU WPP 2024 | Idem |
-| Force de travail / population active | ILOSTAT Modelled Estimates | `EAP_DWAP_SEX_AGE_RT_A` (population 15+, tous indicateurs sauf AT/MP) |
-| Population en emploi (AT/MP) | ILOSTAT (population active × (1 - taux chômage)) | Calculée à partir de `EAP_DWAP_SEX_AGE_RT_A` et `UNE_DEUI_RT_A` |
-| Naissances vivantes | INS RDC (ou ONU WPP) | À confirmer |
-| Population handicapée grave | Estimation OMS (15 % pop. générale, dont ~3–4 % grave) | À documenter |
+Pour C.1, C.2, C.3, C.5, C.7 et C.9, projeter séparément l’effectif 2024 au TCAM de la série 2019–2024 du bulletin : `D2025 = arrondi(D2024 × (D2024 / D2019)^(1/5))`. Ne pas substituer une observation WPP ou ILOSTAT à cette projection.
+
+| Indicateur | Série d’effectifs prolongée |
+|---|---|
+| C.1 | Population totale INS/RDC |
+| C.2 | Population totale × proportion de 0–17 ans du canevas INS |
+| C.3 | Naissances vivantes estimées, de source mixte (voir 2.3 et DM-026) |
+| C.5 | Population active de 15 ans et plus estimée à partir du canevas INS |
+| C.7 | Population INS de 60 ans et plus |
+| C.9 | Approximation de la population de 15–64 ans décrite en 2.9 |
+
+C.4 vaut 3 % du dénominateur C.1. Pour C.8, retrancher de la population C.1 les **numérateurs** C.7 et C.9 ; leur absence en 2025 rend le dénominateur et le taux C.8 indisponibles. Aucun numérateur n’est projeté.
 
 ---
 
 ## 7. Grille de calcul (squelette)
 
-Pour chaque année disponible (2019, 2021, 2022, 2023) :
+Le squelette ci-dessous documente les premières hypothèses de travail pour les exercices 2019, 2021, 2022 et 2023. Pour les calculs de la présente édition, les définitions de la section 2 et les dénominateurs de la section 6.3 prévalent.
 
 ```
 SOUS-INDICATEUR 2.2 — Enfants

@@ -183,14 +183,17 @@ function Get-ChartWidth {
             $width = [Math]::Min($width, [double]$column.Width)
         }
     }
+    # Cadres mesurés dans le DOCX serveur (EMU -> points Word).
+    $target = 5753100 / 12700
     if ($Range.Information($wdWithInTable)) {
+        $target = 2362200 / 12700
         $cell = $Range.Cells.Item(1)
         $width = [Math]::Min($width, ($cell.Width - $cell.LeftPadding - $cell.RightPadding))
     }
     $para = $Range.ParagraphFormat
     $width -= [Math]::Max(0.0, [double]$para.LeftIndent) + [Math]::Max(0.0, [double]$para.RightIndent) + [Math]::Max(0.0, [double]$para.FirstLineIndent)
     if ($width -le 1) { throw "Largeur disponible invalide : $width pt." }
-    return [single][Math]::Floor($width)
+    return [single][Math]::Min($target, $width)
 }
 
 function Invoke-PasteSpecialWithRetry {
@@ -213,7 +216,11 @@ function Invoke-PasteSpecialWithRetry {
         try {
             [void]$ChartObject.Copy()
             if ($attempt -gt 1) { Start-Sleep -Milliseconds $DelayMs }
-            $Range.PasteSpecial([Type]::Missing, $link, $wdInLine, $false, $wdPasteOLEObject)
+            if ($link) {
+                $Range.PasteAndFormat(10) # wdChartLinked : graphique Word natif lié au classeur
+            } else {
+                $Range.PasteSpecial([Type]::Missing, $false, $wdInLine, $false, $wdPasteOLEObject)
+            }
             break
         }
         catch {
@@ -384,8 +391,8 @@ try {
 
             $sourceName = ""
             if ($PasteMode -eq "linked") {
-                if ($inlineShape.Type -ne 2 -or $inlineShape.OLEFormat.ProgID -notmatch '^Excel\.Chart(?:\.|$)') {
-                    throw "objet OLE graphique Excel lié attendu"
+                if (-not $inlineShape.HasChart -or -not $inlineShape.Chart.ChartData.IsLinked) {
+                    throw "graphique Word natif lié à Excel attendu"
                 }
                 $sourceName = [string]$inlineShape.LinkFormat.SourceFullName
                 $sourceFile = $sourceName
@@ -400,7 +407,10 @@ try {
             }
             $inlineShape.LockAspectRatio = $msoTrue
             $inlineShape.Width = $width
-            Write-StepLog "Shape validation ok marker=$($entry.marker) chart=$($chartObject.Name) source=$sourceName width=$width"
+            if ([Math]::Abs($inlineShape.Width - $width) -gt 1) {
+                throw "Largeur OLE inattendue : $($inlineShape.Width) pt, cible $width pt."
+            }
+            Write-StepLog "Shape validation ok marker=$($entry.marker) chart=$($chartObject.Name) source=$sourceName width=$($inlineShape.Width) height=$($inlineShape.Height) pt"
 
             $inserted += 1
             if (($inserted % 10) -eq 0 -or $inserted -eq $normalizedEntries.Count) {
@@ -408,7 +418,7 @@ try {
             }
         }
         catch {
-            throw "Insertion échouée pour '$($entry.marker)' (sheet=$($entry.sheet_name), chart_index=$($entry.chart_index)) : $($_.Exception.Message)"
+            throw "Insertion échouée pour '$($entry.marker)' (sheet=$($entry.sheet_name), chart_index=$($entry.chart_index)) : $($_.Exception.Message) $($_.ScriptStackTrace)"
         }
         finally {
             if ($excel -ne $null) {

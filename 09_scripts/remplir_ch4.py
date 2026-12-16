@@ -214,9 +214,6 @@ def build_rules(connection: sqlite3.Connection) -> list[Rule]:
 
     cnss_cotisants = indicator_series(connection, "CNSS", "cotisants_total")
     cnssap_cotisants = indicator_series(connection, "CNSSAP", "cotisants_total", "CNSSAP_R1")
-    # DM-019 : les valeurs 2023-2024 ne sont pas retenues comme cotisants actifs.
-    cnssap_cotisants[2023] = None
-    cnssap_cotisants[2024] = None
 
     maternity_daily = prestation_series(
         connection, "CNSS", ("CNSS_R1",), (4,), "beneficiaires_total"
@@ -263,13 +260,17 @@ def build_rules(connection: sqlite3.Connection) -> list[Rule]:
     )
     survivor_atmp[2024] = None
     funeral_beneficiaries[2024] = None
-    cnssap_survivors = prestation_series(
-        connection,
-        "CNSSAP",
-        ("CNSSAP_R1", "CNSSAP_R2"),
-        (2, 3),
-        "beneficiaires_total",
-    )
+    cnssap_survivors = query_series(connection, """
+        SELECT annee, SUM(beneficiaires_total) FROM prestations_historique
+        WHERE institution='CNSSAP' AND prestation_num IN (2, 3)
+          AND (regime_code='CNSSAP_R1'
+            OR (annee BETWEEN 2022 AND 2024 AND regime_code='CNSSAP_R2')
+            OR (annee=2025 AND regime_code='CNSSAP_R4'))
+        GROUP BY annee
+    """, ())
+    # Sans ESS 2019, la section 4.6 cite le premier bulletin, tableau 6, p. 14.
+    if cnssap_survivors[2019] is None:
+        cnssap_survivors[2019] = 70
     sesopa_survivors = prestation_series(
         connection, "SESOPA", ("SESOPA_R1",), (3,), "beneficiaires_total"
     )

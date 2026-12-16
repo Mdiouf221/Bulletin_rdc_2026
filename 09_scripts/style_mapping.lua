@@ -86,6 +86,15 @@ function Span(span)
             return {}
         end
     end
+    -- La police du tableau Word ne contient pas les deux signes de couverture.
+    if FORMAT == "docx" and (span.classes:includes("cov-eff") or span.classes:includes("cov-leg")) then
+        local signe = pandoc.utils.stringify(span)
+        if signe == "✓" or signe == "○" then
+            return pandoc.RawInline("openxml", '<w:r><w:rPr><w:rFonts w:ascii="Segoe UI Symbol" ' ..
+                'w:hAnsi="Segoe UI Symbol" w:eastAsia="Segoe UI Symbol" w:cs="Segoe UI Symbol"/>' ..
+                '</w:rPr><w:t>' .. signe .. '</w:t></w:r>')
+        end
+    end
     if span.classes:includes("val") or
        span.classes:includes("val-cite") or
        span.classes:includes("val-para") then

@@ -491,116 +491,6 @@
     "regime::SESOPA::SESOPA_R5::ind_22_enfants::2019": "entierement_exclus",
     "regime::SESOPA::SESOPA_R1::ind_22_enfants::2019": "entierement_exclus",
     "regime::SESOPA::SESOPA_R4::ind_22_enfants::2019": "entierement_exclus",
-    "institution::CNSSAP::ind_22_enfants::2020": "autres",
-    "institution::CNSS::ind_22_enfants::2020": "autres",
-    "regime::CNSS::CNSS_R4::ind_22_enfants::2020": "entierement_exclus",
-    "regime::CNSS::CNSS_R1::ind_22_enfants::2020": "autres",
-    "prestation::CNSS::CNSS_R1::allocation de maternité::ind_22_enfants::2020": "exclus",
-    "prestation::CNSS::CNSS_R1::allocations prénatales::ind_22_enfants::2020": "exclus",
-    "prestation::CNSS::CNSS_R1::indemnité journalière de maternité::ind_22_enfants::2020": "exclus",
-    "regime::CNSSAP::CNSSAP_R1::ind_22_enfants::2020": "autres",
-    "prestation::CNSSAP::CNSSAP_R1::Rente de survie pour l'orphelin::ind_22_enfants::2020": "inclus",
-    "regime::CNSS::CNSS_R3::ind_22_enfants::2020": "entierement_exclus",
-    "prestation::CNSS::CNSS_R1::num_3::ind_22_enfants::2020": "inclus",
-    "institution::FSS::ind_22_enfants::2020": "entierement_exclus",
-    "institution::MEPST::ind_22_enfants::2020": "entierement_exclus",
-    "institution::MESP::ind_22_enfants::2020": "entierement_exclus",
-    "institution::SESOPA::ind_22_enfants::2020": "autres",
-    "institution::TRESOR::ind_22_enfants::2020": "entierement_exclus",
-    "prestation::CNSSAP::CNSSAP_R2::num_3::ind_22_enfants::2020": "inclus",
-    "prestation::SESOPA::SESOPA_R3::num_3::ind_22_enfants::2020": "inclus",
-    "regime::SESOPA::SESOPA_R2::ind_22_enfants::2020": "entierement_exclus",
-    "regime::SESOPA::SESOPA_R5::ind_22_enfants::2020": "entierement_exclus",
-    "regime::SESOPA::SESOPA_R1::ind_22_enfants::2020": "entierement_exclus",
-    "regime::SESOPA::SESOPA_R4::ind_22_enfants::2020": "entierement_exclus",
-    "institution::CNSSAP::ind_22_enfants::2021": "autres",
-    "institution::CNSS::ind_22_enfants::2021": "autres",
-    "regime::CNSS::CNSS_R4::ind_22_enfants::2021": "entierement_exclus",
-    "regime::CNSS::CNSS_R1::ind_22_enfants::2021": "autres",
-    "prestation::CNSS::CNSS_R1::allocation de maternité::ind_22_enfants::2021": "exclus",
-    "prestation::CNSS::CNSS_R1::allocations prénatales::ind_22_enfants::2021": "exclus",
-    "prestation::CNSS::CNSS_R1::indemnité journalière de maternité::ind_22_enfants::2021": "exclus",
-    "regime::CNSSAP::CNSSAP_R1::ind_22_enfants::2021": "autres",
-    "prestation::CNSSAP::CNSSAP_R1::Rente de survie pour l'orphelin::ind_22_enfants::2021": "inclus",
-    "regime::CNSS::CNSS_R3::ind_22_enfants::2021": "entierement_exclus",
-    "prestation::CNSS::CNSS_R1::num_3::ind_22_enfants::2021": "inclus",
-    "institution::FSS::ind_22_enfants::2021": "entierement_exclus",
-    "institution::MEPST::ind_22_enfants::2021": "entierement_exclus",
-    "institution::MESP::ind_22_enfants::2021": "entierement_exclus",
-    "institution::SESOPA::ind_22_enfants::2021": "autres",
-    "institution::TRESOR::ind_22_enfants::2021": "entierement_exclus",
-    "prestation::CNSSAP::CNSSAP_R2::num_3::ind_22_enfants::2021": "inclus",
-    "prestation::SESOPA::SESOPA_R3::num_3::ind_22_enfants::2021": "inclus",
-    "regime::SESOPA::SESOPA_R2::ind_22_enfants::2021": "entierement_exclus",
-    "regime::SESOPA::SESOPA_R5::ind_22_enfants::2021": "entierement_exclus",
-    "regime::SESOPA::SESOPA_R1::ind_22_enfants::2021": "entierement_exclus",
-    "regime::SESOPA::SESOPA_R4::ind_22_enfants::2021": "entierement_exclus",
-    "institution::CNSSAP::ind_22_enfants::2022": "autres",
-    "institution::CNSS::ind_22_enfants::2022": "autres",
-    "regime::CNSS::CNSS_R4::ind_22_enfants::2022": "entierement_exclus",
-    "regime::CNSS::CNSS_R1::ind_22_enfants::2022": "autres",
-    "prestation::CNSS::CNSS_R1::allocation de maternité::ind_22_enfants::2022": "exclus",
-    "prestation::CNSS::CNSS_R1::allocations prénatales::ind_22_enfants::2022": "exclus",
-    "prestation::CNSS::CNSS_R1::indemnité journalière de maternité::ind_22_enfants::2022": "exclus",
-    "regime::CNSSAP::CNSSAP_R1::ind_22_enfants::2022": "autres",
-    "prestation::CNSSAP::CNSSAP_R1::Rente de survie pour l'orphelin::ind_22_enfants::2022": "inclus",
-    "regime::CNSS::CNSS_R3::ind_22_enfants::2022": "entierement_exclus",
-    "prestation::CNSS::CNSS_R1::num_3::ind_22_enfants::2022": "inclus",
-    "institution::FSS::ind_22_enfants::2022": "entierement_exclus",
-    "institution::MEPST::ind_22_enfants::2022": "entierement_exclus",
-    "institution::MESP::ind_22_enfants::2022": "entierement_exclus",
-    "institution::SESOPA::ind_22_enfants::2022": "autres",
-    "institution::TRESOR::ind_22_enfants::2022": "entierement_exclus",
-    "prestation::CNSSAP::CNSSAP_R2::num_3::ind_22_enfants::2022": "inclus",
-    "prestation::SESOPA::SESOPA_R3::num_3::ind_22_enfants::2022": "inclus",
-    "regime::SESOPA::SESOPA_R2::ind_22_enfants::2022": "entierement_exclus",
-    "regime::SESOPA::SESOPA_R5::ind_22_enfants::2022": "entierement_exclus",
-    "regime::SESOPA::SESOPA_R1::ind_22_enfants::2022": "entierement_exclus",
-    "regime::SESOPA::SESOPA_R4::ind_22_enfants::2022": "entierement_exclus",
-    "institution::CNSSAP::ind_22_enfants::2023": "autres",
-    "institution::CNSS::ind_22_enfants::2023": "autres",
-    "regime::CNSS::CNSS_R4::ind_22_enfants::2023": "entierement_exclus",
-    "regime::CNSS::CNSS_R1::ind_22_enfants::2023": "autres",
-    "prestation::CNSS::CNSS_R1::allocation de maternité::ind_22_enfants::2023": "exclus",
-    "prestation::CNSS::CNSS_R1::allocations prénatales::ind_22_enfants::2023": "exclus",
-    "prestation::CNSS::CNSS_R1::indemnité journalière de maternité::ind_22_enfants::2023": "exclus",
-    "regime::CNSSAP::CNSSAP_R1::ind_22_enfants::2023": "autres",
-    "prestation::CNSSAP::CNSSAP_R1::Rente de survie pour l'orphelin::ind_22_enfants::2023": "inclus",
-    "regime::CNSS::CNSS_R3::ind_22_enfants::2023": "entierement_exclus",
-    "prestation::CNSS::CNSS_R1::num_3::ind_22_enfants::2023": "inclus",
-    "institution::FSS::ind_22_enfants::2023": "entierement_exclus",
-    "institution::MEPST::ind_22_enfants::2023": "entierement_exclus",
-    "institution::MESP::ind_22_enfants::2023": "entierement_exclus",
-    "institution::SESOPA::ind_22_enfants::2023": "autres",
-    "institution::TRESOR::ind_22_enfants::2023": "entierement_exclus",
-    "prestation::CNSSAP::CNSSAP_R2::num_3::ind_22_enfants::2023": "inclus",
-    "prestation::SESOPA::SESOPA_R3::num_3::ind_22_enfants::2023": "inclus",
-    "regime::SESOPA::SESOPA_R2::ind_22_enfants::2023": "entierement_exclus",
-    "regime::SESOPA::SESOPA_R5::ind_22_enfants::2023": "entierement_exclus",
-    "regime::SESOPA::SESOPA_R1::ind_22_enfants::2023": "entierement_exclus",
-    "regime::SESOPA::SESOPA_R4::ind_22_enfants::2023": "entierement_exclus",
-    "institution::CNSSAP::ind_22_enfants::2024": "autres",
-    "institution::CNSS::ind_22_enfants::2024": "autres",
-    "regime::CNSS::CNSS_R4::ind_22_enfants::2024": "entierement_exclus",
-    "regime::CNSS::CNSS_R1::ind_22_enfants::2024": "autres",
-    "prestation::CNSS::CNSS_R1::allocation de maternité::ind_22_enfants::2024": "exclus",
-    "prestation::CNSS::CNSS_R1::allocations prénatales::ind_22_enfants::2024": "exclus",
-    "prestation::CNSS::CNSS_R1::indemnité journalière de maternité::ind_22_enfants::2024": "exclus",
-    "regime::CNSSAP::CNSSAP_R1::ind_22_enfants::2024": "autres",
-    "prestation::CNSSAP::CNSSAP_R1::Rente de survie pour l'orphelin::ind_22_enfants::2024": "inclus",
-    "regime::CNSS::CNSS_R3::ind_22_enfants::2024": "entierement_exclus",
-    "prestation::CNSS::CNSS_R1::num_3::ind_22_enfants::2024": "inclus",
-    "institution::FSS::ind_22_enfants::2024": "entierement_exclus",
-    "institution::MEPST::ind_22_enfants::2024": "entierement_exclus",
-    "institution::MESP::ind_22_enfants::2024": "entierement_exclus",
-    "institution::SESOPA::ind_22_enfants::2024": "autres",
-    "institution::TRESOR::ind_22_enfants::2024": "entierement_exclus",
-    "prestation::CNSSAP::CNSSAP_R2::num_3::ind_22_enfants::2024": "inclus",
-    "prestation::SESOPA::SESOPA_R3::num_3::ind_22_enfants::2024": "inclus",
-    "regime::SESOPA::SESOPA_R2::ind_22_enfants::2024": "entierement_exclus",
-    "regime::SESOPA::SESOPA_R5::ind_22_enfants::2024": "entierement_exclus",
-    "regime::SESOPA::SESOPA_R1::ind_22_enfants::2024": "entierement_exclus",
-    "regime::SESOPA::SESOPA_R4::ind_22_enfants::2024": "entierement_exclus",
     "regime::CNSS::CNSS_R4::ind_22_enfants::2026": "entierement_exclus",
     "regime::CNSS::CNSS_R3::ind_22_enfants::2026": "entierement_exclus",
     "regime::CNSS::CNSS_R1::ind_22_enfants::2026": "entierement_exclus",
@@ -789,28 +679,6 @@
     "institution::CNSS::global_131::2025": "entierement_inclus",
     "institution::CNSSAP::global_131::2025": "entierement_inclus",
     "prestation::TRESOR::TRESOR_R1::num_1::global_131::2025": "exclus",
-    "institution::CNSSAP::ind_22_enfants::2025": "autres",
-    "institution::CNSS::ind_22_enfants::2025": "autres",
-    "regime::CNSS::CNSS_R4::ind_22_enfants::2025": "entierement_exclus",
-    "regime::CNSS::CNSS_R1::ind_22_enfants::2025": "autres",
-    "prestation::CNSS::CNSS_R1::allocation de maternité::ind_22_enfants::2025": "exclus",
-    "prestation::CNSS::CNSS_R1::allocations prénatales::ind_22_enfants::2025": "exclus",
-    "prestation::CNSS::CNSS_R1::indemnité journalière de maternité::ind_22_enfants::2025": "exclus",
-    "regime::CNSSAP::CNSSAP_R1::ind_22_enfants::2025": "autres",
-    "prestation::CNSSAP::CNSSAP_R1::Rente de survie pour l'orphelin::ind_22_enfants::2025": "inclus",
-    "regime::CNSS::CNSS_R3::ind_22_enfants::2025": "entierement_exclus",
-    "prestation::CNSS::CNSS_R1::num_3::ind_22_enfants::2025": "inclus",
-    "institution::FSS::ind_22_enfants::2025": "entierement_exclus",
-    "institution::MEPST::ind_22_enfants::2025": "entierement_exclus",
-    "institution::MESP::ind_22_enfants::2025": "entierement_exclus",
-    "institution::SESOPA::ind_22_enfants::2025": "autres",
-    "institution::TRESOR::ind_22_enfants::2025": "entierement_exclus",
-    "prestation::CNSSAP::CNSSAP_R2::num_3::ind_22_enfants::2025": "inclus",
-    "prestation::SESOPA::SESOPA_R3::num_3::ind_22_enfants::2025": "inclus",
-    "regime::SESOPA::SESOPA_R2::ind_22_enfants::2025": "entierement_exclus",
-    "regime::SESOPA::SESOPA_R5::ind_22_enfants::2025": "entierement_exclus",
-    "regime::SESOPA::SESOPA_R1::ind_22_enfants::2025": "entierement_exclus",
-    "regime::SESOPA::SESOPA_R4::ind_22_enfants::2025": "entierement_exclus",
     "institution::CNSS::ind_24_handicap::2023": "autres",
     "regime::CNSS::CNSS_R3::ind_24_handicap::2023": "autres",
     "prestation::CNSS::CNSS_R3::Allocations de vieillesse::ind_24_handicap::2023": "exclus",
@@ -956,21 +824,15 @@
     "prestation::CNSS::CNSS_R1::num_4::ind_22_enfants::2019": "exclus",
     "prestation::CNSS::CNSS_R2::num_3::global_131::2019": "exclus",
     "prestation::CNSS::CNSS_R1::num_4::global_131::2020": "exclus",
-    "prestation::CNSS::CNSS_R1::num_4::ind_22_enfants::2020": "exclus",
     "prestation::CNSS::CNSS_R2::num_3::global_131::2020": "exclus",
     "prestation::CNSS::CNSS_R1::num_4::global_131::2021": "exclus",
-    "prestation::CNSS::CNSS_R1::num_4::ind_22_enfants::2021": "exclus",
     "prestation::CNSS::CNSS_R2::num_3::global_131::2021": "exclus",
     "prestation::CNSS::CNSS_R1::num_4::global_131::2022": "exclus",
-    "prestation::CNSS::CNSS_R1::num_4::ind_22_enfants::2022": "exclus",
     "prestation::CNSS::CNSS_R2::num_3::global_131::2022": "exclus",
     "prestation::CNSS::CNSS_R1::num_4::global_131::2023": "exclus",
-    "prestation::CNSS::CNSS_R1::num_4::ind_22_enfants::2023": "exclus",
     "prestation::CNSS::CNSS_R2::num_3::global_131::2023": "exclus",
     "prestation::CNSS::CNSS_R1::num_4::global_131::2024": "exclus",
-    "prestation::CNSS::CNSS_R1::num_4::ind_22_enfants::2024": "exclus",
     "prestation::CNSS::CNSS_R1::num_4::global_131::2025": "exclus",
-    "prestation::CNSS::CNSS_R1::num_4::ind_22_enfants::2025": "exclus",
     "prestation::CNSS::CNSS_R1::num_4::ind_23_maternite::2025": "exclus",
     "prestation::CNSS::CNSS_R2::num_3::global_131::2025": "exclus",
     "prestation::CNSS::CNSS_R1::num_4::global_131::2026": "exclus",
@@ -987,12 +849,160 @@
     "prestation::PAM::PAM_R1::num_1::ind_28_vulnerables::2022": "inclus",
     "prestation::PAM::PAM_R1::num_1::ind_28_vulnerables::2023": "inclus",
     "prestation::PAM::PAM_R1::num_1::ind_28_vulnerables::2024": "inclus",
-    "prestation::PAM::PAM_R1::num_1::ind_28_vulnerables::2025": "inclus"
-  },
-  "oddStructuralAvailability": {
-    "regime::CNSSAP::CNSSAP_R4": {
-      "implemented_from": 2022
-    }
+    "prestation::PAM::PAM_R1::num_1::ind_28_vulnerables::2025": "inclus",
+    "prestation::PAM::PAM_R1::num_1::ind_22_enfants::2019": "inclus",
+    "regime::PAM::PAM_R1::ind_22_enfants::2019": "entierement_inclus",
+    "institution::CNSSAP::ind_22_enfants::2020": "autres",
+    "institution::CNSS::ind_22_enfants::2020": "autres",
+    "regime::CNSS::CNSS_R4::ind_22_enfants::2020": "entierement_exclus",
+    "regime::CNSS::CNSS_R1::ind_22_enfants::2020": "autres",
+    "prestation::CNSS::CNSS_R1::allocation de maternité::ind_22_enfants::2020": "exclus",
+    "prestation::CNSS::CNSS_R1::allocations prénatales::ind_22_enfants::2020": "exclus",
+    "prestation::CNSS::CNSS_R1::indemnité journalière de maternité::ind_22_enfants::2020": "exclus",
+    "regime::CNSSAP::CNSSAP_R1::ind_22_enfants::2020": "autres",
+    "prestation::CNSSAP::CNSSAP_R1::Rente de survie pour l'orphelin::ind_22_enfants::2020": "inclus",
+    "regime::CNSS::CNSS_R3::ind_22_enfants::2020": "entierement_exclus",
+    "prestation::CNSS::CNSS_R1::num_3::ind_22_enfants::2020": "inclus",
+    "institution::FSS::ind_22_enfants::2020": "entierement_exclus",
+    "institution::MEPST::ind_22_enfants::2020": "entierement_exclus",
+    "institution::MESP::ind_22_enfants::2020": "entierement_exclus",
+    "institution::SESOPA::ind_22_enfants::2020": "autres",
+    "institution::TRESOR::ind_22_enfants::2020": "entierement_exclus",
+    "prestation::CNSSAP::CNSSAP_R2::num_3::ind_22_enfants::2020": "inclus",
+    "prestation::SESOPA::SESOPA_R3::num_3::ind_22_enfants::2020": "inclus",
+    "regime::SESOPA::SESOPA_R2::ind_22_enfants::2020": "entierement_exclus",
+    "regime::SESOPA::SESOPA_R5::ind_22_enfants::2020": "entierement_exclus",
+    "regime::SESOPA::SESOPA_R1::ind_22_enfants::2020": "entierement_exclus",
+    "regime::SESOPA::SESOPA_R4::ind_22_enfants::2020": "entierement_exclus",
+    "prestation::CNSS::CNSS_R1::num_4::ind_22_enfants::2020": "exclus",
+    "prestation::PAM::PAM_R1::num_1::ind_22_enfants::2020": "inclus",
+    "regime::PAM::PAM_R1::ind_22_enfants::2020": "entierement_inclus",
+    "institution::CNSSAP::ind_22_enfants::2021": "autres",
+    "institution::CNSS::ind_22_enfants::2021": "autres",
+    "regime::CNSS::CNSS_R4::ind_22_enfants::2021": "entierement_exclus",
+    "regime::CNSS::CNSS_R1::ind_22_enfants::2021": "autres",
+    "prestation::CNSS::CNSS_R1::allocation de maternité::ind_22_enfants::2021": "exclus",
+    "prestation::CNSS::CNSS_R1::allocations prénatales::ind_22_enfants::2021": "exclus",
+    "prestation::CNSS::CNSS_R1::indemnité journalière de maternité::ind_22_enfants::2021": "exclus",
+    "regime::CNSSAP::CNSSAP_R1::ind_22_enfants::2021": "autres",
+    "prestation::CNSSAP::CNSSAP_R1::Rente de survie pour l'orphelin::ind_22_enfants::2021": "inclus",
+    "regime::CNSS::CNSS_R3::ind_22_enfants::2021": "entierement_exclus",
+    "prestation::CNSS::CNSS_R1::num_3::ind_22_enfants::2021": "inclus",
+    "institution::FSS::ind_22_enfants::2021": "entierement_exclus",
+    "institution::MEPST::ind_22_enfants::2021": "entierement_exclus",
+    "institution::MESP::ind_22_enfants::2021": "entierement_exclus",
+    "institution::SESOPA::ind_22_enfants::2021": "autres",
+    "institution::TRESOR::ind_22_enfants::2021": "entierement_exclus",
+    "prestation::CNSSAP::CNSSAP_R2::num_3::ind_22_enfants::2021": "inclus",
+    "prestation::SESOPA::SESOPA_R3::num_3::ind_22_enfants::2021": "inclus",
+    "regime::SESOPA::SESOPA_R2::ind_22_enfants::2021": "entierement_exclus",
+    "regime::SESOPA::SESOPA_R5::ind_22_enfants::2021": "entierement_exclus",
+    "regime::SESOPA::SESOPA_R1::ind_22_enfants::2021": "entierement_exclus",
+    "regime::SESOPA::SESOPA_R4::ind_22_enfants::2021": "entierement_exclus",
+    "prestation::CNSS::CNSS_R1::num_4::ind_22_enfants::2021": "exclus",
+    "prestation::PAM::PAM_R1::num_1::ind_22_enfants::2021": "inclus",
+    "regime::PAM::PAM_R1::ind_22_enfants::2021": "entierement_inclus",
+    "institution::CNSSAP::ind_22_enfants::2022": "autres",
+    "institution::CNSS::ind_22_enfants::2022": "autres",
+    "regime::CNSS::CNSS_R4::ind_22_enfants::2022": "entierement_exclus",
+    "regime::CNSS::CNSS_R1::ind_22_enfants::2022": "autres",
+    "prestation::CNSS::CNSS_R1::allocation de maternité::ind_22_enfants::2022": "exclus",
+    "prestation::CNSS::CNSS_R1::allocations prénatales::ind_22_enfants::2022": "exclus",
+    "prestation::CNSS::CNSS_R1::indemnité journalière de maternité::ind_22_enfants::2022": "exclus",
+    "regime::CNSSAP::CNSSAP_R1::ind_22_enfants::2022": "autres",
+    "prestation::CNSSAP::CNSSAP_R1::Rente de survie pour l'orphelin::ind_22_enfants::2022": "inclus",
+    "regime::CNSS::CNSS_R3::ind_22_enfants::2022": "entierement_exclus",
+    "prestation::CNSS::CNSS_R1::num_3::ind_22_enfants::2022": "inclus",
+    "institution::FSS::ind_22_enfants::2022": "entierement_exclus",
+    "institution::MEPST::ind_22_enfants::2022": "entierement_exclus",
+    "institution::MESP::ind_22_enfants::2022": "entierement_exclus",
+    "institution::SESOPA::ind_22_enfants::2022": "autres",
+    "institution::TRESOR::ind_22_enfants::2022": "entierement_exclus",
+    "prestation::CNSSAP::CNSSAP_R2::num_3::ind_22_enfants::2022": "inclus",
+    "prestation::SESOPA::SESOPA_R3::num_3::ind_22_enfants::2022": "inclus",
+    "regime::SESOPA::SESOPA_R2::ind_22_enfants::2022": "entierement_exclus",
+    "regime::SESOPA::SESOPA_R5::ind_22_enfants::2022": "entierement_exclus",
+    "regime::SESOPA::SESOPA_R1::ind_22_enfants::2022": "entierement_exclus",
+    "regime::SESOPA::SESOPA_R4::ind_22_enfants::2022": "entierement_exclus",
+    "prestation::CNSS::CNSS_R1::num_4::ind_22_enfants::2022": "exclus",
+    "prestation::PAM::PAM_R1::num_1::ind_22_enfants::2022": "inclus",
+    "regime::PAM::PAM_R1::ind_22_enfants::2022": "entierement_inclus",
+    "prestation::PAM::PAM_R1::num_1::global_131::2019": "inclus",
+    "institution::CNSSAP::ind_22_enfants::2023": "autres",
+    "institution::CNSS::ind_22_enfants::2023": "autres",
+    "regime::CNSS::CNSS_R4::ind_22_enfants::2023": "entierement_exclus",
+    "regime::CNSS::CNSS_R1::ind_22_enfants::2023": "autres",
+    "prestation::CNSS::CNSS_R1::allocation de maternité::ind_22_enfants::2023": "exclus",
+    "prestation::CNSS::CNSS_R1::allocations prénatales::ind_22_enfants::2023": "exclus",
+    "prestation::CNSS::CNSS_R1::indemnité journalière de maternité::ind_22_enfants::2023": "exclus",
+    "regime::CNSSAP::CNSSAP_R1::ind_22_enfants::2023": "autres",
+    "prestation::CNSSAP::CNSSAP_R1::Rente de survie pour l'orphelin::ind_22_enfants::2023": "inclus",
+    "regime::CNSS::CNSS_R3::ind_22_enfants::2023": "entierement_exclus",
+    "prestation::CNSS::CNSS_R1::num_3::ind_22_enfants::2023": "inclus",
+    "institution::FSS::ind_22_enfants::2023": "entierement_exclus",
+    "institution::MEPST::ind_22_enfants::2023": "entierement_exclus",
+    "institution::MESP::ind_22_enfants::2023": "entierement_exclus",
+    "institution::SESOPA::ind_22_enfants::2023": "autres",
+    "institution::TRESOR::ind_22_enfants::2023": "entierement_exclus",
+    "prestation::CNSSAP::CNSSAP_R2::num_3::ind_22_enfants::2023": "inclus",
+    "prestation::SESOPA::SESOPA_R3::num_3::ind_22_enfants::2023": "inclus",
+    "regime::SESOPA::SESOPA_R2::ind_22_enfants::2023": "entierement_exclus",
+    "regime::SESOPA::SESOPA_R5::ind_22_enfants::2023": "entierement_exclus",
+    "regime::SESOPA::SESOPA_R1::ind_22_enfants::2023": "entierement_exclus",
+    "regime::SESOPA::SESOPA_R4::ind_22_enfants::2023": "entierement_exclus",
+    "prestation::CNSS::CNSS_R1::num_4::ind_22_enfants::2023": "exclus",
+    "prestation::PAM::PAM_R1::num_1::ind_22_enfants::2023": "inclus",
+    "regime::PAM::PAM_R1::ind_22_enfants::2023": "entierement_inclus",
+    "institution::CNSSAP::ind_22_enfants::2024": "autres",
+    "institution::CNSS::ind_22_enfants::2024": "autres",
+    "regime::CNSS::CNSS_R4::ind_22_enfants::2024": "entierement_exclus",
+    "regime::CNSS::CNSS_R1::ind_22_enfants::2024": "autres",
+    "prestation::CNSS::CNSS_R1::allocation de maternité::ind_22_enfants::2024": "exclus",
+    "prestation::CNSS::CNSS_R1::allocations prénatales::ind_22_enfants::2024": "exclus",
+    "prestation::CNSS::CNSS_R1::indemnité journalière de maternité::ind_22_enfants::2024": "exclus",
+    "regime::CNSSAP::CNSSAP_R1::ind_22_enfants::2024": "autres",
+    "prestation::CNSSAP::CNSSAP_R1::Rente de survie pour l'orphelin::ind_22_enfants::2024": "inclus",
+    "regime::CNSS::CNSS_R3::ind_22_enfants::2024": "entierement_exclus",
+    "prestation::CNSS::CNSS_R1::num_3::ind_22_enfants::2024": "inclus",
+    "institution::FSS::ind_22_enfants::2024": "entierement_exclus",
+    "institution::MEPST::ind_22_enfants::2024": "entierement_exclus",
+    "institution::MESP::ind_22_enfants::2024": "entierement_exclus",
+    "institution::SESOPA::ind_22_enfants::2024": "autres",
+    "institution::TRESOR::ind_22_enfants::2024": "entierement_exclus",
+    "prestation::CNSSAP::CNSSAP_R2::num_3::ind_22_enfants::2024": "inclus",
+    "prestation::SESOPA::SESOPA_R3::num_3::ind_22_enfants::2024": "inclus",
+    "regime::SESOPA::SESOPA_R2::ind_22_enfants::2024": "entierement_exclus",
+    "regime::SESOPA::SESOPA_R5::ind_22_enfants::2024": "entierement_exclus",
+    "regime::SESOPA::SESOPA_R1::ind_22_enfants::2024": "entierement_exclus",
+    "regime::SESOPA::SESOPA_R4::ind_22_enfants::2024": "entierement_exclus",
+    "prestation::CNSS::CNSS_R1::num_4::ind_22_enfants::2024": "exclus",
+    "prestation::PAM::PAM_R1::num_1::ind_22_enfants::2024": "inclus",
+    "regime::PAM::PAM_R1::ind_22_enfants::2024": "entierement_inclus",
+    "institution::CNSSAP::ind_22_enfants::2025": "autres",
+    "institution::CNSS::ind_22_enfants::2025": "autres",
+    "regime::CNSS::CNSS_R4::ind_22_enfants::2025": "entierement_exclus",
+    "regime::CNSS::CNSS_R1::ind_22_enfants::2025": "autres",
+    "prestation::CNSS::CNSS_R1::allocation de maternité::ind_22_enfants::2025": "exclus",
+    "prestation::CNSS::CNSS_R1::allocations prénatales::ind_22_enfants::2025": "exclus",
+    "prestation::CNSS::CNSS_R1::indemnité journalière de maternité::ind_22_enfants::2025": "exclus",
+    "regime::CNSSAP::CNSSAP_R1::ind_22_enfants::2025": "autres",
+    "prestation::CNSSAP::CNSSAP_R1::Rente de survie pour l'orphelin::ind_22_enfants::2025": "inclus",
+    "regime::CNSS::CNSS_R3::ind_22_enfants::2025": "entierement_exclus",
+    "prestation::CNSS::CNSS_R1::num_3::ind_22_enfants::2025": "inclus",
+    "institution::FSS::ind_22_enfants::2025": "entierement_exclus",
+    "institution::MEPST::ind_22_enfants::2025": "entierement_exclus",
+    "institution::MESP::ind_22_enfants::2025": "entierement_exclus",
+    "institution::SESOPA::ind_22_enfants::2025": "autres",
+    "institution::TRESOR::ind_22_enfants::2025": "entierement_exclus",
+    "prestation::CNSSAP::CNSSAP_R2::num_3::ind_22_enfants::2025": "inclus",
+    "prestation::SESOPA::SESOPA_R3::num_3::ind_22_enfants::2025": "inclus",
+    "regime::SESOPA::SESOPA_R2::ind_22_enfants::2025": "entierement_exclus",
+    "regime::SESOPA::SESOPA_R5::ind_22_enfants::2025": "entierement_exclus",
+    "regime::SESOPA::SESOPA_R1::ind_22_enfants::2025": "entierement_exclus",
+    "regime::SESOPA::SESOPA_R4::ind_22_enfants::2025": "entierement_exclus",
+    "prestation::CNSS::CNSS_R1::num_4::ind_22_enfants::2025": "exclus",
+    "prestation::PAM::PAM_R1::num_1::ind_22_enfants::2025": "inclus",
+    "regime::PAM::PAM_R1::ind_22_enfants::2025": "entierement_inclus"
   },
   "denomSettings": {
     "source_population_totale": "local_db",
@@ -1056,6 +1066,10 @@
         "2026": {
           "value": 0,
           "comment": "Saisie manuelle : valeur manquante pour 2026"
+        },
+        "2025": {
+          "value": 112871299,
+          "comment": "Estimation du bulletin : extrapolation de la série 2019–2024. Canevas INS, A1"
         }
       },
       "child": {
@@ -1082,6 +1096,10 @@
         "2024": {
           "value": 50299865,
           "comment": "INS/RDC, canevas de collecte 2026"
+        },
+        "2025": {
+          "value": 58716063,
+          "comment": "Estimation du bulletin : extrapolation de la série 2019–2024. Canevas INS : part des 0–17 ans (A3) × population totale"
         }
       },
       "active": {
@@ -1108,6 +1126,10 @@
         "2024": {
           "value": 54310304,
           "comment": "INS/RDC, canevas de collecte 2026"
+        },
+        "2025": {
+          "value": 55764421,
+          "comment": "Estimation du bulletin : extrapolation de la série 2019–2024. Canevas INS : population active estimée moins les 65 ans et plus"
         }
       },
       "lf": {
@@ -1134,6 +1156,10 @@
         "2024": {
           "value": 57916420,
           "comment": "INS/RDC, canevas de collecte 2026"
+        },
+        "2025": {
+          "value": 59598566,
+          "comment": "Estimation du bulletin : extrapolation de la série 2019–2024. Canevas INS : part des actifs (A6) × population totale"
         }
       },
       "ret": {
@@ -1160,18 +1186,30 @@
         "2024": {
           "value": 5245261,
           "comment": "INS/RDC, canevas de collecte 2026"
+        },
+        "2025": {
+          "value": 5538337,
+          "comment": "Estimation du bulletin : extrapolation de la série 2019–2024. Canevas INS : part des 60 ans et plus (A5) × population totale"
         }
       },
       "handicap": {
         "2022": {
           "value": 3069317,
           "comment": "Saisie manuelle — Saisie manuelle — Saisie manuelle — Premier bulletin ; Source : Estimations du BIT sur la base de données de l’OMS et de la Division de la population des Nations Unies · à valider · à valider · à valider"
+        },
+        "2025": {
+          "value": 3386139,
+          "comment": "Estimation du bulletin : 3 % de la population totale extrapolée à partir de la série INS 2019–2024."
         }
       },
       "mat": {
         "2020": {
-          "value": 719335,
-          "comment": "INS/RDC, canevas de collecte 2026 : naissances vivantes 2020 (proxy femmes ayant accouche, non corrige des naissances multiples)"
+          "value": 4050778,
+          "comment": "Estimation démographique : population INS/RDC × taux brut de natalité DonnéesMondiales.com, 2020."
+        },
+        "2025": {
+          "value": 4581141,
+          "comment": "Estimation du bulletin : extrapolation de la série 2019–2024. Source mixte : population INS × taux de natalité DonnéesMondiales.com / 1 000"
         }
       }
     },
@@ -1611,18 +1649,21 @@
       "ind_23_maternite::2020": {
         "indicatorKey": "ind_23_maternite",
         "year": 2020,
-        "sourceKey": "ins_manual",
-        "params": {},
-        "value": 719335,
+        "sourceKey": "birth_rate_estimate",
+        "params": {
+          "birthRatePerThousand": 42.2,
+          "populationSource": "INS/RDC, canevas de collecte 2026"
+        },
+        "value": 4050778,
         "status": "draft",
-        "meta": "Saisie manuelle - INS/RDC, canevas de collecte 2026 : nombre de naissances vivantes (2020), utilise comme approximation du nombre de femmes ayant accouche",
+        "meta": "Estimation démographique : population totale INS/RDC (95 989 998) × taux brut de natalité DonnéesMondiales.com (42,2 pour 1 000)",
         "sourceYears": [
           2020
         ],
         "warnings": [
-          "Approximation : valeur brute des naissances vivantes (INS, Annuaire statistique RDC 2020), non corrigee de la part de naissances multiples (jumeaux/triplets) faute de taux specifique documente et source pour la RDC. Le denominateur precedent (population feminine 15-49 ans, ONU WPP) etait methodologiquement errone : il ne correspond pas a la definition ODD 1.3.1 du denominateur maternite (nombre de femmes ayant accouche), et surestimait tres largement le denominateur."
+          "Estimation démographique provenant d'une source secondaire non institutionnelle à confirmer ; elle ne constitue pas une observation administrative des naissances vivantes."
         ],
-        "calculatedAt": "2026-09-02T06:46:41.000Z"
+        "calculatedAt": "2026-11-19T09:03:41.000Z"
       },
       "ind_23_maternite::2019": {
         "indicatorKey": "ind_23_maternite",
@@ -1758,20 +1799,46 @@
       "ind_24_handicap::2025": {
         "indicatorKey": "ind_24_handicap",
         "year": 2025,
-        "sourceKey": "documented_proxy",
+        "sourceKey": "manual",
         "params": {
-          "prevalencePercent": 3
+          "method": "handicap_population_extrapolee"
         },
-        "value": 3384974,
+        "value": 3386139,
         "status": "draft",
-        "meta": "Estimation BIT/OMS : population totale ONU WPP 2024 (112 832 473) × 3 % (handicap grave)",
+        "meta": "Estimation du bulletin : 3 % de la population totale extrapolée à partir de la série INS 2019–2024.",
         "sourceYears": [
-          2025
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
         ],
         "warnings": [
-          "Estimation internationale BIT/OMS : 3 % de la population totale pour le handicap grave ; ce taux ne constitue pas une observation nationale."
+          "Estimation du bulletin, non transmise par l’INS."
+        ]
+      },
+      "ind_25_atmp::2025": {
+        "indicatorKey": "ind_25_atmp",
+        "year": 2025,
+        "sourceKey": "manual",
+        "params": {
+          "method": "extrapolation_tcam_ins"
+        },
+        "value": 59598566,
+        "status": "draft",
+        "meta": "Estimation du bulletin : extrapolation de la série 2019–2024. Canevas INS : part des actifs (A6) × population totale",
+        "sourceYears": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
         ],
-        "calculatedAt": "2026-11-11T03:55:00.000Z"
+        "warnings": [
+          "Estimation du bulletin, non transmise par l’INS."
+        ]
       },
       "ind_25_atmp::2024": {
         "indicatorKey": "ind_25_atmp",
@@ -1864,16 +1931,112 @@
       "global_131::2025": {
         "indicatorKey": "global_131",
         "year": 2025,
-        "sourceKey": "local_db",
-        "params": {},
-        "value": 112832473,
+        "sourceKey": "manual",
+        "params": {
+          "method": "extrapolation_tcam_ins"
+        },
+        "value": 112871299,
         "status": "draft",
-        "meta": "src-unwpp-2024jul-rev [var-c-popsx / sex-t / age-0+] — population 0+ (2025)",
+        "meta": "Estimation du bulletin : extrapolation de la série 2019–2024. Canevas INS, A1",
         "sourceYears": [
-          2025
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
         ],
-        "warnings": [],
-        "calculatedAt": "2026-09-02T10:57:03.877Z"
+        "warnings": [
+          "Estimation du bulletin, non transmise par l’INS."
+        ]
+      },
+      "ind_22_enfants::2025": {
+        "indicatorKey": "ind_22_enfants",
+        "year": 2025,
+        "sourceKey": "manual",
+        "params": {
+          "method": "extrapolation_tcam_ins"
+        },
+        "value": 58716063,
+        "status": "draft",
+        "meta": "Estimation du bulletin : extrapolation de la série 2019–2024. Canevas INS : part des 0–17 ans (A3) × population totale",
+        "sourceYears": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "warnings": [
+          "Estimation du bulletin, non transmise par l’INS."
+        ]
+      },
+      "ind_23_maternite::2025": {
+        "indicatorKey": "ind_23_maternite",
+        "year": 2025,
+        "sourceKey": "manual",
+        "params": {
+          "method": "extrapolation_tcam_ins"
+        },
+        "value": 4581141,
+        "status": "draft",
+        "meta": "Estimation du bulletin : extrapolation de la série 2019–2024. Source mixte : population INS × taux de natalité DonnéesMondiales.com / 1 000",
+        "sourceYears": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "warnings": [
+          "Estimation du bulletin, non transmise par l’INS."
+        ]
+      },
+      "ind_27_vieillesse::2025": {
+        "indicatorKey": "ind_27_vieillesse",
+        "year": 2025,
+        "sourceKey": "manual",
+        "params": {
+          "method": "extrapolation_tcam_ins"
+        },
+        "value": 5538337,
+        "status": "draft",
+        "meta": "Estimation du bulletin : extrapolation de la série 2019–2024. Canevas INS : part des 60 ans et plus (A5) × population totale",
+        "sourceYears": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "warnings": [
+          "Estimation du bulletin, non transmise par l’INS."
+        ]
+      },
+      "ind_29_cotisants::2025": {
+        "indicatorKey": "ind_29_cotisants",
+        "year": 2025,
+        "sourceKey": "manual",
+        "params": {
+          "method": "extrapolation_tcam_ins"
+        },
+        "value": 55764421,
+        "status": "draft",
+        "meta": "Estimation du bulletin : extrapolation de la série 2019–2024. Canevas INS : population active estimée moins les 65 ans et plus",
+        "sourceYears": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "warnings": [
+          "Estimation du bulletin, non transmise par l’INS."
+        ]
       }
     }
   }

@@ -560,40 +560,6 @@ p.a-rediger {
     margin        : 0.8em 0;
 }
 
-/* ===== Modifications manuelles du texte ================================ */
-.manual-edit {
-    border-left : 4px solid #d28a00;
-    margin      : 1em 0;
-    padding-left: 12px;
-}
-.manual-edit::before {
-    content         : "Modification manuelle";
-    display         : inline-block;
-    color           : #805500;
-    background      : #fff0c2;
-    border-radius   : 3px;
-    padding         : 2px 7px;
-    margin          : 0 0 8px;
-    font-family     : var(--police-ui);
-    font-size       : 10px;
-    font-weight     : 700;
-    letter-spacing  : 0.4px;
-    text-transform  : uppercase;
-}
-.manual-edit > p,
-.manual-edit li,
-.manual-edit blockquote p {
-    background   : #fff8e6;
-    border-radius: 2px;
-    padding      : 2px 6px;
-}
-.manual-edit > h3,
-.manual-edit > h4 {
-    background   : #fff8e6;
-    border-radius: 2px;
-    padding      : 4px 6px;
-}
-
 /* ===== Éditeur de texte du bulletin =================================== */
 #text-edit-open {
     cursor: pointer;

@@ -1,0 +1,14 @@
+Objet : Validation des données de la CNSSAP pour le Bulletin
+
+Madame, Monsieur,
+
+Nous avons constaté des divergences entre l’Annuaire statistique de la CNSSAP, la fiche d’amendements et les formulaires ESS. Le fichier ci-joint résume ces écarts.
+
+Pour finaliser le Bulletin, nous proposons de retenir les sources dans cet ordre : 1) l’Annuaire statistique de la CNSSAP, 2) la fiche d’amendements (Word), 3) les formulaires ESS. Merci de nous signaler les amendements qui corrigent un chiffre de l’Annuaire.
+
+Pour les risques professionnels, les formulaires ESS indiquent deux réparations en 2024 et deux en 2025. Pourriez-vous préciser ce que couvrent les dépenses déclarées et si la branche était encore en cours de déploiement fin 2025 ?
+
+Merci de nous retourner le fichier en complétant uniquement la colonne jaune de l’onglet « Réponse CNSSAP ».
+
+Bien cordialement,
+[Nom et fonction]

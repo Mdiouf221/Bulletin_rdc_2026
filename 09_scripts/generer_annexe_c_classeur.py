@@ -82,9 +82,9 @@ ODD_METHODOLOGY_SPECS = {
     },
     "ind_22_enfants": {
         "definition": "Proportion d'enfants bénéficiant d'au moins une prestation en espèces de protection sociale destinée aux enfants ou aux familles.",
-        "numerator": "Nombre d'enfants recevant au moins une prestation en espèces pour enfants ou famille, hors indemnités journalières de maladie ou de maternité.",
-        "denominator": "Population totale des enfants dans la tranche d'âge retenue.",
-        "formula": "Enfants bénéficiaires ÷ population totale des enfants × 100.",
+        "numerator": "Enfants bénéficiaires des allocations familiales, bénéficiaires de rentes d’orphelin et élèves bénéficiaires des repas scolaires du PAM (prestation en nature), sans dédoublonnage individuel.",
+        "denominator": "Population totale âgée de 0 à 17 ans.",
+        "formula": "Somme des effectifs retenus ÷ population totale âgée de 0 à 17 ans × 100.",
     },
     "ind_23_maternite": {
         "definition": "Proportion de femmes ayant accouché qui reçoivent une prestation en espèces de maternité.",

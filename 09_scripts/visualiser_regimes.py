@@ -6701,9 +6701,9 @@ const ODD_INDICATOR_NUMERATOR_SPECS = {{
   ind_28_vulnerables: {{
     metricKey: 'beneficiaires_estimes',
     metricLabel: 'Bénéficiaires estimés',
-    modeLabel: 'Enfants bénéficiaires de prestations familiales',
+    modeLabel: 'Prestations familiales et assistance sociale retenue',
     numeratorName: 'Bénéficiaires estimés',
-    numeratorDefinition: 'Enfants bénéficiaires de prestations familiales, dont les allocations familiales CNSS estimées à partir de 3,17 enfants par titulaire.',
+    numeratorDefinition: 'Enfants bénéficiaires de prestations familiales et enfants servis par les repas scolaires du PAM, sans déduplication entre les deux composantes.',
   }},
   ind_29_cotisants: {{
     metricKey: 'cotisants_estimes',
@@ -7139,20 +7139,6 @@ function aggregateIndicatorRows(regimeRows, prestationRows, includedRegimeSet, i
 }}
 
 function buildNumeratorYearSummary(indicatorKey, yearValue, regimeRows, prestationRows, metricSpec) {{
-  if (indicatorKey === 'ind_28_vulnerables') {{
-    const childrenSummary = buildNumeratorYearSummary(
-      'ind_22_enfants',
-      yearValue,
-      regimeRows,
-      prestationRows,
-      getOddIndicatorNumeratorSpec('ind_22_enfants')
-    );
-    return {{
-      ...childrenSummary,
-      ruleText: 'Reprise des enfants bénéficiaires de prestations familiales, dont les allocations familiales CNSS estimées à partir de 3,17 enfants par titulaire.',
-    }};
-  }}
-
   const yearNum = Number(yearValue);
   const yearKey = String(yearValue);
   const includeCotisants = metricSpec.metricKey === 'cotisants_estimes' || metricSpec.metricKey === 'couverts_bruts_estimes';
@@ -7231,10 +7217,10 @@ function buildNumeratorYearSummary(indicatorKey, yearValue, regimeRows, prestati
     }});
   }}
 
-  if (includeBeneficiaires) {{
+  function addBeneficiaires(prestationIds) {{
     (prestationRows || []).forEach(row => {{
       if (Number(row.annee) !== yearNum) return;
-      if (!includedPrestationSet.has(row.programme_id)) return;
+      if (!prestationIds.has(row.programme_id)) return;
       if (row.beneficiaires === null || row.beneficiaires === undefined) return;
       const value = Number(row.beneficiaires);
       if (!Number.isFinite(value)) return;
@@ -7246,6 +7232,12 @@ function buildNumeratorYearSummary(indicatorKey, yearValue, regimeRows, prestati
       const pKey = String(row.nom_prestation || '');
       regime.prestations[pKey] = (regime.prestations[pKey] || 0) + value;
     }});
+  }}
+
+  const isVulnerable = indicatorKey === 'ind_28_vulnerables';
+  const childPrestations = isVulnerable ? getIncludedPrestationIds('ind_22_enfants', yearKey) : [];
+  if (includeBeneficiaires) {{
+    addBeneficiaires(isVulnerable ? new Set([...childPrestations, ...includedPrestationSet]) : includedPrestationSet);
   }}
 
   const institutions = Object.values(instMap).map(inst => {{
@@ -7297,15 +7289,17 @@ function buildNumeratorYearSummary(indicatorKey, yearValue, regimeRows, prestati
   if (indicatorKey === 'global_131') {{
     ruleText += ' Les régimes reliés par la matrice Q1 sont dédupliqués par groupe, avec conservation de l’effectif maximal.';
   }}
+  if (isVulnerable) ruleText = 'Prestations retenues pour C.2 ou pour l’assistance en C.8. Une même prestation, notamment les repas scolaires du PAM, ne compte qu’une fois par année.';
 
   return {{
     year: yearNum,
-    total: total,
+    total: isVulnerable && !hasObservation ? null : total,
+    hasObservation,
     institutions: institutions,
     includeCotisants: includeCotisants,
     includeBeneficiaires: includeBeneficiaires,
     includedRegimesCount: includedRegimeSet.size,
-    includedPrestationsCount: includedPrestationSet.size,
+    includedPrestationsCount: includedPrestationSet.size + childPrestations.length,
     ruleText: ruleText,
   }};
 }}
@@ -8221,7 +8215,7 @@ function renderAggregateIndicatorViews() {{
 
 function getVulnerablePopulation(year, payload) {{
   const construction = getDenominatorConstructions()['global_131::' + String(year)];
-  const populationTotal = construction && Number(construction.value);
+  const populationTotal = construction && construction.value != null ? Number(construction.value) : null;
   if (!Number.isFinite(populationTotal)) return null;
   const regimeRows = (payload && payload.rows_regimes) || [];
   const prestationRows = (payload && payload.rows_prestations) || [];
@@ -8231,16 +8225,16 @@ function getVulnerablePopulation(year, payload) {{
     regimeRows,
     prestationRows,
     getOddIndicatorNumeratorSpec('ind_29_cotisants')
-  ).total;
+  );
   const pensionnes = buildNumeratorYearSummary(
     'ind_27_vieillesse',
     year,
     regimeRows,
     prestationRows,
     getOddIndicatorNumeratorSpec('ind_27_vieillesse')
-  ).total;
-  if (!Number.isFinite(Number(cotisants)) || !Number.isFinite(Number(pensionnes))) return null;
-  const value = populationTotal - Number(cotisants) - Number(pensionnes);
+  );
+  if (!cotisants.hasObservation || !pensionnes.hasObservation) return null;
+  const value = populationTotal - cotisants.total - pensionnes.total;
   return value > 0 ? value : null;
 }}
 
@@ -9154,7 +9148,7 @@ async function computeDenominatorsLegacy() {{
 const ANNUAL_DENOMINATOR_SPECS = {{
   global_131:       {{ shortKey: 'total',   sources: ['local_db', 'ins_manual', 'manual'], defaultSource: 'local_db' }},
   ind_22_enfants:   {{ shortKey: 'child',   sources: ['local_db', 'ins_manual', 'manual'], defaultSource: 'local_db' }},
-  ind_23_maternite: {{ shortKey: 'mat',     sources: ['ins_manual', 'birth_rate_estimate', 'manual'], defaultSource: 'ins_manual' }},
+  ind_23_maternite: {{ shortKey: 'mat',     sources: ['birth_rate_estimate', 'manual'], defaultSource: 'birth_rate_estimate' }},
   ind_24_handicap:  {{ shortKey: 'handicap',sources: ['local_db', 'documented_proxy', 'manual'], defaultSource: 'local_db' }},
   ind_25_atmp:      {{ shortKey: 'lf',      sources: ['local_db', 'ins_manual', 'derived_dm014', 'manual'], defaultSource: 'local_db' }},
   ind_26_chomage:   {{ shortKey: 'active',  sources: ['local_db', 'manual'], defaultSource: 'local_db' }},
@@ -9321,7 +9315,7 @@ async function resolveAnnualDenominator(indicatorKey, year, sourceKey, params) {
   const spec = getAnnualDenominatorSpec(indicatorKey);
   if (indicatorKey === 'ind_28_vulnerables') {{
     const value = getVulnerablePopulation(year, INDICATEURS_DATA);
-    if (!Number.isFinite(Number(value))) {{
+    if (!Number.isFinite(value)) {{
       throw new Error('Données insuffisantes pour calculer la population vulnérable en ' + year + '.');
     }}
     return {{
